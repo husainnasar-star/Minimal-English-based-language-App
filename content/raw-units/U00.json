@@ -1,0 +1,1229 @@
+{
+  "unit_id": "U00",
+  "unit_title": "Greetings & Basics",
+  "scalability_level": 0,
+  "grammar_focus": "Fixed Phrases",
+  "recycling": {
+    "mandatory": {},
+    "ratio_target": {
+      "min": 0.2,
+      "max": 0.4
+    }
+  },
+  "mission": {
+    "mission_id": "U00_M01",
+    "flow_model": "sandwich",
+    "target_vocab": [
+      "Hello",
+      "Good morning",
+      "Yes",
+      "No",
+      "Goodbye",
+      "Good evening"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "form": "affirmative",
+        "target_vocab": [
+          "Hello",
+          "Good morning",
+          "Yes"
+        ],
+        "dialogue_id": "U00_L01_D01",
+        "pressure_id": "U00_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 2,
+        "form": "negative",
+        "target_vocab": [
+          "Yes",
+          "No",
+          "Goodbye"
+        ],
+        "dialogue_id": "U00_L01_D01",
+        "pressure_id": "U00_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 3,
+        "form": "interrogative",
+        "target_vocab": [
+          "Goodbye",
+          "Good evening"
+        ],
+        "dialogue_id": "U00_L01_D01",
+        "pressure_id": "U00_L01_D01_1",
+        "mirror_mode": true
+      }
+    ],
+    "mastery_dialogue_id": "U00_L01_D01_1"
+  },
+  "contrastive_turns": [
+    {
+      "stage": 1,
+      "focus": "Affirmation vs Negation Baseline",
+      "dialogue_id": "U00_L01_D01",
+      "speaker_a": {
+        "text": "\\<blue\\>Yes\\</blue\\>, good morning.",
+        "speaker": "Adam"
+      },
+      "speaker_b": {
+        "text": "\\<red\\>No\\</red\\>. Good morning.",
+        "speaker": "Adam"
+      },
+      "highlights": []
+    }
+  ],
+  "dialogues": {
+    "U00_L01_D01": {
+      "id": "U00_L01_D01",
+      "title": "Greetings & Basics",
+      "setting": "School entrance.",
+      "characters": [
+        "Adam",
+        "Sara"
+      ],
+      "wsww": {
+        "who": "Adam and Sara",
+        "situation": "Crossing paths briefly.",
+        "where": "School entrance.",
+        "when": "Morning."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Adam",
+          "line": "Hello.",
+          "line_uz": "Salom.",
+          "mirror": "Salom.",
+          "target": [],
+          "mastery_key": "U00_L01_D01_0",
+          "audio_id": "U00_L01_D01_L0"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Hello! Good morning.",
+          "line_uz": "Salom! Xayrli tong.",
+          "mirror": "Salom! Xayrli tong.",
+          "target": [],
+          "mastery_key": "U00_L01_D01_1",
+          "audio_id": "U00_L01_D01_L1"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Yes, good morning.",
+          "line_uz": "Ha, xayrli tong.",
+          "mirror": "Ha, xayrli tong.",
+          "target": [],
+          "mastery_key": "U00_L01_D01_2",
+          "audio_id": "U00_L01_D01_L2"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Good evening?",
+          "line_uz": "Xayrli kechmi?",
+          "mirror": "[Xayrli kechmi?]",
+          "target": [],
+          "mastery_key": "U00_L01_D01_3",
+          "audio_id": "U00_L01_D01_L3"
+        },
+        {
+          "speaker": "Adam",
+          "line": "No. Good morning.",
+          "line_uz": "Yo'q. Xayrli tong.",
+          "mirror": "Yo'q. Xayrli tong.",
+          "target": [],
+          "mastery_key": "U00_L01_D01_4",
+          "audio_id": "U00_L01_D01_L4"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Yes. Yes.",
+          "line_uz": "Ha. Ha.",
+          "mirror": "Ha. Ha.",
+          "target": [],
+          "mastery_key": "U00_L01_D01_5",
+          "audio_id": "U00_L01_D01_L5"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Goodbye.",
+          "line_uz": "Xayr.",
+          "mirror": "Xayr.",
+          "target": [],
+          "mastery_key": "U00_L01_D01_6",
+          "audio_id": "U00_L01_D01_L6"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Goodbye.",
+          "line_uz": "Xayr.",
+          "mirror": "Xayr.",
+          "target": [],
+          "mastery_key": "U00_L01_D01_7",
+          "audio_id": "U00_L01_D01_L7"
+        }
+      ]
+    }
+  },
+  "lessons": {
+    "U00_L01": {
+      "lesson_id": "U00_L01",
+      "title": "Greetings & Basics",
+      "grammar_target": "Greetings & Basics",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U00_L01_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U00_L01_hello",
+          "headword": "Hello",
+          "chunk": "Hello",
+          "en": "Hello",
+          "uz": "Salom",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U00_L01",
+          "photo_desc": "Two people waving and smiling at each other.",
+          "mirror": "Salom",
+          "dialogue_ref": {
+            "dialogue_id": "U00_L01_D01",
+            "line_index": 0,
+            "speaker": "Adam",
+            "bubble_text": "Hello."
+          },
+          "trap_data": {
+            "prompt_uz": "Salom.",
+            "options": [
+              {
+                "text": "Hello",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I hello",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Is hello",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Good hello",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Pronoun confusion. Early learners sometimes attach pronouns unnecessarily."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Salom?",
+              "audio": "",
+              "uz_mirror_answer": "Salom",
+              "hybrid_answer": "**Hello**.",
+              "en_canonical": "Hello.",
+              "syntax_scaffold": "Salom"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Salom.",
+                  "options": [
+                    {
+                      "label": "Hello",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I hello",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Is hello",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Good hello",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Hello.",
+              "highlight_tokens": [
+                "Hello"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Hello",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Pronoun confusion. Early learners sometimes attach pronouns unnecessarily.",
+              "mini_rule": "Hello"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Hello.",
+                  "uz": "Salom",
+                  "is_anchor": true,
+                  "source_dialogue": "U00_L01_D01",
+                  "source_line": 0,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Salom",
+              "model_answer": "Hello",
+              "accepted_answers": [
+                "Hello",
+                "Hello.",
+                "hello"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I hello",
+                "message": "Diqqat! To'g'ri javob: 'Hello'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U00_L01_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Salom. Inglizcha yozing.",
+              "focus_pattern": "Hello",
+              "accepted_patterns": [
+                "Hello",
+                "hello"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Hello' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U00_L01_good_morning",
+          "headword": "Good morning",
+          "chunk": "Good morning",
+          "en": "Good morning",
+          "uz": "Xayrli tong",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U00_L01",
+          "photo_desc": "The sun rising over a quiet neighborhood.",
+          "mirror": "Xayrli tong",
+          "dialogue_ref": {
+            "dialogue_id": "U00_L01_D01",
+            "line_index": 1,
+            "speaker": "Sara",
+            "bubble_text": "Hello! Good morning."
+          },
+          "trap_data": {
+            "prompt_uz": "Xayrli tong.",
+            "options": [
+              {
+                "text": "Good morning",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Morning good",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Good evening",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "The good morning",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Adjective-noun reversal based on direct translation."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Xayrli tong?",
+              "audio": "",
+              "uz_mirror_answer": "Xayrli tong",
+              "hybrid_answer": "**Good morning**.",
+              "en_canonical": "Good morning.",
+              "syntax_scaffold": "Xayrli tong"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Xayrli tong.",
+                  "options": [
+                    {
+                      "label": "Good morning",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Morning good",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Good evening",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "The good morning",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Good morning.",
+              "highlight_tokens": [
+                "Good morning"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Good morning",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Adjective-noun reversal based on direct translation.",
+              "mini_rule": "Good morning"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Good morning.",
+                  "uz": "Xayrli tong",
+                  "is_anchor": true,
+                  "source_dialogue": "U00_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Xayrli tong",
+              "model_answer": "Good morning",
+              "accepted_answers": [
+                "Good morning",
+                "Good morning.",
+                "good morning"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Morning good",
+                "message": "Diqqat! To'g'ri javob: 'Good morning'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U00_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Xayrli tong. Inglizcha yozing.",
+              "focus_pattern": "Good morning",
+              "accepted_patterns": [
+                "Good morning",
+                "good morning"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Good morning' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U00_L01_yes",
+          "headword": "Yes",
+          "chunk": "Yes",
+          "en": "Yes",
+          "uz": "Ha",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U00_L01",
+          "photo_desc": "A person nodding their head with a thumbs up.",
+          "mirror": "Ha",
+          "dialogue_ref": {
+            "dialogue_id": "U00_L01_D01",
+            "line_index": 2,
+            "speaker": "Adam",
+            "bubble_text": "Yes, good morning."
+          },
+          "trap_data": {
+            "prompt_uz": "Ha.",
+            "options": [
+              {
+                "text": "Yes",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Yeah",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "No",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Is",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Register error. Forces A1 learners to lock in the standard baseline."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Ha?",
+              "audio": "",
+              "uz_mirror_answer": "Ha",
+              "hybrid_answer": "**Yes**.",
+              "en_canonical": "Yes.",
+              "syntax_scaffold": "Ha"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Ha.",
+                  "options": [
+                    {
+                      "label": "Yes",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Yeah",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "No",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Is",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Yes.",
+              "highlight_tokens": [
+                "Yes"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Yes",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Register error. Forces A1 learners to lock in the standard baseline.",
+              "mini_rule": "Yes"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Yes.",
+                  "uz": "Ha",
+                  "is_anchor": true,
+                  "source_dialogue": "U00_L01_D01",
+                  "source_line": 2,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Ha",
+              "model_answer": "Yes",
+              "accepted_answers": [
+                "Yes",
+                "Yes.",
+                "yes"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Yeah",
+                "message": "Diqqat! To'g'ri javob: 'Yes'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U00_L01_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Ha. Inglizcha yozing.",
+              "focus_pattern": "Yes",
+              "accepted_patterns": [
+                "Yes",
+                "yes"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Yes' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U00_L01_no",
+          "headword": "No",
+          "chunk": "No",
+          "en": "No",
+          "uz": "Yo'q",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U00_L01",
+          "photo_desc": "A person shaking their head with a hand raised.",
+          "mirror": "Yo'q",
+          "dialogue_ref": {
+            "dialogue_id": "U00_L01_D01",
+            "line_index": 4,
+            "speaker": "Adam",
+            "bubble_text": "No. Good morning."
+          },
+          "trap_data": {
+            "prompt_uz": "Yo'q.",
+            "options": [
+              {
+                "text": "No",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Not",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Yes",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Don't",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Grammatical function confusion. Uzbek uses \"yo'q\" for both \"no\" and \"not\"."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Yo'q?",
+              "audio": "",
+              "uz_mirror_answer": "Yo'q",
+              "hybrid_answer": "**No**.",
+              "en_canonical": "No.",
+              "syntax_scaffold": "Yo'q"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Yo'q.",
+                  "options": [
+                    {
+                      "label": "No",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Not",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Yes",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Don't",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "No.",
+              "highlight_tokens": [
+                "No"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "No",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Grammatical function confusion. Uzbek uses \"yo'q\" for both \"no\" and \"not\".",
+              "mini_rule": "No"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "No.",
+                  "uz": "Yo'q",
+                  "is_anchor": true,
+                  "source_dialogue": "U00_L01_D01",
+                  "source_line": 4,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Yo'q",
+              "model_answer": "No",
+              "accepted_answers": [
+                "No",
+                "No.",
+                "no"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Not",
+                "message": "Diqqat! To'g'ri javob: 'No'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U00_L01_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Yo'q. Inglizcha yozing.",
+              "focus_pattern": "No",
+              "accepted_patterns": [
+                "No",
+                "no"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'No' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U00_L01_goodbye",
+          "headword": "Goodbye",
+          "chunk": "Goodbye",
+          "en": "Goodbye",
+          "uz": "Xayr",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U00_L01",
+          "photo_desc": "One person waving while walking away.",
+          "mirror": "Xayr",
+          "dialogue_ref": {
+            "dialogue_id": "U00_L01_D01",
+            "line_index": 6,
+            "speaker": "Adam",
+            "bubble_text": "Goodbye."
+          },
+          "trap_data": {
+            "prompt_uz": "Xayr.",
+            "options": [
+              {
+                "text": "Goodbye",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Good bye",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Bye good",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Hello",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Spelling fragmentation. Uzbek learners segment the compound word when reading English."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Xayr?",
+              "audio": "",
+              "uz_mirror_answer": "Xayr",
+              "hybrid_answer": "**Goodbye**.",
+              "en_canonical": "Goodbye.",
+              "syntax_scaffold": "Xayr"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Xayr.",
+                  "options": [
+                    {
+                      "label": "Goodbye",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Good bye",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Bye good",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Hello",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Goodbye.",
+              "highlight_tokens": [
+                "Goodbye"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Goodbye",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Spelling fragmentation. Uzbek learners segment the compound word when reading English.",
+              "mini_rule": "Goodbye"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Goodbye.",
+                  "uz": "Xayr",
+                  "is_anchor": true,
+                  "source_dialogue": "U00_L01_D01",
+                  "source_line": 6,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Xayr",
+              "model_answer": "Goodbye",
+              "accepted_answers": [
+                "Goodbye",
+                "Goodbye.",
+                "goodbye"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Good bye",
+                "message": "Diqqat! To'g'ri javob: 'Goodbye'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U00_L01_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Xayr. Inglizcha yozing.",
+              "focus_pattern": "Goodbye",
+              "accepted_patterns": [
+                "Goodbye",
+                "goodbye"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Goodbye' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U00_L01_good_evening",
+          "headword": "Good evening",
+          "chunk": "Good evening",
+          "en": "Good evening",
+          "uz": "Xayrli kech",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U00_L01",
+          "photo_desc": "A sunset with streetlights turning on.",
+          "mirror": "Xayrli kech",
+          "dialogue_ref": {
+            "dialogue_id": "U00_L01_D01",
+            "line_index": 3,
+            "speaker": "Sara",
+            "bubble_text": "Good evening?"
+          },
+          "trap_data": {
+            "prompt_uz": "Xayrli kech.",
+            "options": [
+              {
+                "text": "Good evening",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Good night",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Evening good",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Good morning",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Pragmatic transfer. Uzbek learners often use \"Good night\" as a greeting."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Xayrli kech?",
+              "audio": "",
+              "uz_mirror_answer": "Xayrli kech",
+              "hybrid_answer": "**Good evening**.",
+              "en_canonical": "Good evening.",
+              "syntax_scaffold": "Xayrli kech"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Xayrli kech.",
+                  "options": [
+                    {
+                      "label": "Good evening",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Good night",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Evening good",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Good morning",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Good evening.",
+              "highlight_tokens": [
+                "Good evening"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Good evening",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Pragmatic transfer. Uzbek learners often use \"Good night\" as a greeting.",
+              "mini_rule": "Good evening"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Good evening.",
+                  "uz": "Xayrli kech",
+                  "is_anchor": true,
+                  "source_dialogue": "U00_L01_D01",
+                  "source_line": 3,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Xayrli kech",
+              "model_answer": "Good evening",
+              "accepted_answers": [
+                "Good evening",
+                "Good evening.",
+                "good evening"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Good night",
+                "message": "Diqqat! To'g'ri javob: 'Good evening'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U00_L01_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Xayrli kech. Inglizcha yozing.",
+              "focus_pattern": "Good evening",
+              "accepted_patterns": [
+                "Good evening",
+                "good evening"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Good evening' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

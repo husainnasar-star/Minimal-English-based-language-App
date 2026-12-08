@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "proposed-v1",
+  "target": "React Native + TypeScript + Expo",
+  "legacyLessonOrder": [
+    "intro",
+    "quick_recall",
+    "bridge_card",
+    "grammar_tool",
+    "vocab",
+    "dialogue",
+    "done"
+  ],
+  "legacyCardOrder": [
+    "presentation",
+    "concept_check",
+    "discovery",
+    "drill",
+    "production",
+    "personalization"
+  ],
+  "proposedRootScreens": [
+    "onboarding",
+    "home",
+    "lesson",
+    "review",
+    "settings",
+    "teacher",
+    "classes"
+  ],
+  "evidenceKinds": [
+    "viewed",
+    "practiced",
+    "assisted",
+    "independent",
+    "retained",
+    "legacyPracticed"
+  ],
+  "completionGuards": [
+    "not teacherPreview",
+    "valid required assessment plan",
+    "all required tasks resolved",
+    "coreScorePct >= configured threshold",
+    "independent exit evidence",
+    "completion transaction not previously committed"
+  ],
+  "transitionsAreProposals": true
+}

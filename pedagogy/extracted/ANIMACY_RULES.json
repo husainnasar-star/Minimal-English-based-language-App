@@ -1,0 +1,82 @@
+{
+  "SUBJECT_VERB_MERGE": {
+    "animate": {
+      "canUseVerbs": [
+        "animate_only",
+        "both"
+      ],
+      "description": "Living beings can do any action"
+    },
+    "inanimate": {
+      "canUseVerbs": [
+        "both"
+      ],
+      "description": "Objects can't wake up, eat, or like things"
+    },
+    "both": {
+      "canUseVerbs": [
+        "animate_only",
+        "both"
+      ],
+      "description": "Ambiguous subject depends on context"
+    }
+  },
+  "VERB_OBJECT_MERGE": {
+    "transitive": {
+      "requiresObject": true,
+      "objectAnimacy": [
+        "animate",
+        "inanimate",
+        "both"
+      ],
+      "examples": [
+        "I like pizza",
+        "I see my friend"
+      ]
+    },
+    "transitive_fixed": {
+      "requiresObject": "embedded",
+      "objectAnimacy": null,
+      "examples": [
+        "I have breakfast",
+        "I brush my teeth"
+      ]
+    },
+    "intransitive": {
+      "requiresObject": false,
+      "objectAnimacy": null,
+      "examples": [
+        "I wake up",
+        "I go to school"
+      ]
+    },
+    "copula": {
+      "requiresObject": false,
+      "takesComplement": true,
+      "examples": [
+        "I am happy",
+        "She is a teacher"
+      ]
+    }
+  },
+  "ANIMATE_CATEGORIES": [
+    "SUBJECT_FAMILY"
+  ],
+  "INANIMATE_CATEGORIES": [
+    "OBJECT_FOOD",
+    "OBJECT_ENTERTAINMENT",
+    "OBJECT_FURNITURE"
+  ],
+  "MIXED_CATEGORIES": [
+    "SUBJECT_PRONOUN"
+  ],
+  "PRONOUN_ANIMACY_MAP": {
+    "i": "animate",
+    "you": "animate",
+    "he": "animate",
+    "she": "animate",
+    "it": "inanimate",
+    "we": "animate",
+    "they": "both"
+  }
+}

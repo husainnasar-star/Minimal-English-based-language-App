@@ -1,0 +1,897 @@
+[
+  {
+    "source": "src/components/activity-context-card.js",
+    "line": 341,
+    "expression": "addEventListener('click', dismiss);"
+  },
+  {
+    "source": "src/components/activity-context-card.js",
+    "line": 342,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/activity-context-card.js",
+    "line": 353,
+    "expression": "addEventListener('keydown', keyHandler);"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 72,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 184,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 301,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 522,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 531,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 536,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 554,
+    "expression": "addEventListener('click', doCreate);"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 555,
+    "expression": "addEventListener('keydown', (e) => { if (e.key === 'Enter') doCreate(); });"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 556,
+    "expression": "addEventListener('keydown', (e) => { if (e.key === 'Enter') doCreate(); });"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 560,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 571,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 869,
+    "expression": "addEventListener('click', () => closeClassProfile());"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 895,
+    "expression": "addEventListener('click', closeClassProfile);"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 897,
+    "expression": "addEventListener('keydown', (e) => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 940,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 947,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 991,
+    "expression": "addEventListener('click', doAdd);"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 993,
+    "expression": "addEventListener('keydown', (e) => { if (e.key === 'Enter') doAdd(); });"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 998,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1007,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1014,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1023,
+    "expression": "addEventListener('click', function () {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1027,
+    "expression": "addEventListener('click', function () {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1039,
+    "expression": "addEventListener('change', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1068,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1079,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1086,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1091,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1096,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1107,
+    "expression": "addEventListener('input', () => {"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 79,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 111,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 143,
+    "expression": "addEventListener('click', togglePanel);"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 144,
+    "expression": "addEventListener('click', togglePanel);"
+  },
+  {
+    "source": "src/components/feature-coach-mark.js",
+    "line": 163,
+    "expression": "addEventListener('click', dismiss);"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 194,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 223,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 150,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 207,
+    "expression": "addEventListener('dragstart', (e) => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 213,
+    "expression": "addEventListener('dragend', () => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 219,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 238,
+    "expression": "addEventListener('dragover', (e) => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 243,
+    "expression": "addEventListener('dragleave', () => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 247,
+    "expression": "addEventListener('drop', (e) => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 262,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 284,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 347,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 375,
+    "expression": "addEventListener('keydown', handleKeydown);"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 369,
+    "expression": "addEventListener('click', togglePanel);"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 378,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 384,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 391,
+    "expression": "addEventListener('xpAwarded', handleXPGain);"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 392,
+    "expression": "addEventListener('levelUp', handleLevelUp);"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 473,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 545,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 240,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 278,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 294,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 325,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 133,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 64,
+    "expression": "addEventListener(\"click\", async () => {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 71,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 78,
+    "expression": "addEventListener(\"change\", async (e) => {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 87,
+    "expression": "addEventListener(\"change\", (e) => {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 96,
+    "expression": "addEventListener(\"change\", (e) => {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 107,
+    "expression": "addEventListener(\"click\", (e) => {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 131,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/core/ui-builders.js",
+    "line": 195,
+    "expression": "addEventListener(\"click\", handler);"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 182,
+    "expression": "addEventListener('touchstart', handleTouchStart, { passive: true });"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 183,
+    "expression": "addEventListener('touchmove', handleTouchMove, { passive: true });"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 184,
+    "expression": "addEventListener('touchend', handleTouchEnd, { passive: true });"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 185,
+    "expression": "addEventListener('touchcancel', handleTouchCancel, { passive: true });"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 222,
+    "expression": "addEventListener('touchend', (e) => {"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 231,
+    "expression": "addEventListener('contextmenu', (e) => {"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 253,
+    "expression": "addEventListener('touchstart', () => {}, { passive: true });"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 261,
+    "expression": "addEventListener('DOMContentLoaded', () => {"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 109,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 172,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 315,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 709,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 114,
+    "expression": "addEventListener('keydown', modal._keyHandler);"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 467,
+    "expression": "dispatchEvent(new CustomEvent('sandwichLineMastered'));"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 514,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 665,
+    "expression": "addEventListener('canplaythrough', () => console.log('  → Test audio: ✅ Can play'));"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 666,
+    "expression": "addEventListener('error', () => console.log('  → Test audio: ❌ File not found'));"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 192,
+    "expression": "CustomEvent('vocabBubbleUnlock', {"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 199,
+    "expression": "dispatchEvent(event);"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 314,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 360,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 426,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 566,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 571,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 606,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 223,
+    "expression": "addEventListener('click', onClick);"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 485,
+    "expression": "dispatchEvent(new CustomEvent('levelUp', {"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 493,
+    "expression": "dispatchEvent(new CustomEvent('xpAwarded', {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 83,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 111,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 159,
+    "expression": "addEventListener('click', showHint);"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 161,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 194,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 254,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 279,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 316,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 340,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 173,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 224,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 306,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 185,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 225,
+    "expression": "addEventListener('click', (e) => { if (e.target === overlay) overlay.remove(); });"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 269,
+    "expression": "addEventListener('click', renderStep2);"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 341,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 429,
+    "expression": "addEventListener('click', () => overlay.remove());"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 433,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 468,
+    "expression": "addEventListener('keydown', (ev) => { if (ev.key === 'Enter') checkBtn.click(); });"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 689,
+    "expression": "addEventListener(\"ended\", resolve);"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 690,
+    "expression": "addEventListener(\"error\", (e) => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 697,
+    "expression": "addEventListener(\"ended\", resolve);"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 698,
+    "expression": "addEventListener(\"error\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 756,
+    "expression": "addEventListener(\"click\", async () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 852,
+    "expression": "addEventListener(\"click\", (e) => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1017,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1033,
+    "expression": "addEventListener('click', (ev) => ev.stopPropagation()); // prevent bubbling"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1099,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1106,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1120,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1126,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1153,
+    "expression": "addEventListener('click', () => overlay.remove());"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1156,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1217,
+    "expression": "addEventListener('keydown', (ev) => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1247,
+    "expression": "addEventListener(\"mouseenter\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1258,
+    "expression": "addEventListener(\"mouseleave\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1264,
+    "expression": "addEventListener(\"mousemove\", /** @param {MouseEvent} e */(e) => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1322,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1359,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1504,
+    "expression": "addEventListener(\"click\", () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1884,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2179,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2221,
+    "expression": "addEventListener('input', () => {"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 609,
+    "expression": "addEventListener('keydown', (e) => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 154,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 210,
+    "expression": "addEventListener('click', () => overlay.remove());"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 211,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 252,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 294,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 365,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 406,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 469,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 478,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 518,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 553,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 564,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 617,
+    "expression": "addEventListener('focus', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 621,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 677,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 713,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 298,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 306,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/tiles/intro-tile.js",
+    "line": 238,
+    "expression": "addEventListener('click', () => {"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 223,
+    "expression": "addEventListener('click', evaluate);"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 224,
+    "expression": "addEventListener('keydown', (e) => { if (e.key === 'Enter') evaluate(); });"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 126,
+    "expression": "addEventListener('click', onClick);"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 398,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 517,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 552,
+    "expression": "addEventListener('keydown', (e) => {"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 560,
+    "expression": "addEventListener(\"click\", (e) => {"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 988,
+    "expression": "addEventListener('sandwichLineMastered', onLineMastered);"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 1176,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 29,
+    "expression": "addEventListener(e, _onFirstGesture, { capture: true, once: false }));"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 39,
+    "expression": "addEventListener(event, value);"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 227,
+    "expression": "addEventListener(event, listener, options);"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 249,
+    "expression": "addEventListener(event, delegatedHandler);"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 263,
+    "expression": "addEventListener('DOMContentLoaded', onReady, { once: true });"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 47,
+    "expression": "dispatchEvent(new CustomEvent('vocabMastered', { detail: { key } }));"
+  },
+  {
+    "source": "src/utils/mirror-toggle.js",
+    "line": 177,
+    "expression": "addEventListener('click', (e) => {"
+  },
+  {
+    "source": "src/utils/mirror-toggle.js",
+    "line": 242,
+    "expression": "addEventListener('click', () => {"
+  }
+]

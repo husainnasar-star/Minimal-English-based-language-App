@@ -1,0 +1,52 @@
+[
+  {
+    "source": "src/core/navigation.js",
+    "line": 100,
+    "expression": "\"/mascots/kitobcha.png"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 64,
+    "expression": "\"/mascots/kitobcha.png"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 663,
+    "expression": "'/audio_assets/unit_01/vocab/V_U01_L01_hello.mp3"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 187,
+    "expression": "`/audio_assets/${unitFolder}/lesson_dialogues/${turn.audio_id}.mp3"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 684,
+    "expression": "`/audio_assets/${unitFolder}/lesson_dialogues/${audioId}.mp3"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 693,
+    "expression": "`./audio_assets/${unitFolder}/lesson_dialogues/${audioId}.mp3"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 887,
+    "expression": "`/audio_assets/${unitFolder}/lesson_dialogues/${turn.audio_id}.mp3"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1810,
+    "expression": "`/audio_assets/${unitFolder}/lesson_dialogues/${turn.audio_id}.mp3"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 275,
+    "expression": "\"/mascots/kitobcha.png"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 466,
+    "expression": "\".png"
+  }
+]

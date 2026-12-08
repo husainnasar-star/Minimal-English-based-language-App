@@ -1,0 +1,1322 @@
+[
+  {
+    "cardId": "V_U00_L01_hello",
+    "dialogueId": "U00_L01_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U00_L01_good_morning",
+    "dialogueId": "U00_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U00_L01_yes",
+    "dialogueId": "U00_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U00_L01_no",
+    "dialogueId": "U00_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U00_L01_goodbye",
+    "dialogueId": "U00_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U00_L01_good_evening",
+    "dialogueId": "U00_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L01_my_name_is",
+    "dialogueId": "U01_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L01_i_am",
+    "dialogueId": "U01_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L01_a_student",
+    "dialogueId": "U01_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L01_i_am_a_student",
+    "dialogueId": "U01_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L02_nice_to_meet_you",
+    "dialogueId": "U01_L02_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L02_you_are",
+    "dialogueId": "U01_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L02_a_teacher",
+    "dialogueId": "U01_L02_D01",
+    "lineIndex": 8,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L02_he_is",
+    "dialogueId": "U01_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L02_she_is",
+    "dialogueId": "U01_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L02_your",
+    "dialogueId": "U01_L02_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L03_we_are",
+    "dialogueId": "U01_L03_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L03_they_are",
+    "dialogueId": "U01_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L03_his_father",
+    "dialogueId": "U01_L03_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L03_her_mother",
+    "dialogueId": "U01_L03_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L03_my_brother",
+    "dialogueId": "U01_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_L03_my_sister",
+    "dialogueId": "U01_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L01_i_have",
+    "dialogueId": "U01_PLUS_L01_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L01_he_has",
+    "dialogueId": "U01_PLUS_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L01_a_book",
+    "dialogueId": "U01_PLUS_L01_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L01_a_bag",
+    "dialogueId": "U01_PLUS_L01_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L01_a_car",
+    "dialogueId": "U01_PLUS_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L01_a_house",
+    "dialogueId": "U01_PLUS_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L02_i_don_t_have",
+    "dialogueId": "U01_PLUS_L02_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L02_he_doesn_t_have",
+    "dialogueId": "U01_PLUS_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L02_a_pen",
+    "dialogueId": "U01_PLUS_L02_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L02_a_phone",
+    "dialogueId": "U01_PLUS_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L02_a_computer",
+    "dialogueId": "U01_PLUS_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L02_a_dog",
+    "dialogueId": "U01_PLUS_L02_D01",
+    "lineIndex": 8,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L03_do_you_have",
+    "dialogueId": "U01_PLUS_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L03_does_she_have",
+    "dialogueId": "U01_PLUS_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L03_yes_i_do",
+    "dialogueId": "U01_PLUS_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L03_no_i_don_t",
+    "dialogueId": "U01_PLUS_L03_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L03_a_cat",
+    "dialogueId": "U01_PLUS_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U01_PLUS_L03_a_pet",
+    "dialogueId": "U01_PLUS_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L01_i_wake_up",
+    "dialogueId": "U02_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L01_i_get_dressed",
+    "dialogueId": "U02_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L01_i_have_breakfast",
+    "dialogueId": "U02_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L01_i_leave_the_house",
+    "dialogueId": "U02_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L01_in_the_morning",
+    "dialogueId": "U02_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L01_at_seven",
+    "dialogueId": "U02_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L02_i_am_working",
+    "dialogueId": "U02_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L02_i_am_studying",
+    "dialogueId": "U02_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L02_i_am_watching_tv",
+    "dialogueId": "U02_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L02_i_am_reading",
+    "dialogueId": "U02_L02_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L02_now",
+    "dialogueId": "U02_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L02_at_school",
+    "dialogueId": "U02_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L03_always",
+    "dialogueId": "U02_L03_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L03_usually",
+    "dialogueId": "U02_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L03_sometimes",
+    "dialogueId": "U02_L03_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L03_never",
+    "dialogueId": "U02_L03_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L03_play_sports",
+    "dialogueId": "U02_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L03_every_day",
+    "dialogueId": "U02_L03_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L04_i_don_t",
+    "dialogueId": "U02_L04_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L04_he_doesn_t",
+    "dialogueId": "U02_L04_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L04_do_you",
+    "dialogueId": "U02_L04_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L04_does_she",
+    "dialogueId": "U02_L04_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L04_go_to_sleep",
+    "dialogueId": "U02_L04_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U02_L04_early",
+    "dialogueId": "U02_L04_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L01_i_like_pizza",
+    "dialogueId": "U03_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L01_i_love_chocolate",
+    "dialogueId": "U03_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L01_i_hate",
+    "dialogueId": "U03_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L01_pizza",
+    "dialogueId": "U03_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L01_chocolate",
+    "dialogueId": "U03_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L01_delicious",
+    "dialogueId": "U03_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L02_i_like_reading",
+    "dialogueId": "U03_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L02_playing",
+    "dialogueId": "U03_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L02_watching",
+    "dialogueId": "U03_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L02_swimming",
+    "dialogueId": "U03_L02_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L02_studying",
+    "dialogueId": "U03_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L02_cooking",
+    "dialogueId": "U03_L02_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L03_do_you_like",
+    "dialogueId": "U03_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L03_what_do_you_like",
+    "dialogueId": "U03_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L03_does_she_like",
+    "dialogueId": "U03_L03_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L03_what_does_he_like",
+    "dialogueId": "U03_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L03_yes_i_do",
+    "dialogueId": "U03_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L03_no_i_don_t",
+    "dialogueId": "U03_L03_D01",
+    "lineIndex": 8,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L04_friendly_people",
+    "dialogueId": "U03_L04_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L04_kind_teachers",
+    "dialogueId": "U03_L04_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L04_funny_movies",
+    "dialogueId": "U03_L04_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L04_smart_students",
+    "dialogueId": "U03_L04_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L04_quiet_places",
+    "dialogueId": "U03_L04_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U03_L04_helpful_friends",
+    "dialogueId": "U03_L04_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L01_i_was_happy",
+    "dialogueId": "U04_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L01_she_was_tired",
+    "dialogueId": "U04_L01_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L01_we_were_excited",
+    "dialogueId": "U04_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L01_he_wasn_t_nervous",
+    "dialogueId": "U04_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L01_they_weren_t_sad",
+    "dialogueId": "U04_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L01_yesterday",
+    "dialogueId": "U04_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L02_i_was_at_the_museum",
+    "dialogueId": "U04_L02_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L02_she_was_at_the_party",
+    "dialogueId": "U04_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L02_we_were_at_the_beach",
+    "dialogueId": "U04_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L02_they_were_at_the_park",
+    "dialogueId": "U04_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L02_yesterday_evening",
+    "dialogueId": "U04_L02_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L02_last_week",
+    "dialogueId": "U04_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L03_all_morning",
+    "dialogueId": "U04_L03_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L03_all_day",
+    "dialogueId": "U04_L03_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L03_all_evening",
+    "dialogueId": "U04_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L03_last_night",
+    "dialogueId": "U04_L03_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L03_last_week",
+    "dialogueId": "U04_L03_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L03_yesterday_afternoon",
+    "dialogueId": "U04_L03_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L04_wasn_t",
+    "dialogueId": "U04_L04_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L04_weren_t",
+    "dialogueId": "U04_L04_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L04_was_he",
+    "dialogueId": "U04_L04_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L04_were_you",
+    "dialogueId": "U04_L04_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L04_yes_i_was",
+    "dialogueId": "U04_L04_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L04_no_i_wasn_t",
+    "dialogueId": "U04_L04_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L05_i_was_angry",
+    "dialogueId": "U04_L05_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L05_i_was_upset",
+    "dialogueId": "U04_L05_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L05_i_was_worried",
+    "dialogueId": "U04_L05_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L05_i_was_surprised",
+    "dialogueId": "U04_L05_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L05_because",
+    "dialogueId": "U04_L05_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U04_L05_and",
+    "dialogueId": "U04_L05_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L01_i_played_football",
+    "dialogueId": "U05_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L01_i_watched_tv",
+    "dialogueId": "U05_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L01_i_visited_the_museum",
+    "dialogueId": "U05_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L01_i_walked_home",
+    "dialogueId": "U05_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L01_i_talked_to_my_friends",
+    "dialogueId": "U05_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L01_i_cleaned_my_room",
+    "dialogueId": "U05_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L02_i_didn_t_play",
+    "dialogueId": "U05_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L02_she_didn_t_visit",
+    "dialogueId": "U05_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L02_did_you_work",
+    "dialogueId": "U05_L02_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L02_did_they_watch",
+    "dialogueId": "U05_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L02_yes_i_did",
+    "dialogueId": "U05_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U05_L02_no_i_didn_t",
+    "dialogueId": "U05_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L01_i_went",
+    "dialogueId": "U06_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L01_i_ate",
+    "dialogueId": "U06_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L01_i_saw",
+    "dialogueId": "U06_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L01_i_bought",
+    "dialogueId": "U06_L01_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L01_i_made",
+    "dialogueId": "U06_L01_D01",
+    "lineIndex": 8,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L01_because",
+    "dialogueId": "U06_L01_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L02_i_didn_t_go",
+    "dialogueId": "U06_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L02_she_didn_t_eat",
+    "dialogueId": "U06_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L02_did_you_see",
+    "dialogueId": "U06_L02_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L02_did_they_buy",
+    "dialogueId": "U06_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L02_what_did_you_make",
+    "dialogueId": "U06_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U06_L02_where_did_he_go",
+    "dialogueId": "U06_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L01_i_went_to_the_beach",
+    "dialogueId": "U07_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L01_i_took_photos",
+    "dialogueId": "U07_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L01_i_bought_presents",
+    "dialogueId": "U07_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L01_we_did_water_sports",
+    "dialogueId": "U07_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L01_we_rode_a_bike",
+    "dialogueId": "U07_L01_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L01_we_stayed_at_a_hotel",
+    "dialogueId": "U07_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L02_two_days_ago",
+    "dialogueId": "U07_L02_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L02_a_week_ago",
+    "dialogueId": "U07_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L02_last_summer",
+    "dialogueId": "U07_L02_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L02_i_came",
+    "dialogueId": "U07_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L02_i_lay",
+    "dialogueId": "U07_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U07_L02_i_saw",
+    "dialogueId": "U07_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L01_there_is_a_bed",
+    "dialogueId": "U08_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L01_there_are_chairs",
+    "dialogueId": "U08_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L01_a_desk",
+    "dialogueId": "U08_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L01_a_wardrobe",
+    "dialogueId": "U08_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L01_a_mirror",
+    "dialogueId": "U08_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L01_my_bedroom",
+    "dialogueId": "U08_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L02_like_to_draw_pictures",
+    "dialogueId": "U08_L02_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L02_listen_to_music",
+    "dialogueId": "U08_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L02_play_computer_games",
+    "dialogueId": "U08_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L02_play_the_guitar",
+    "dialogueId": "U08_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L02_write_a_diary",
+    "dialogueId": "U08_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L02_read_a_blog",
+    "dialogueId": "U08_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L03_everyone_is_here",
+    "dialogueId": "U08_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L03_everything_is_tidy",
+    "dialogueId": "U08_L03_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L03_someone_is_at_the_door",
+    "dialogueId": "U08_L03_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L03_there_is_nothing_to_do",
+    "dialogueId": "U08_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L03_there_isn_t_anyone_here",
+    "dialogueId": "U08_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U08_L03_i_don_t_have_anything",
+    "dialogueId": "U08_L03_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L01_this_is_my_shirt",
+    "dialogueId": "U09_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L01_these_are_his_shoes",
+    "dialogueId": "U09_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L01_your_jacket",
+    "dialogueId": "U09_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L01_her_scarf",
+    "dialogueId": "U09_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L01_our_socks",
+    "dialogueId": "U09_L01_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L01_their_pants",
+    "dialogueId": "U09_L01_D01",
+    "lineIndex": 8,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L02_the_boots_are_leather",
+    "dialogueId": "U09_L02_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L02_my_shirt_is_cotton",
+    "dialogueId": "U09_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L02_the_jumper_is_wool",
+    "dialogueId": "U09_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L02_this_is_mine",
+    "dialogueId": "U09_L02_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L02_these_are_yours",
+    "dialogueId": "U09_L02_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L02_that_is_hers",
+    "dialogueId": "U09_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L03_whose_scarf_is_this",
+    "dialogueId": "U09_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L03_it_is_mine",
+    "dialogueId": "U09_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L03_is_this_yours",
+    "dialogueId": "U09_L03_D01",
+    "lineIndex": 0,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L03_it_is_hers",
+    "dialogueId": "U09_L03_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L03_these_are_ours",
+    "dialogueId": "U09_L03_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U09_L03_those_are_theirs",
+    "dialogueId": "U09_L03_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L01_bought_for_the_party",
+    "dialogueId": "U10_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L01_biscuits_for_breakfast",
+    "dialogueId": "U10_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L01_earrings_for_my_mother",
+    "dialogueId": "U10_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L01_to_wear_at_the_party",
+    "dialogueId": "U10_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L01_to_buy_some_cheese",
+    "dialogueId": "U10_L01_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L01_because_of_the_sale",
+    "dialogueId": "U10_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L02_a_few_coins",
+    "dialogueId": "U10_L02_D01",
+    "lineIndex": 7,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L02_a_few_biscuits",
+    "dialogueId": "U10_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L02_a_bit_of_money",
+    "dialogueId": "U10_L02_D01",
+    "lineIndex": 4,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L02_a_bit_of_cheese",
+    "dialogueId": "U10_L02_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L02_a_lot_of_jewellery",
+    "dialogueId": "U10_L02_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L02_some_make_up",
+    "dialogueId": "U10_L02_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L03_sold_for",
+    "dialogueId": "U10_L03_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L03_finished_for_monday",
+    "dialogueId": "U10_L03_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L03_famous_for_food",
+    "dialogueId": "U10_L03_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L03_word_for",
+    "dialogueId": "U10_L03_D01",
+    "lineIndex": 6,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L03_how_much_is_this",
+    "dialogueId": "U10_L03_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U10_L03_can_i_have_the_bill",
+    "dialogueId": "U10_L03_D01",
+    "lineIndex": 8,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U11_L01_i_have_visited",
+    "dialogueId": "U11_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U11_L01_she_has_eaten",
+    "dialogueId": "U11_L01_D01",
+    "lineIndex": 8,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U11_L01_we_have_seen",
+    "dialogueId": "U11_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U11_L01_never",
+    "dialogueId": "U11_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U11_L01_before",
+    "dialogueId": "U11_L01_D01",
+    "lineIndex": 3,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U11_L01_many_times",
+    "dialogueId": "U11_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U12_L01_i_m_going_to_study",
+    "dialogueId": "U12_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U12_L01_she_s_going_to_travel",
+    "dialogueId": "U12_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U12_L01_we_re_going_to_eat",
+    "dialogueId": "U12_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U12_L01_he_is_going_to_work",
+    "dialogueId": "U12_L01_D01",
+    "lineIndex": 5,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U12_L01_tomorrow",
+    "dialogueId": "U12_L01_D01",
+    "lineIndex": 1,
+    "status": "valid"
+  },
+  {
+    "cardId": "V_U12_L01_next_week",
+    "dialogueId": "U12_L01_D01",
+    "lineIndex": 2,
+    "status": "valid"
+  }
+]

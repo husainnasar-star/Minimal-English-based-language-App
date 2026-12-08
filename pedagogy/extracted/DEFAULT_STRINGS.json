@@ -1,0 +1,69 @@
+{
+  "title": {
+    "uz": "⚡ Tezkor o'yin: So'z turini top!",
+    "en": "Speed Game: Identify the Part of Speech!"
+  },
+  "instruction": {
+    "uz": "Har bir so'zning turini aniqlash uchun 4 soniya vaqtingiz bor",
+    "en": "You have 4 seconds to identify each word's part of speech"
+  },
+  "categories": {
+    "verb": {
+      "uz": "Fe'l",
+      "en": "Verb",
+      "icon": "🔴"
+    },
+    "subject": {
+      "uz": "Ega",
+      "en": "Subject/Noun",
+      "icon": "🟠"
+    },
+    "adjective": {
+      "uz": "Sifat",
+      "en": "Adjective",
+      "icon": "🟣"
+    },
+    "time": {
+      "uz": "Vaqt",
+      "en": "Time/Adverb",
+      "icon": "🟡"
+    },
+    "place": {
+      "uz": "Joy",
+      "en": "Place",
+      "icon": "🟢"
+    }
+  },
+  "feedback": {
+    "correct": {
+      "uz": "✓ To'g'ri!",
+      "en": "Correct!"
+    },
+    "wrong": {
+      "uz": "✗ Noto'g'ri",
+      "en": "Wrong"
+    },
+    "timeout": {
+      "uz": "⏱ Vaqt tugadi!",
+      "en": "Time's up!"
+    }
+  },
+  "results": {
+    "title": {
+      "uz": "Natija",
+      "en": "Results"
+    },
+    "score": {
+      "uz": "Ball",
+      "en": "Score"
+    }
+  },
+  "reviewVocab": {
+    "uz": "📖 So'zlarni ko'rib chiqish",
+    "en": "Review vocabulary"
+  },
+  "ready": {
+    "uz": "✓ Tayyorman!",
+    "en": "I'm ready!"
+  }
+}

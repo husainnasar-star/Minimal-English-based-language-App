@@ -1,0 +1,4758 @@
+{
+  "unit_id": "U02",
+  "unit_title": "Daily Routines",
+  "scalability_level": 2,
+  "grammar_focus": "Present Simple",
+  "recycling": {
+    "mandatory": {},
+    "ratio_target": {
+      "min": 0.2,
+      "max": 0.4
+    }
+  },
+  "mission": {
+    "mission_id": "U02_M01",
+    "flow_model": "sandwich",
+    "target_vocab": [
+      "I wake up",
+      "I get dressed",
+      "I have breakfast",
+      "I leave the house",
+      "in the morning",
+      "at seven",
+      "I am working",
+      "I am studying",
+      "I am watching TV",
+      "I am reading",
+      "now",
+      "at school",
+      "always",
+      "usually",
+      "sometimes",
+      "never",
+      "play sports",
+      "every day",
+      "I don't",
+      "He doesn't",
+      "Do you",
+      "Does she",
+      "go to sleep",
+      "early"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "form": "affirmative",
+        "target_vocab": [
+          "I wake up",
+          "I get dressed",
+          "I have breakfast",
+          "I leave the house",
+          "in the morning",
+          "at seven",
+          "I am working",
+          "I am studying",
+          "I am watching TV"
+        ],
+        "dialogue_id": "U02_L01_D01",
+        "pressure_id": "U02_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 2,
+        "form": "negative",
+        "target_vocab": [
+          "I am watching TV",
+          "I am reading",
+          "now",
+          "at school",
+          "always",
+          "usually",
+          "sometimes",
+          "never",
+          "play sports"
+        ],
+        "dialogue_id": "U02_L01_D01",
+        "pressure_id": "U02_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 3,
+        "form": "interrogative",
+        "target_vocab": [
+          "play sports",
+          "every day",
+          "I don't",
+          "He doesn't",
+          "Do you",
+          "Does she",
+          "go to sleep",
+          "early"
+        ],
+        "dialogue_id": "U02_L01_D01",
+        "pressure_id": "U02_L01_D01_1",
+        "mirror_mode": true
+      }
+    ],
+    "mastery_dialogue_id": "U02_L01_D01_1"
+  },
+  "contrastive_turns": [
+    {
+      "stage": 1,
+      "focus": "3rd Person Singular '-s' (Pattern L5)",
+      "dialogue_id": "U02_L01_D01",
+      "speaker_a": {
+        "text": "I \\<blue\\>wake up\\</blue\\> at seven.",
+        "speaker": "Daniel"
+      },
+      "speaker_b": {
+        "text": "My father \\<red\\>wakes up\\</red\\> at seven too.",
+        "speaker": "Daniel"
+      },
+      "highlights": []
+    },
+    {
+      "stage": 1,
+      "focus": "Routine (Present Simple) vs Current Action (Present Continuous)",
+      "dialogue_id": "U02_L02_D01",
+      "speaker_a": {
+        "text": "I \\<blue\\>read\\</blue\\> in the morning.",
+        "speaker": "Sara"
+      },
+      "speaker_b": {
+        "text": "I \\<red\\>am watching\\</red\\> TV now!",
+        "speaker": "Sara"
+      },
+      "highlights": []
+    },
+    {
+      "stage": 1,
+      "focus": "Frequency Adverb Opposites",
+      "dialogue_id": "U02_L03_D01",
+      "speaker_a": {
+        "text": "I \\<blue\\>sometimes\\</blue\\> play tennis.",
+        "speaker": "Daniel"
+      },
+      "speaker_b": {
+        "text": "I \\<red\\>never\\</red\\> play sports.",
+        "speaker": "Nora"
+      },
+      "highlights": []
+    },
+    {
+      "stage": 1,
+      "focus": "Dropped 3rd Person '-s' with Auxiliary (Double-Conjugation Trap)",
+      "dialogue_id": "U02_L04_D01",
+      "speaker_a": {
+        "text": "He always wake\\<blue\\>s\\</blue\\> up at ten. *(Note: Used synonymous verb 'wakes' vs 'goes' to highlight morphological shift clearly across the dialogue spine).*",
+        "speaker": "Adam"
+      },
+      "speaker_b": {
+        "text": "He doesn't \\<red\\>wake\\</red\\> up early\\!",
+        "speaker": "Sara"
+      },
+      "highlights": []
+    }
+  ],
+  "dialogues": {
+    "U02_L01_D01": {
+      "id": "U02_L01_D01",
+      "title": "Morning Routine",
+      "setting": "School hallway.",
+      "characters": [
+        "Adam",
+        "Daniel"
+      ],
+      "wsww": {
+        "who": "Adam and Daniel",
+        "situation": "Talking about their morning habits.",
+        "where": "School hallway.",
+        "when": "Morning."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Adam",
+          "line": "Hello, Daniel. Are you tired?",
+          "line_uz": "Salom, Daniel. Siz charchaganmisiz?",
+          "mirror": "Salom, Daniel. Siz charchaganmisiz?",
+          "target": [],
+          "mastery_key": "U02_L01_D01_0",
+          "audio_id": "U02_L01_D01_L0"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Good morning. Yes, I am tired. I wake up at seven.",
+          "line_uz": "Xayrli tong. Ha, men charchaganman. Men soat yettida uyg'onaman.",
+          "mirror": "Good morning. Yes, I am tired. I [uyg'onaman] [soat yettida].",
+          "target": [],
+          "mastery_key": "U02_L01_D01_1",
+          "audio_id": "U02_L01_D01_L1"
+        },
+        {
+          "speaker": "Adam",
+          "line": "At seven? I wake up in the morning, but not at seven!",
+          "line_uz": "Soat yettidami? Men ertalab uyg'onaman, lekin soat yettida emas!",
+          "mirror": "[Soat yettida?] I [uyg'onaman] [ertalab], but not [soat yettida]!",
+          "target": [],
+          "mastery_key": "U02_L01_D01_2",
+          "audio_id": "U02_L01_D01_L2"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "My father wakes up at seven too. He leaves the house early.",
+          "line_uz": "Mening otam ham soat yettida uyg'onadi. U uydan erta chiqadi.",
+          "mirror": "My father [uyg'onadi] [soat yettida] too. He [chiqadi] the house early.",
+          "target": [],
+          "mastery_key": "U02_L01_D01_3",
+          "audio_id": "U02_L01_D01_L3"
+        },
+        {
+          "speaker": "Adam",
+          "line": "I get dressed, and I have breakfast.",
+          "line_uz": "Men kiyinaman va men nonushta qilaman.",
+          "mirror": "I [kiyinaman], and I [nonushta qilaman].",
+          "target": [],
+          "mastery_key": "U02_L01_D01_4",
+          "audio_id": "U02_L01_D01_L4"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Is your breakfast good?",
+          "line_uz": "Sizning nonushtangiz yaxshimi?",
+          "mirror": "Is your breakfast good?",
+          "target": [],
+          "mastery_key": "U02_L01_D01_5",
+          "audio_id": "U02_L01_D01_L5"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Yes. Then I leave the house.",
+          "line_uz": "Ha. Keyin men uydan chiqaman.",
+          "mirror": "Yes. Then I [uydan chiqaman].",
+          "target": [],
+          "mastery_key": "U02_L01_D01_6",
+          "audio_id": "U02_L01_D01_L6"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "You are lucky.",
+          "line_uz": "Siz omadlisiz.",
+          "mirror": "You are lucky.",
+          "target": [],
+          "mastery_key": "U02_L01_D01_7",
+          "audio_id": "U02_L01_D01_L7"
+        }
+      ]
+    },
+    "U02_L02_D01": {
+      "id": "U02_L02_D01",
+      "title": "Actions Happening Now",
+      "setting": "Phone call.",
+      "characters": [
+        "Sara",
+        "Nora"
+      ],
+      "wsww": {
+        "who": "Sara and Nora",
+        "situation": "Sara is calling Nora.",
+        "where": "Phone call.",
+        "when": "Saturday morning."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Sara",
+          "line": "Hello, Nora. Where are you?",
+          "line_uz": "Salom, Nora. Siz qayerdasiz?",
+          "mirror": "Salom, Nora. Siz qayerdasiz?",
+          "target": [],
+          "mastery_key": "U02_L02_D01_0",
+          "audio_id": "U02_L02_D01_L0"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Hello, Sara. I am at school.",
+          "line_uz": "Salom, Sara. Men maktabdaman.",
+          "mirror": "Hello, Sara. I am [maktabda].",
+          "target": [],
+          "mastery_key": "U02_L02_D01_1",
+          "audio_id": "U02_L02_D01_L1"
+        },
+        {
+          "speaker": "Sara",
+          "line": "At school? Are you studying?",
+          "line_uz": "Maktabdami? Siz o'qiyapsizmi?",
+          "mirror": "[Maktabda?] Are you [o'qiyapsiz?]",
+          "target": [],
+          "mastery_key": "U02_L02_D01_2",
+          "audio_id": "U02_L02_D01_L2"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Yes, I am studying now.",
+          "line_uz": "Ha, men hozir o'qiyapman.",
+          "mirror": "Yes, I am [o'qiyapman] now.",
+          "target": [],
+          "mastery_key": "U02_L02_D01_3",
+          "audio_id": "U02_L02_D01_L3"
+        },
+        {
+          "speaker": "Sara",
+          "line": "I read in the morning, but I am watching TV now!",
+          "line_uz": "Men ertalab o'qiyman, lekin men hozir televizor ko'ryapman!",
+          "mirror": "I read in the morning, but I am [televizor ko'ryapman] now!",
+          "target": [],
+          "mastery_key": "U02_L02_D01_4",
+          "audio_id": "U02_L02_D01_L4"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Is Adam at home?",
+          "line_uz": "Adam uydami?",
+          "mirror": "Is Adam at home?",
+          "target": [],
+          "mastery_key": "U02_L02_D01_5",
+          "audio_id": "U02_L02_D01_L5"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Yes, he is. He is working.",
+          "line_uz": "Ha, u uyda. U ishlayapti.",
+          "mirror": "Yes, he is. He is [ishlayapti].",
+          "target": [],
+          "mastery_key": "U02_L02_D01_6",
+          "audio_id": "U02_L02_D01_L6"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Okay, I am reading now. Goodbye!",
+          "line_uz": "Yaxshi, men hozir o'qiyapman. Xayr!",
+          "mirror": "Okay, I am [o'qiyapman] now. Goodbye!",
+          "target": [],
+          "mastery_key": "U02_L02_D01_7",
+          "audio_id": "U02_L02_D01_L7"
+        }
+      ]
+    },
+    "U02_L03_D01": {
+      "id": "U02_L03_D01",
+      "title": "Habits & Frequency",
+      "setting": "School gym.",
+      "characters": [
+        "Nora",
+        "Daniel"
+      ],
+      "wsww": {
+        "who": "Nora and Daniel",
+        "situation": "Discussing daily physical activities and habits.",
+        "where": "School gym.",
+        "when": "Afternoon."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Nora",
+          "line": "Hello, Daniel. Do you play sports?",
+          "line_uz": "Salom, Daniel. Siz sport o'ynaysizmi?",
+          "mirror": "Salom, Daniel. [Siz sport o'ynaysizmi?]",
+          "target": [],
+          "mastery_key": "U02_L03_D01_0",
+          "audio_id": "U02_L03_D01_L0"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Hi, Nora. Yes, I usually play sports in the afternoon.",
+          "line_uz": "Salom, Nora. Ha, men odatda tushdan keyin sport o'ynayman.",
+          "mirror": "Hi, Nora. Yes, I [odatda] play sports in the afternoon.",
+          "target": [],
+          "mastery_key": "U02_L03_D01_1",
+          "audio_id": "U02_L03_D01_L1"
+        },
+        {
+          "speaker": "Nora",
+          "line": "I never play sports. I am usually tired.",
+          "line_uz": "Men hech qachon sport o'ynamayman. Men odatda charchaganman.",
+          "mirror": "I [hech qachon] play sports. I am [odatda] tired.",
+          "target": [],
+          "mastery_key": "U02_L03_D01_2",
+          "audio_id": "U02_L03_D01_L2"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "That is bad! I play sports every day.",
+          "line_uz": "Bu yomon! Men har kuni sport o'ynayman.",
+          "mirror": "That is bad! I play sports [har kuni].",
+          "target": [],
+          "mastery_key": "U02_L03_D01_3",
+          "audio_id": "U02_L03_D01_L3"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Every day? You are very active.",
+          "line_uz": "Har kunimi? Siz juda faolsiz.",
+          "mirror": "[Har kuni?] You are very active.",
+          "target": [],
+          "mastery_key": "U02_L03_D01_4",
+          "audio_id": "U02_L03_D01_L4"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Yes. I always play football, and I sometimes play tennis.",
+          "line_uz": "Ha. Men doim futbol o'ynayman va men ba'zida tennis o'ynayman.",
+          "mirror": "Yes. I [doim] play football, and I [ba'zida] play tennis.",
+          "target": [],
+          "mastery_key": "U02_L03_D01_5",
+          "audio_id": "U02_L03_D01_L5"
+        },
+        {
+          "speaker": "Nora",
+          "line": "I sometimes watch football on TV.",
+          "line_uz": "Men ba'zida televizorda futbol ko'raman.",
+          "mirror": "I [ba'zida] watch football on TV.",
+          "target": [],
+          "mastery_key": "U02_L03_D01_6",
+          "audio_id": "U02_L03_D01_L6"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Watching is good, but playing is better!",
+          "line_uz": "Ko'rish yaxshi, lekin o'ynash yaxshiroq!",
+          "mirror": "Watching is good, but playing is better!",
+          "target": [],
+          "mastery_key": "U02_L03_D01_7",
+          "audio_id": "U02_L03_D01_L7"
+        }
+      ]
+    },
+    "U02_L04_D01": {
+      "id": "U02_L04_D01",
+      "title": "Questions & Negatives",
+      "setting": "School cafeteria.",
+      "characters": [
+        "Sara",
+        "Adam"
+      ],
+      "wsww": {
+        "who": "Sara and Adam",
+        "situation": "Discussing sleep habits because Adam looks exhausted.",
+        "where": "School cafeteria.",
+        "when": "Morning."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Sara",
+          "line": "Good morning, Adam. You look tired. Do you go to sleep early?",
+          "line_uz": "Xayrli tong, Adam. Siz charchagan ko'rinasiz. Siz erta uxlagani borasizmi?",
+          "mirror": "Good morning, Adam. You look tired. [Siz erta uxlagani borasizmi?]",
+          "target": [],
+          "mastery_key": "U02_L04_D01_0",
+          "audio_id": "U02_L04_D01_L0"
+        },
+        {
+          "speaker": "Adam",
+          "line": "No, I don't. I don't go to sleep early.",
+          "line_uz": "Yo'q, men unday qilmayman. Men erta uxlagani bormayman.",
+          "mirror": "No, I don't. I don't [go to sleep] early.",
+          "target": [],
+          "mastery_key": "U02_L04_D01_1",
+          "audio_id": "U02_L04_D01_L1"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Why not? Does your brother go to sleep early?",
+          "line_uz": "Nega yo'q? Akangiz erta uxlagani boradimi?",
+          "mirror": "Why not? [Akangiz erta uxlagani boradimi?]",
+          "target": [],
+          "mastery_key": "U02_L04_D01_2",
+          "audio_id": "U02_L04_D01_L2"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Yes, he does. He always goes to sleep at ten.",
+          "line_uz": "Ha, shunday. U doim soat o'nda uxlagani boradi.",
+          "mirror": "Yes, he does. He [doim] [goes to sleep] [soat o'nda].",
+          "target": [],
+          "mastery_key": "U02_L04_D01_3",
+          "audio_id": "U02_L04_D01_L3"
+        },
+        {
+          "speaker": "Sara",
+          "line": "But he doesn't wake up early\\!",
+          "line_uz": "Lekin u erta uyg'onmaydi\\!",
+          "mirror": "But he doesn't [uyg'onadi] early\\!",
+          "target": [],
+          "mastery_key": "U02_L04_D01_4",
+          "audio_id": "U02_L04_D01_L4"
+        },
+        {
+          "speaker": "Adam",
+          "line": "True. He doesn't wake up at seven. I wake up at seven.",
+          "line_uz": "To'g'ri. U soat yettida uyg'onmaydi. Men soat yettida uyg'onaman.",
+          "mirror": "True. He doesn't [uyg'onadi] [soat yettida]. I [uyg'onaman] [soat yettida].",
+          "target": [],
+          "mastery_key": "U02_L04_D01_5",
+          "audio_id": "U02_L04_D01_L5"
+        },
+        {
+          "speaker": "Sara",
+          "line": "I don't wake up at seven. I wake up at eight.",
+          "line_uz": "Men soat yettida uyg'onmayman. Men soat sakkizda uyg'onaman.",
+          "mirror": "I don't [uyg'onaman] [soat yettida]. I [uyg'onaman] [soat sakkizda].",
+          "target": [],
+          "mastery_key": "U02_L04_D01_6",
+          "audio_id": "U02_L04_D01_L6"
+        },
+        {
+          "speaker": "Adam",
+          "line": "You are lucky\\! I am tired every day.",
+          "line_uz": "Omadingiz bor\\! Men har kuni charchaganman.",
+          "mirror": "You are lucky\\! I am tired [har kuni].",
+          "target": [],
+          "mastery_key": "U02_L04_D01_7",
+          "audio_id": "U02_L04_D01_L7"
+        }
+      ]
+    }
+  },
+  "lessons": {
+    "U02_L01": {
+      "lesson_id": "U02_L01",
+      "title": "Morning Routine",
+      "grammar_target": "Morning Routine",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U02_L01_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U02_L01_i_wake_up",
+          "headword": "I wake up",
+          "chunk": "I wake up",
+          "en": "I wake up",
+          "uz": "Men uyg'onaman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U02_L01",
+          "photo_desc": "A person stretching in bed as an alarm clock goes off.",
+          "mirror": "Men uyg'onaman",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L01_D01",
+            "line_index": 1,
+            "speaker": "Daniel",
+            "bubble_text": "Good morning. Yes, I am tired. I wake up at seven."
+          },
+          "trap_data": {
+            "prompt_uz": "U uyg'onadi.",
+            "options": [
+              {
+                "text": "He wakes up",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "He wake up",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L5"
+              },
+              {
+                "text": "He is wake up",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "He waking up",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L5 — 3rd person singular agreement drop."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men uyg'onaman?",
+              "audio": "",
+              "uz_mirror_answer": "Men uyg'onaman",
+              "hybrid_answer": "**I wake up**.",
+              "en_canonical": "I wake up.",
+              "syntax_scaffold": "Men uyg'onaman"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U uyg'onadi.",
+                  "options": [
+                    {
+                      "label": "He wakes up",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "He wake up",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "He is wake up",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "He waking up",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I wake up.",
+              "highlight_tokens": [
+                "I wake up"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I wake up",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L5 — 3rd person singular agreement drop.",
+              "mini_rule": "I wake up"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I wake up.",
+                  "uz": "Men uyg'onaman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men uyg'onaman",
+              "model_answer": "I wake up",
+              "accepted_answers": [
+                "I wake up",
+                "I wake up.",
+                "i wake up"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "He wake up",
+                "message": "Diqqat! To'g'ri javob: 'I wake up'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men uyg'onaman. Inglizcha yozing.",
+              "focus_pattern": "I wake up",
+              "accepted_patterns": [
+                "I wake up",
+                "i wake up"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I wake up' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L01_i_get_dressed",
+          "headword": "I get dressed",
+          "chunk": "I get dressed",
+          "en": "I get dressed",
+          "uz": "Men kiyinaman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U02_L01",
+          "photo_desc": "A person putting on a clean shirt in their bedroom.",
+          "mirror": "Men kiyinaman",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L01_D01",
+            "line_index": 4,
+            "speaker": "Adam",
+            "bubble_text": "I get dressed, and I have breakfast."
+          },
+          "trap_data": {
+            "prompt_uz": "U kiyinadi.",
+            "options": [
+              {
+                "text": "She gets dressed",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "She get dressed",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L5"
+              },
+              {
+                "text": "She is get dressed",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She getting dressed",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L5 — 3rd person singular agreement drop."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men kiyinaman?",
+              "audio": "",
+              "uz_mirror_answer": "Men kiyinaman",
+              "hybrid_answer": "**I get dressed**.",
+              "en_canonical": "I get dressed.",
+              "syntax_scaffold": "Men kiyinaman"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U kiyinadi.",
+                  "options": [
+                    {
+                      "label": "She gets dressed",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "She get dressed",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "She is get dressed",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She getting dressed",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I get dressed.",
+              "highlight_tokens": [
+                "I get dressed"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I get dressed",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L5 — 3rd person singular agreement drop.",
+              "mini_rule": "I get dressed"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I get dressed.",
+                  "uz": "Men kiyinaman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L01_D01",
+                  "source_line": 4,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men kiyinaman",
+              "model_answer": "I get dressed",
+              "accepted_answers": [
+                "I get dressed",
+                "I get dressed.",
+                "i get dressed"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "She get dressed",
+                "message": "Diqqat! To'g'ri javob: 'I get dressed'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L01_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men kiyinaman. Inglizcha yozing.",
+              "focus_pattern": "I get dressed",
+              "accepted_patterns": [
+                "I get dressed",
+                "i get dressed"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I get dressed' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L01_i_have_breakfast",
+          "headword": "I have breakfast",
+          "chunk": "I have breakfast",
+          "en": "I have breakfast",
+          "uz": "Men nonushta qilaman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U02_L01",
+          "photo_desc": "A person sitting at a table eating cereal and drinking juice.",
+          "mirror": "[Men nonushta qilaman] → I have breakfast",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L01_D01",
+            "line_index": 4,
+            "speaker": "Adam",
+            "bubble_text": "I get dressed, and I have breakfast."
+          },
+          "trap_data": {
+            "prompt_uz": "U nonushta qiladi.",
+            "options": [
+              {
+                "text": "He has breakfast",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "He have breakfast",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L5"
+              },
+              {
+                "text": "He is have breakfast",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "He having breakfast",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L5 — 3rd person singular agreement drop."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men nonushta qilaman?",
+              "audio": "",
+              "uz_mirror_answer": "[Men nonushta qilaman] → I have breakfast",
+              "hybrid_answer": "**I have breakfast**.",
+              "en_canonical": "I have breakfast.",
+              "syntax_scaffold": "[Men nonushta qilaman] → I have breakfast"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U nonushta qiladi.",
+                  "options": [
+                    {
+                      "label": "He has breakfast",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "He have breakfast",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "He is have breakfast",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "He having breakfast",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I have breakfast.",
+              "highlight_tokens": [
+                "I have breakfast"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I have breakfast",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L5 — 3rd person singular agreement drop.",
+              "mini_rule": "I have breakfast"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I have breakfast.",
+                  "uz": "Men nonushta qilaman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L01_D01",
+                  "source_line": 4,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men nonushta qilaman",
+              "model_answer": "I have breakfast",
+              "accepted_answers": [
+                "I have breakfast",
+                "I have breakfast.",
+                "i have breakfast"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "He have breakfast",
+                "message": "Diqqat! To'g'ri javob: 'I have breakfast'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L01_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men nonushta qilaman. Inglizcha yozing.",
+              "focus_pattern": "I have breakfast",
+              "accepted_patterns": [
+                "I have breakfast",
+                "i have breakfast"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I have breakfast' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L01_i_leave_the_house",
+          "headword": "I leave the house",
+          "chunk": "I leave the house",
+          "en": "I leave the house",
+          "uz": "Men uydan chiqaman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U02_L01",
+          "photo_desc": "A person walking out of their front door carrying a backpack.",
+          "mirror": "[Men uydan chiqaman] → I leave the house",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L01_D01",
+            "line_index": 6,
+            "speaker": "Adam",
+            "bubble_text": "Yes. Then I leave the house."
+          },
+          "trap_data": {
+            "prompt_uz": "U uydan chiqadi.",
+            "options": [
+              {
+                "text": "She leaves the house",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "She leave the house",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L5"
+              },
+              {
+                "text": "She is leave the house",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She leaving the house",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L5 — 3rd person singular agreement drop."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men uydan chiqaman?",
+              "audio": "",
+              "uz_mirror_answer": "[Men uydan chiqaman] → I leave the house",
+              "hybrid_answer": "**I leave the house**.",
+              "en_canonical": "I leave the house.",
+              "syntax_scaffold": "[Men uydan chiqaman] → I leave the house"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U uydan chiqadi.",
+                  "options": [
+                    {
+                      "label": "She leaves the house",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "She leave the house",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "She is leave the house",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She leaving the house",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I leave the house.",
+              "highlight_tokens": [
+                "I leave the house"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I leave the house",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L5 — 3rd person singular agreement drop.",
+              "mini_rule": "I leave the house"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I leave the house.",
+                  "uz": "Men uydan chiqaman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L01_D01",
+                  "source_line": 6,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men uydan chiqaman",
+              "model_answer": "I leave the house",
+              "accepted_answers": [
+                "I leave the house",
+                "I leave the house.",
+                "i leave the house"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "She leave the house",
+                "message": "Diqqat! To'g'ri javob: 'I leave the house'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L01_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men uydan chiqaman. Inglizcha yozing.",
+              "focus_pattern": "I leave the house",
+              "accepted_patterns": [
+                "I leave the house",
+                "i leave the house"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I leave the house' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L01_in_the_morning",
+          "headword": "in the morning",
+          "chunk": "in the morning",
+          "en": "in the morning",
+          "uz": "ertalab",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U02_L01",
+          "photo_desc": "Sun rising brightly through a window.",
+          "mirror": "[ertalab] → in the morning",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L01_D01",
+            "line_index": 2,
+            "speaker": "Adam",
+            "bubble_text": "At seven? I wake up in the morning, but not at seven!"
+          },
+          "trap_data": {
+            "prompt_uz": "Ertalab.",
+            "options": [
+              {
+                "text": "in the morning",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "on the morning",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "at the morning",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "the morning",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets preposition selection for time expressions — no direct Uzbek equivalent to English 'in/on/at'."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: ertalab?",
+              "audio": "",
+              "uz_mirror_answer": "[ertalab] → in the morning",
+              "hybrid_answer": "**in the morning**.",
+              "en_canonical": "in the morning.",
+              "syntax_scaffold": "[ertalab] → in the morning"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Ertalab.",
+                  "options": [
+                    {
+                      "label": "in the morning",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "on the morning",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "at the morning",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "the morning",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "in the morning.",
+              "highlight_tokens": [
+                "in the morning"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "in the morning",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets preposition selection for time expressions — no direct Uzbek equivalent to English 'in/on/at'.",
+              "mini_rule": "in the morning"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "in the morning.",
+                  "uz": "ertalab",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L01_D01",
+                  "source_line": 2,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: ertalab",
+              "model_answer": "in the morning",
+              "accepted_answers": [
+                "in the morning",
+                "in the morning.",
+                "in the morning"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "on the morning",
+                "message": "Diqqat! To'g'ri javob: 'in the morning'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L01_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: ertalab. Inglizcha yozing.",
+              "focus_pattern": "in the morning",
+              "accepted_patterns": [
+                "in the morning",
+                "in the morning"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'in the morning' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L01_at_seven",
+          "headword": "at seven",
+          "chunk": "at seven",
+          "en": "at seven",
+          "uz": "soat yettida",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U02_L01",
+          "photo_desc": "A wall clock showing exactly 7:00.",
+          "mirror": "[soat yettida] → at seven",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L01_D01",
+            "line_index": 1,
+            "speaker": "Daniel",
+            "bubble_text": "Good morning. Yes, I am tired. I wake up at seven."
+          },
+          "trap_data": {
+            "prompt_uz": "Soat yettida.",
+            "options": [
+              {
+                "text": "at seven",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "in seven",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "on seven",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "seven o'clock",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces 'at' for clock times specifically, separating it from 'in the morning'."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: soat yettida?",
+              "audio": "",
+              "uz_mirror_answer": "[soat yettida] → at seven",
+              "hybrid_answer": "**at seven**.",
+              "en_canonical": "at seven.",
+              "syntax_scaffold": "[soat yettida] → at seven"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Soat yettida.",
+                  "options": [
+                    {
+                      "label": "at seven",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "in seven",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "on seven",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "seven o'clock",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "at seven.",
+              "highlight_tokens": [
+                "at seven"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "at seven",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces 'at' for clock times specifically, separating it from 'in the morning'.",
+              "mini_rule": "at seven"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "at seven.",
+                  "uz": "soat yettida",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: soat yettida",
+              "model_answer": "at seven",
+              "accepted_answers": [
+                "at seven",
+                "at seven.",
+                "at seven"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "in seven",
+                "message": "Diqqat! To'g'ri javob: 'at seven'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: soat yettida. Inglizcha yozing.",
+              "focus_pattern": "at seven",
+              "accepted_patterns": [
+                "at seven",
+                "at seven"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'at seven' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    },
+    "U02_L02": {
+      "lesson_id": "U02_L02",
+      "title": "Actions Happening Now",
+      "grammar_target": "Actions Happening Now",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U02_L02_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U02_L02_i_am_working",
+          "headword": "I am working",
+          "chunk": "I am working",
+          "en": "I am working",
+          "uz": "Men ishlayapman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U02_L02",
+          "photo_desc": "A person at a desk typing intensely on a laptop.",
+          "mirror": "[Men ishlayapman] → I am working",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L02_D01",
+            "line_index": 6,
+            "speaker": "Sara",
+            "bubble_text": "Yes, he is. He is working."
+          },
+          "trap_data": {
+            "prompt_uz": "Men ishlayapman.",
+            "options": [
+              {
+                "text": "I am working",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I working",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "I work now",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I is working",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L1 — omission of the 'be' auxiliary in progressive forms."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men ishlayapman?",
+              "audio": "",
+              "uz_mirror_answer": "[Men ishlayapman] → I am working",
+              "hybrid_answer": "**I am working**.",
+              "en_canonical": "I am working.",
+              "syntax_scaffold": "[Men ishlayapman] → I am working"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men ishlayapman.",
+                  "options": [
+                    {
+                      "label": "I am working",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I working",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I work now",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I is working",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I am working.",
+              "highlight_tokens": [
+                "I am working"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I am working",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L1 — omission of the 'be' auxiliary in progressive forms.",
+              "mini_rule": "I am working"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I am working.",
+                  "uz": "Men ishlayapman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L02_D01",
+                  "source_line": 6,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men ishlayapman",
+              "model_answer": "I am working",
+              "accepted_answers": [
+                "I am working",
+                "I am working.",
+                "i am working"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I working",
+                "message": "Diqqat! To'g'ri javob: 'I am working'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L02_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men ishlayapman. Inglizcha yozing.",
+              "focus_pattern": "I am working",
+              "accepted_patterns": [
+                "I am working",
+                "i am working"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I am working' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L02_i_am_studying",
+          "headword": "I am studying",
+          "chunk": "I am studying",
+          "en": "I am studying",
+          "uz": "Men o'qiyapman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U02_L02",
+          "photo_desc": "A student surrounded by open textbooks, writing notes.",
+          "mirror": "[Men o'qiyapman] → I am studying",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L02_D01",
+            "line_index": 3,
+            "speaker": "Nora",
+            "bubble_text": "Yes, I am studying now."
+          },
+          "trap_data": {
+            "prompt_uz": "Men o'qiyapman.",
+            "options": [
+              {
+                "text": "I am studying",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I studying",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "I study",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I am study",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L1 — auxiliary drop in progressive forms."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men o'qiyapman?",
+              "audio": "",
+              "uz_mirror_answer": "[Men o'qiyapman] → I am studying",
+              "hybrid_answer": "**I am studying**.",
+              "en_canonical": "I am studying.",
+              "syntax_scaffold": "[Men o'qiyapman] → I am studying"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men o'qiyapman.",
+                  "options": [
+                    {
+                      "label": "I am studying",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I studying",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I study",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am study",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I am studying.",
+              "highlight_tokens": [
+                "I am studying"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I am studying",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L1 — auxiliary drop in progressive forms.",
+              "mini_rule": "I am studying"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I am studying.",
+                  "uz": "Men o'qiyapman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L02_D01",
+                  "source_line": 3,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men o'qiyapman",
+              "model_answer": "I am studying",
+              "accepted_answers": [
+                "I am studying",
+                "I am studying.",
+                "i am studying"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I studying",
+                "message": "Diqqat! To'g'ri javob: 'I am studying'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L02_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men o'qiyapman. Inglizcha yozing.",
+              "focus_pattern": "I am studying",
+              "accepted_patterns": [
+                "I am studying",
+                "i am studying"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I am studying' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L02_i_am_watching_tv",
+          "headword": "I am watching TV",
+          "chunk": "I am watching TV",
+          "en": "I am watching TV",
+          "uz": "Men televizor ko'ryapman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U02_L02",
+          "photo_desc": "A person sitting on a sofa looking at a television screen.",
+          "mirror": "[Men televizor ko'ryapman] → I am watching TV",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L02_D01",
+            "line_index": 4,
+            "speaker": "Sara",
+            "bubble_text": "I read in the morning, but I am watching TV now!"
+          },
+          "trap_data": {
+            "prompt_uz": "Men televizor ko'ryapman.",
+            "options": [
+              {
+                "text": "I am watching TV",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I watching TV",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "I am watch TV",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I watch TV",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L1 — auxiliary drop in progressive forms."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men televizor ko'ryapman?",
+              "audio": "",
+              "uz_mirror_answer": "[Men televizor ko'ryapman] → I am watching TV",
+              "hybrid_answer": "**I am watching TV**.",
+              "en_canonical": "I am watching TV.",
+              "syntax_scaffold": "[Men televizor ko'ryapman] → I am watching TV"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men televizor ko'ryapman.",
+                  "options": [
+                    {
+                      "label": "I am watching TV",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I watching TV",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am watch TV",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I watch TV",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I am watching TV.",
+              "highlight_tokens": [
+                "I am watching TV"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I am watching TV",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L1 — auxiliary drop in progressive forms.",
+              "mini_rule": "I am watching TV"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I am watching TV.",
+                  "uz": "Men televizor ko'ryapman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L02_D01",
+                  "source_line": 4,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men televizor ko'ryapman",
+              "model_answer": "I am watching TV",
+              "accepted_answers": [
+                "I am watching TV",
+                "I am watching TV.",
+                "i am watching tv"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I watching TV",
+                "message": "Diqqat! To'g'ri javob: 'I am watching TV'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L02_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men televizor ko'ryapman. Inglizcha yozing.",
+              "focus_pattern": "I am watching TV",
+              "accepted_patterns": [
+                "I am watching TV",
+                "i am watching tv"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I am watching TV' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L02_i_am_reading",
+          "headword": "I am reading",
+          "chunk": "I am reading",
+          "en": "I am reading",
+          "uz": "Men o'qiyapman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U02_L02",
+          "photo_desc": "A person holding a book open, focused on the pages.",
+          "mirror": "[Men o'qiyapman] → I am reading",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L02_D01",
+            "line_index": 7,
+            "speaker": "Nora",
+            "bubble_text": "Okay, I am reading now. Goodbye!"
+          },
+          "trap_data": {
+            "prompt_uz": "Men o'qiyapman.",
+            "options": [
+              {
+                "text": "I am reading",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I reading",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "I read",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I am read",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L1 — auxiliary drop in progressive forms."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men o'qiyapman?",
+              "audio": "",
+              "uz_mirror_answer": "[Men o'qiyapman] → I am reading",
+              "hybrid_answer": "**I am reading**.",
+              "en_canonical": "I am reading.",
+              "syntax_scaffold": "[Men o'qiyapman] → I am reading"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men o'qiyapman.",
+                  "options": [
+                    {
+                      "label": "I am reading",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I reading",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I read",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am read",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I am reading.",
+              "highlight_tokens": [
+                "I am reading"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I am reading",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L1 — auxiliary drop in progressive forms.",
+              "mini_rule": "I am reading"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I am reading.",
+                  "uz": "Men o'qiyapman",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L02_D01",
+                  "source_line": 7,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men o'qiyapman",
+              "model_answer": "I am reading",
+              "accepted_answers": [
+                "I am reading",
+                "I am reading.",
+                "i am reading"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I reading",
+                "message": "Diqqat! To'g'ri javob: 'I am reading'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L02_D01",
+                "line_index": 7
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men o'qiyapman. Inglizcha yozing.",
+              "focus_pattern": "I am reading",
+              "accepted_patterns": [
+                "I am reading",
+                "i am reading"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I am reading' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L02_now",
+          "headword": "now",
+          "chunk": "now",
+          "en": "now",
+          "uz": "hozir",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U02_L02",
+          "photo_desc": "A digital clock flashing the current time prominently.",
+          "mirror": "hozir",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L02_D01",
+            "line_index": 3,
+            "speaker": "Nora",
+            "bubble_text": "Yes, I am studying now."
+          },
+          "trap_data": {
+            "prompt_uz": "Hozir.",
+            "options": [
+              {
+                "text": "now",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "today",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "every day",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "yesterday",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Locks in the time marker for present continuous and separates it from routine time markers."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: hozir?",
+              "audio": "",
+              "uz_mirror_answer": "hozir",
+              "hybrid_answer": "**now**.",
+              "en_canonical": "now.",
+              "syntax_scaffold": "hozir"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Hozir.",
+                  "options": [
+                    {
+                      "label": "now",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "today",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "every day",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "yesterday",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "now.",
+              "highlight_tokens": [
+                "now"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "now",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Locks in the time marker for present continuous and separates it from routine time markers.",
+              "mini_rule": "now"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "now.",
+                  "uz": "hozir",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L02_D01",
+                  "source_line": 3,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: hozir",
+              "model_answer": "now",
+              "accepted_answers": [
+                "now",
+                "now.",
+                "now"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "today",
+                "message": "Diqqat! To'g'ri javob: 'now'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L02_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: hozir. Inglizcha yozing.",
+              "focus_pattern": "now",
+              "accepted_patterns": [
+                "now",
+                "now"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'now' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L02_at_school",
+          "headword": "at school",
+          "chunk": "at school",
+          "en": "at school",
+          "uz": "maktabda",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U02_L02",
+          "photo_desc": "The front entrance of a school building with students.",
+          "mirror": "[maktabda] → at school",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L02_D01",
+            "line_index": 1,
+            "speaker": "Nora",
+            "bubble_text": "Hello, Sara. I am at school."
+          },
+          "trap_data": {
+            "prompt_uz": "Maktabda.",
+            "options": [
+              {
+                "text": "at school",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "in school",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "on school",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "to school",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets preposition selection for institutional locations — 'at' not 'in'."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: maktabda?",
+              "audio": "",
+              "uz_mirror_answer": "[maktabda] → at school",
+              "hybrid_answer": "**at school**.",
+              "en_canonical": "at school.",
+              "syntax_scaffold": "[maktabda] → at school"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Maktabda.",
+                  "options": [
+                    {
+                      "label": "at school",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "in school",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "on school",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "to school",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "at school.",
+              "highlight_tokens": [
+                "at school"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "at school",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets preposition selection for institutional locations — 'at' not 'in'.",
+              "mini_rule": "at school"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "at school.",
+                  "uz": "maktabda",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L02_D01",
+                  "source_line": 1,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: maktabda",
+              "model_answer": "at school",
+              "accepted_answers": [
+                "at school",
+                "at school.",
+                "at school"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "in school",
+                "message": "Diqqat! To'g'ri javob: 'at school'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L02_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: maktabda. Inglizcha yozing.",
+              "focus_pattern": "at school",
+              "accepted_patterns": [
+                "at school",
+                "at school"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'at school' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    },
+    "U02_L03": {
+      "lesson_id": "U02_L03",
+      "title": "Habits & Frequency",
+      "grammar_target": "Habits & Frequency",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U02_L03_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U02_L03_always",
+          "headword": "always",
+          "chunk": "always",
+          "en": "always",
+          "uz": "doim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U02_L03",
+          "photo_desc": "A habit tracker calendar with every single day checked off in green.",
+          "mirror": "doim",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L03_D01",
+            "line_index": 5,
+            "speaker": "Daniel",
+            "bubble_text": "Yes. I always play football, and I sometimes play tennis."
+          },
+          "trap_data": {
+            "prompt_uz": "Men doim o'qiyman.",
+            "options": [
+              {
+                "text": "I always study",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I study always",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "Always I study",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I am always study",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L2 — adverb placement before the main verb in English."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: doim?",
+              "audio": "",
+              "uz_mirror_answer": "doim",
+              "hybrid_answer": "**always**.",
+              "en_canonical": "always.",
+              "syntax_scaffold": "doim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men doim o'qiyman.",
+                  "options": [
+                    {
+                      "label": "I always study",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I study always",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Always I study",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am always study",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "always.",
+              "highlight_tokens": [
+                "always"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "always",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L2 — adverb placement before the main verb in English.",
+              "mini_rule": "always"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "always.",
+                  "uz": "doim",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L03_D01",
+                  "source_line": 5,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: doim",
+              "model_answer": "always",
+              "accepted_answers": [
+                "always",
+                "always.",
+                "always"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I study always",
+                "message": "Diqqat! To'g'ri javob: 'always'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L03_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: doim. Inglizcha yozing.",
+              "focus_pattern": "always",
+              "accepted_patterns": [
+                "always",
+                "always"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'always' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L03_usually",
+          "headword": "usually",
+          "chunk": "usually",
+          "en": "usually",
+          "uz": "odatda",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U02_L03",
+          "photo_desc": "A person eating the same standard breakfast on most days of the week.",
+          "mirror": "odatda",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L03_D01",
+            "line_index": 1,
+            "speaker": "Daniel",
+            "bubble_text": "Hi, Nora. Yes, I usually play sports in the afternoon."
+          },
+          "trap_data": {
+            "prompt_uz": "U odatda ishlaydi.",
+            "options": [
+              {
+                "text": "She usually works",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "She works usually",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "Usually she work",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She is usually works",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L2 — mid-position adverb placement before the main verb."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: odatda?",
+              "audio": "",
+              "uz_mirror_answer": "odatda",
+              "hybrid_answer": "**usually**.",
+              "en_canonical": "usually.",
+              "syntax_scaffold": "odatda"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U odatda ishlaydi.",
+                  "options": [
+                    {
+                      "label": "She usually works",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "She works usually",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Usually she work",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She is usually works",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "usually.",
+              "highlight_tokens": [
+                "usually"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "usually",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L2 — mid-position adverb placement before the main verb.",
+              "mini_rule": "usually"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "usually.",
+                  "uz": "odatda",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L03_D01",
+                  "source_line": 1,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: odatda",
+              "model_answer": "usually",
+              "accepted_answers": [
+                "usually",
+                "usually.",
+                "usually"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "She works usually",
+                "message": "Diqqat! To'g'ri javob: 'usually'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L03_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: odatda. Inglizcha yozing.",
+              "focus_pattern": "usually",
+              "accepted_patterns": [
+                "usually",
+                "usually"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'usually' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L03_sometimes",
+          "headword": "sometimes",
+          "chunk": "sometimes",
+          "en": "sometimes",
+          "uz": "ba'zida",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U02_L03",
+          "photo_desc": "A person eating a rare slice of cake instead of their usual salad.",
+          "mirror": "ba'zida",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L03_D01",
+            "line_index": 5,
+            "speaker": "Daniel",
+            "bubble_text": "Yes. I always play football, and I sometimes play tennis."
+          },
+          "trap_data": {
+            "prompt_uz": "Biz ba'zida televizor ko'ramiz.",
+            "options": [
+              {
+                "text": "We sometimes watch TV",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We watch sometimes TV",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "We watch TV sometimes",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Sometimes we watching TV",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L2 — adverb must sit before the main verb, not between verb and object."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: ba'zida?",
+              "audio": "",
+              "uz_mirror_answer": "ba'zida",
+              "hybrid_answer": "**sometimes**.",
+              "en_canonical": "sometimes.",
+              "syntax_scaffold": "ba'zida"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz ba'zida televizor ko'ramiz.",
+                  "options": [
+                    {
+                      "label": "We sometimes watch TV",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We watch sometimes TV",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We watch TV sometimes",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Sometimes we watching TV",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "sometimes.",
+              "highlight_tokens": [
+                "sometimes"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "sometimes",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L2 — adverb must sit before the main verb, not between verb and object.",
+              "mini_rule": "sometimes"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "sometimes.",
+                  "uz": "ba'zida",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L03_D01",
+                  "source_line": 5,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: ba'zida",
+              "model_answer": "sometimes",
+              "accepted_answers": [
+                "sometimes",
+                "sometimes.",
+                "sometimes"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We watch sometimes TV",
+                "message": "Diqqat! To'g'ri javob: 'sometimes'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L03_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: ba'zida. Inglizcha yozing.",
+              "focus_pattern": "sometimes",
+              "accepted_patterns": [
+                "sometimes",
+                "sometimes"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'sometimes' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L03_never",
+          "headword": "never",
+          "chunk": "never",
+          "en": "never",
+          "uz": "hech qachon",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U02_L03",
+          "photo_desc": "A person holding up their hands rejecting a cup of coffee with a strict \"no\" expression.",
+          "mirror": "hech qachon",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L03_D01",
+            "line_index": 2,
+            "speaker": "Nora",
+            "bubble_text": "I never play sports. I am usually tired."
+          },
+          "trap_data": {
+            "prompt_uz": "Men hech qachon kofe ichmayman.",
+            "options": [
+              {
+                "text": "I never drink coffee",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I never don't drink coffee",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "I drink never coffee",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I don't never drink coffee",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets the double-negative error — 'never' makes the auxiliary negative redundant."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: hech qachon?",
+              "audio": "",
+              "uz_mirror_answer": "hech qachon",
+              "hybrid_answer": "**never**.",
+              "en_canonical": "never.",
+              "syntax_scaffold": "hech qachon"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men hech qachon kofe ichmayman.",
+                  "options": [
+                    {
+                      "label": "I never drink coffee",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I never don't drink coffee",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I drink never coffee",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I don't never drink coffee",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "never.",
+              "highlight_tokens": [
+                "never"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "never",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets the double-negative error — 'never' makes the auxiliary negative redundant.",
+              "mini_rule": "never"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "never.",
+                  "uz": "hech qachon",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L03_D01",
+                  "source_line": 2,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: hech qachon",
+              "model_answer": "never",
+              "accepted_answers": [
+                "never",
+                "never.",
+                "never"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I never don't drink coffee",
+                "message": "Diqqat! To'g'ri javob: 'never'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L03_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: hech qachon. Inglizcha yozing.",
+              "focus_pattern": "never",
+              "accepted_patterns": [
+                "never",
+                "never"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'never' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L03_play_sports",
+          "headword": "play sports",
+          "chunk": "play sports",
+          "en": "play sports",
+          "uz": "sport o'ynamoq",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U02_L03",
+          "photo_desc": "A collage of different sporting equipment (football, tennis racket, basketball).",
+          "mirror": "sport o'ynamoq",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L03_D01",
+            "line_index": 0,
+            "speaker": "Nora",
+            "bubble_text": "Hello, Daniel. Do you play sports?"
+          },
+          "trap_data": {
+            "prompt_uz": "Ular sport o'ynaydilar.",
+            "options": [
+              {
+                "text": "They play sports",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "They make sports",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "They do sports",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "They play sport",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces the fixed collocation 'play sports'."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: sport o'ynamoq?",
+              "audio": "",
+              "uz_mirror_answer": "sport o'ynamoq",
+              "hybrid_answer": "**play sports**.",
+              "en_canonical": "play sports.",
+              "syntax_scaffold": "sport o'ynamoq"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Ular sport o'ynaydilar.",
+                  "options": [
+                    {
+                      "label": "They play sports",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "They make sports",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "They do sports",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "They play sport",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "play sports.",
+              "highlight_tokens": [
+                "play sports"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "play sports",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces the fixed collocation 'play sports'.",
+              "mini_rule": "play sports"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "play sports.",
+                  "uz": "sport o'ynamoq",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L03_D01",
+                  "source_line": 0,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: sport o'ynamoq",
+              "model_answer": "play sports",
+              "accepted_answers": [
+                "play sports",
+                "play sports.",
+                "play sports"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "They make sports",
+                "message": "Diqqat! To'g'ri javob: 'play sports'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L03_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: sport o'ynamoq. Inglizcha yozing.",
+              "focus_pattern": "play sports",
+              "accepted_patterns": [
+                "play sports",
+                "play sports"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'play sports' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L03_every_day",
+          "headword": "every day",
+          "chunk": "every day",
+          "en": "every day",
+          "uz": "har kuni",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U02_L03",
+          "photo_desc": "The sun rising and setting sequentially across a landscape.",
+          "mirror": "har kuni",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L03_D01",
+            "line_index": 3,
+            "speaker": "Daniel",
+            "bubble_text": "That is bad! I play sports every day."
+          },
+          "trap_data": {
+            "prompt_uz": "Men har kuni o'qiyman.",
+            "options": [
+              {
+                "text": "I study every day",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I every day study",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "Every days I study",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I study always day",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets time expression placement at the end of the clause in English."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: har kuni?",
+              "audio": "",
+              "uz_mirror_answer": "har kuni",
+              "hybrid_answer": "**every day**.",
+              "en_canonical": "every day.",
+              "syntax_scaffold": "har kuni"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men har kuni o'qiyman.",
+                  "options": [
+                    {
+                      "label": "I study every day",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I every day study",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Every days I study",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I study always day",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "every day.",
+              "highlight_tokens": [
+                "every day"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "every day",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets time expression placement at the end of the clause in English.",
+              "mini_rule": "every day"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "every day.",
+                  "uz": "har kuni",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L03_D01",
+                  "source_line": 3,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: har kuni",
+              "model_answer": "every day",
+              "accepted_answers": [
+                "every day",
+                "every day.",
+                "every day"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I every day study",
+                "message": "Diqqat! To'g'ri javob: 'every day'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L03_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: har kuni. Inglizcha yozing.",
+              "focus_pattern": "every day",
+              "accepted_patterns": [
+                "every day",
+                "every day"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'every day' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    },
+    "U02_L04": {
+      "lesson_id": "U02_L04",
+      "title": "Questions & Negatives",
+      "grammar_target": "Questions & Negatives",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U02_L04_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U02_L04_i_don_t",
+          "headword": "I don't",
+          "chunk": "I don't",
+          "en": "I don't",
+          "uz": "Men ...-mayman (yo'q)",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U02_L04",
+          "photo_desc": "A person holding their hands up in a \"stop\" or \"refusal\" gesture.",
+          "mirror": "Men yo'q",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L04_D01",
+            "line_index": 1,
+            "speaker": "Adam",
+            "bubble_text": "No, I don't. I don't go to sleep early."
+          },
+          "trap_data": {
+            "prompt_uz": "Men ishlamayman.",
+            "options": [
+              {
+                "text": "I don't work",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I no work",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "I am not work",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I not work",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets the missing auxiliary 'do' in negative formations."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men ...-mayman (yo'q)?",
+              "audio": "",
+              "uz_mirror_answer": "Men yo'q",
+              "hybrid_answer": "**I don't**.",
+              "en_canonical": "I don't.",
+              "syntax_scaffold": "Men yo'q"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men ishlamayman.",
+                  "options": [
+                    {
+                      "label": "I don't work",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I no work",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am not work",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I not work",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I don't.",
+              "highlight_tokens": [
+                "I don't"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I don't",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets the missing auxiliary 'do' in negative formations.",
+              "mini_rule": "I don't"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I don't.",
+                  "uz": "Men ...-mayman (yo'q)",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L04_D01",
+                  "source_line": 1,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men ...-mayman (yo'q)",
+              "model_answer": "I don't",
+              "accepted_answers": [
+                "I don't",
+                "I don't.",
+                "i don't"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I no work",
+                "message": "Diqqat! To'g'ri javob: 'I don't'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L04_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men ...-mayman (yo'q). Inglizcha yozing.",
+              "focus_pattern": "I don't",
+              "accepted_patterns": [
+                "I don't",
+                "i don't"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I don't' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L04_he_doesn_t",
+          "headword": "He doesn't",
+          "chunk": "He doesn't",
+          "en": "He doesn't",
+          "uz": "U ...-maydi (yo'q)",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U02_L04",
+          "photo_desc": "A man shaking his head negatively while looking at an alarm clock.",
+          "mirror": "U yo'q",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L04_D01",
+            "line_index": 4,
+            "speaker": "Sara",
+            "bubble_text": "But he doesn't wake up early\\!"
+          },
+          "trap_data": {
+            "prompt_uz": "U ishlamaydi.",
+            "options": [
+              {
+                "text": "He doesn't work",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "He doesn't works",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "He don't work",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "He no works",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Core diagnostic check for the Double-Conjugation L1 transfer error."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: U ...-maydi (yo'q)?",
+              "audio": "",
+              "uz_mirror_answer": "U yo'q",
+              "hybrid_answer": "**He doesn't**.",
+              "en_canonical": "He doesn't.",
+              "syntax_scaffold": "U yo'q"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U ishlamaydi.",
+                  "options": [
+                    {
+                      "label": "He doesn't work",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "He doesn't works",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "He don't work",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "He no works",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "He doesn't.",
+              "highlight_tokens": [
+                "He doesn't"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "He doesn't",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Core diagnostic check for the Double-Conjugation L1 transfer error.",
+              "mini_rule": "He doesn't"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "He doesn't.",
+                  "uz": "U ...-maydi (yo'q)",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L04_D01",
+                  "source_line": 4,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: U ...-maydi (yo'q)",
+              "model_answer": "He doesn't",
+              "accepted_answers": [
+                "He doesn't",
+                "He doesn't.",
+                "he doesn't"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "He doesn't works",
+                "message": "Diqqat! To'g'ri javob: 'He doesn't'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L04_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: U ...-maydi (yo'q). Inglizcha yozing.",
+              "focus_pattern": "He doesn't",
+              "accepted_patterns": [
+                "He doesn't",
+                "he doesn't"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'He doesn't' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L04_do_you",
+          "headword": "Do you",
+          "chunk": "Do you",
+          "en": "Do you",
+          "uz": "Siz ...-misiz?",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U02_L04",
+          "photo_desc": "A person pointing playfully at someone else, asking a question.",
+          "mirror": "Qilasizmi siz",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L04_D01",
+            "line_index": 0,
+            "speaker": "Sara",
+            "bubble_text": "Good morning, Adam. You look tired. Do you go to sleep early?"
+          },
+          "trap_data": {
+            "prompt_uz": "Siz ishlaysizmi?",
+            "options": [
+              {
+                "text": "Do you work?",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "You work?",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Are you work?",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "You do work?",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces the mandatory auxiliary inclusion at the start of the question."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Siz ...-misiz??",
+              "audio": "",
+              "uz_mirror_answer": "Qilasizmi siz",
+              "hybrid_answer": "**Do you**.",
+              "en_canonical": "Do you.",
+              "syntax_scaffold": "Qilasizmi siz"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Siz ishlaysizmi?",
+                  "options": [
+                    {
+                      "label": "Do you work?",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "You work?",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Are you work?",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "You do work?",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Do you.",
+              "highlight_tokens": [
+                "Do you"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Do you",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces the mandatory auxiliary inclusion at the start of the question.",
+              "mini_rule": "Do you"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Do you.",
+                  "uz": "Siz ...-misiz?",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L04_D01",
+                  "source_line": 0,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Siz ...-misiz?",
+              "model_answer": "Do you",
+              "accepted_answers": [
+                "Do you",
+                "Do you.",
+                "do you"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "You work?",
+                "message": "Diqqat! To'g'ri javob: 'Do you'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L04_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Siz ...-misiz?. Inglizcha yozing.",
+              "focus_pattern": "Do you",
+              "accepted_patterns": [
+                "Do you",
+                "do you"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Do you' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L04_does_she",
+          "headword": "Does she",
+          "chunk": "Does she",
+          "en": "Does she",
+          "uz": "U ...-mid?",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U02_L04",
+          "photo_desc": "A person looking inquiringly at a woman in the distance.",
+          "mirror": "Qiladimi u",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L04_D01",
+            "line_index": 2,
+            "speaker": "Sara",
+            "bubble_text": "Why not? Does your brother go to sleep early?"
+          },
+          "trap_data": {
+            "prompt_uz": "U ishlaydimi?",
+            "options": [
+              {
+                "text": "Does she work?",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Does she works?",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Do she work?",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She works?",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Secondary diagnostic check for the Double-Conjugation error in the interrogative form."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: U ...-mid??",
+              "audio": "",
+              "uz_mirror_answer": "Qiladimi u",
+              "hybrid_answer": "**Does she**.",
+              "en_canonical": "Does she.",
+              "syntax_scaffold": "Qiladimi u"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U ishlaydimi?",
+                  "options": [
+                    {
+                      "label": "Does she work?",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Does she works?",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Do she work?",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She works?",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Does she.",
+              "highlight_tokens": [
+                "Does she"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Does she",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Secondary diagnostic check for the Double-Conjugation error in the interrogative form.",
+              "mini_rule": "Does she"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Does she.",
+                  "uz": "U ...-mid?",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L04_D01",
+                  "source_line": 2,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: U ...-mid?",
+              "model_answer": "Does she",
+              "accepted_answers": [
+                "Does she",
+                "Does she.",
+                "does she"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Does she works?",
+                "message": "Diqqat! To'g'ri javob: 'Does she'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L04_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: U ...-mid?. Inglizcha yozing.",
+              "focus_pattern": "Does she",
+              "accepted_patterns": [
+                "Does she",
+                "does she"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Does she' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L04_go_to_sleep",
+          "headword": "go to sleep",
+          "chunk": "go to sleep",
+          "en": "go to sleep",
+          "uz": "uxlagani bormoq",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U02_L04",
+          "photo_desc": "A person climbing into bed and turning off the bedside lamp.",
+          "mirror": "bormoq ga uyqu",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L04_D01",
+            "line_index": 0,
+            "speaker": "Sara",
+            "bubble_text": "Good morning, Adam. You look tired. Do you go to sleep early?"
+          },
+          "trap_data": {
+            "prompt_uz": "Men uxlagani boraman.",
+            "options": [
+              {
+                "text": "I go to sleep",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I go sleep",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "I am go to sleep",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I sleep to go",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests the full multi-word chunk integrity."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: uxlagani bormoq?",
+              "audio": "",
+              "uz_mirror_answer": "bormoq ga uyqu",
+              "hybrid_answer": "**go to sleep**.",
+              "en_canonical": "go to sleep.",
+              "syntax_scaffold": "bormoq ga uyqu"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men uxlagani boraman.",
+                  "options": [
+                    {
+                      "label": "I go to sleep",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I go sleep",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am go to sleep",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I sleep to go",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "go to sleep.",
+              "highlight_tokens": [
+                "go to sleep"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "go to sleep",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests the full multi-word chunk integrity.",
+              "mini_rule": "go to sleep"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "go to sleep.",
+                  "uz": "uxlagani bormoq",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L04_D01",
+                  "source_line": 0,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: uxlagani bormoq",
+              "model_answer": "go to sleep",
+              "accepted_answers": [
+                "go to sleep",
+                "go to sleep.",
+                "go to sleep"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I go sleep",
+                "message": "Diqqat! To'g'ri javob: 'go to sleep'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L04_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: uxlagani bormoq. Inglizcha yozing.",
+              "focus_pattern": "go to sleep",
+              "accepted_patterns": [
+                "go to sleep",
+                "go to sleep"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'go to sleep' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U02_L04_early",
+          "headword": "early",
+          "chunk": "early",
+          "en": "early",
+          "uz": "erta",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U02_L04",
+          "photo_desc": "A clock showing 5:00 AM with a bright, energetic sun outside.",
+          "mirror": "erta",
+          "dialogue_ref": {
+            "dialogue_id": "U02_L04_D01",
+            "line_index": 0,
+            "speaker": "Sara",
+            "bubble_text": "Good morning, Adam. You look tired. Do you go to sleep early?"
+          },
+          "trap_data": {
+            "prompt_uz": "Erta.",
+            "options": [
+              {
+                "text": "early",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "late",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "morning",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "fast",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Pure vocabulary recognition to contrast with time elements."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: erta?",
+              "audio": "",
+              "uz_mirror_answer": "erta",
+              "hybrid_answer": "**early**.",
+              "en_canonical": "early.",
+              "syntax_scaffold": "erta"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Erta.",
+                  "options": [
+                    {
+                      "label": "early",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "late",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "morning",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "fast",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "early.",
+              "highlight_tokens": [
+                "early"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "early",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Pure vocabulary recognition to contrast with time elements.",
+              "mini_rule": "early"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "early.",
+                  "uz": "erta",
+                  "is_anchor": true,
+                  "source_dialogue": "U02_L04_D01",
+                  "source_line": 0,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: erta",
+              "model_answer": "early",
+              "accepted_answers": [
+                "early",
+                "early.",
+                "early"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "late",
+                "message": "Diqqat! To'g'ri javob: 'early'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U02_L04_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: erta. Inglizcha yozing.",
+              "focus_pattern": "early",
+              "accepted_patterns": [
+                "early",
+                "early"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'early' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

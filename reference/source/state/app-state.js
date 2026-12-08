@@ -1,0 +1,1168 @@
+/**
+ * Application State Module
+ * ========================
+ * Centralized state management with persistence.
+ * Single source of truth for all application state.
+ * 
+ * @module src/state/app-state
+ * @version 2.0.0 (Phase 2 Refactor)
+ */
+
+// JSDoc Type Imports
+/** @typedef {import('../types/state').NavigationState} NavigationState */
+/** @typedef {import('../types/state').ProgressState} ProgressState */
+/** @typedef {import('../types/state').SessionState} SessionState */
+/** @typedef {import('../types/state').ModesState} ModesState */
+/** @typedef {import('../types/state').DataState} DataState */
+/** @typedef {import('../types/state').StateObserver} StateObserver */
+/** @typedef {import('../types/state').TileState} TileState */
+/** @typedef {import('../types/state').AppStateShape} AppStateShape */
+
+import { STATES } from '../utils/constants.js';
+import {
+  loadGameState,
+  saveGameState,
+  loadCompletedLessons,
+  saveCompletedLessons,
+  loadCompletedUnits,
+  saveCompletedUnits,
+  loadUsageTracker,
+  saveUsageTracker,
+  loadUnlockedFeatures,
+  saveUnlockedFeatures,
+  loadPracticeDays,
+  savePracticeDays,
+} from '../utils/storage.js';
+
+// ============================
+// STATE SHAPE
+// ============================
+
+/**
+ * Application State
+ * Single source of truth for all application state
+ */
+/** @type {AppStateShape} */
+const AppState = {
+  // ============================
+  // NAVIGATION STATE
+  // ============================
+  navigation: {
+    unitId: 'U01',
+    lessonId: 'U01_L01',
+    tile: 'intro', // Hardcoded to avoid TDZ/circular dependency with STATES.INTRO
+    integrationState: null, // 'dialogue' | 'dialogue_uz'
+    integrationProgress: {
+      dialogueAnswered: false,
+    },
+    gates: {
+      lastMasterPassed: false,
+    },
+  },
+
+  // ============================
+  // PROGRESS STATE
+  // ============================
+  progress: {
+    completedLessons: new Set(),
+    completedUnits: new Set(),
+    vocabCompletion: {},  // { vocabId: true }
+    posGamesShown: {},    // { lessonId: true }
+    usageTracker: {},     // Token usage tracking
+    // Phase 4c.2: Progressive feature disclosure
+    unlockedFeatures: [], // Array of feature IDs: 'mirror_mode', 'vanishing_script', 'grammar_flood'
+    // Phase 5.2: Practice day tracking
+    practiceDays: [],     // Array of ISO date strings for this week
+  },
+
+  // ============================
+  // SESSION STATE
+  // ============================
+  session: {
+    score: 0,
+    maxScore: 0,
+    tileScores: {},       // { tileName: points }
+    startTime: null,
+    lastActivity: null,
+    // NEW: Gamification - XP and leveling
+    xp: 0,
+    level: 1,
+    streak: 0,            // Consecutive days
+    lastStreakDate: null, // ISO date string
+    badges: [],           // Array of badge IDs earned
+    // NEW: Mistake tracking for review & remediation
+    mistakes: [],         // Array of { vocabId, stage, question, userAnswer, correctAnswer, timestamp }
+    // NEW: Progressive L1→L2 unlock - mastered vocab/chunk keys
+    masteredKeys: null,   // Set<string>, lazy-initialized from localStorage
+    // Phase 5.1: Stage completion counter (per lesson session)
+    stagesCompleted: 0,   // Number of vocab card stages completed in current session
+  },
+
+  // ============================
+  // MODES STATE
+  // ============================
+  modes: {
+    teacher: false,
+    debug: false,
+    devBypassGates: false,
+    // NEW: Language display override for teacher control
+    // 'auto' = progressive unlock based on mastery (default for students)
+    // 'all-uz' = force all Uzbek (initial presentation)
+    // 'all-en' = force all English (advanced review)
+    languageDisplay: 'auto',
+    // NEW: Show activity context cards before tile transitions
+    showActivityCards: true,
+  },
+
+  // ============================
+  // DATA STATE (loaded on demand)
+  // ============================
+  data: {
+    curriculum: null,
+    vocabCache: {},       // { unitId: vocabData }
+    availableUnits: [],   // Detected available units
+  },
+};
+
+// ============================
+// STATE OBSERVERS
+// ============================
+/** @type {Set<StateObserver>} */
+const observers = new Set();
+
+/**
+ * Subscribe to state changes
+ * @param {StateObserver} callback - Called with (path, newValue, oldValue)
+ * @returns {() => void} Unsubscribe function
+ */
+export function subscribe(callback) {
+  observers.add(callback);
+  return () => observers.delete(callback);
+}
+
+/**
+ * Notify observers of state change
+ * @param {string} path - Dot-separated path that changed
+ * @param {*} newValue - New value
+ * @param {*} oldValue - Previous value
+ */
+function notify(path, newValue, oldValue) {
+  for (const observer of observers) {
+    try {
+      observer(path, newValue, oldValue);
+    } catch (e) {
+      console.error('State observer error:', e);
+    }
+  }
+}
+
+// ============================
+// STATE ACTIONS
+// ============================
+
+/**
+ * Set current tile/state
+ * @param {TileState} tile - Tile state from STATES
+ */
+export function setTile(tile) {
+  const oldValue = AppState.navigation.tile;
+  if (oldValue === tile) return;
+
+  AppState.navigation.tile = tile;
+  notify('navigation.tile', tile, oldValue);
+
+  // Track activity
+  AppState.session.lastActivity = Date.now();
+}
+
+/**
+ * Set current lesson
+ * @param {string} lessonId - Lesson ID (e.g., "U01_L01")
+ */
+export function setLesson(lessonId) {
+  const oldValue = AppState.navigation.lessonId;
+  if (oldValue === lessonId) return;
+
+  AppState.navigation.lessonId = lessonId;
+
+  // Extract unit from lesson ID
+  const unitId = lessonId.split('_')[0];
+  if (unitId !== AppState.navigation.unitId) {
+    AppState.navigation.unitId = unitId;
+  }
+
+  // Reset integration state
+  resetIntegrationState();
+
+  notify('navigation.lessonId', lessonId, oldValue);
+}
+
+/**
+ * Set current unit
+ * @param {string} unitId - Unit ID (e.g., "U01")
+ */
+export function setUnit(unitId) {
+  const oldValue = AppState.navigation.unitId;
+  if (oldValue === unitId) return;
+
+  AppState.navigation.unitId = unitId;
+  notify('navigation.unitId', unitId, oldValue);
+}
+
+/**
+ * Reset integration state (for lesson transitions)
+ */
+export function resetIntegrationState() {
+  AppState.navigation.integrationState = null;
+  AppState.navigation.integrationProgress = {
+    dialogueAnswered: false,
+  };
+}
+
+/**
+ * Get current integration state
+ * @returns {string|null}
+ */
+export function getIntegrationState() {
+  return AppState.navigation.integrationState;
+}
+
+/**
+ * Set integration state and notify observers
+ * @param {string|null} state 
+ */
+export function setIntegrationState(state) {
+  const oldValue = AppState.navigation.integrationState;
+  AppState.navigation.integrationState = state;
+  notify('navigation.integrationState', state, oldValue);
+}
+
+// ============================
+// GATE FLAGS
+// ============================
+
+/**
+ * Set gate flag
+ * @param {'lastMasterPassed'} gate
+ * @param {boolean} value
+ */
+export function setGate(gate, value) {
+  if (!AppState.navigation.gates) {
+    AppState.navigation.gates = { lastMasterPassed: false };
+  }
+  const old = AppState.navigation.gates[gate];
+  AppState.navigation.gates[gate] = value;
+  if (old !== value) notify('navigation.gates.' + gate, value, old);
+}
+
+/**
+ * Get gate flag
+ * @param {'lastMasterPassed'} gate
+ * @returns {boolean}
+ */
+export function getGate(gate) {
+  return AppState.navigation.gates?.[gate] ?? false;
+}
+
+/**
+ * Mark a vocab item as completed
+ * @param {string} vocabId - Vocab item ID
+ */
+export function completeVocab(vocabId) {
+  AppState.progress.vocabCompletion[vocabId] = true;
+  notify('progress.vocabCompletion', AppState.progress.vocabCompletion, null);
+}
+
+/**
+ * Check if vocab is completed
+ * @param {string} vocabId - Vocab item ID
+ * @returns {boolean}
+ */
+export function isVocabComplete(vocabId) {
+  return AppState.progress.vocabCompletion[vocabId] === true;
+}
+
+/**
+ * Mark POS game as shown for a lesson
+ * @param {string} lessonId - Lesson ID
+ */
+export function markPOSGameShown(lessonId) {
+  AppState.progress.posGamesShown[lessonId] = true;
+  notify('progress.posGamesShown', AppState.progress.posGamesShown, null);
+}
+
+/**
+ * Check if POS game was shown for a lesson
+ * @param {string} lessonId - Lesson ID
+ * @returns {boolean}
+ */
+export function isPOSGameShown(lessonId) {
+  return AppState.progress.posGamesShown[lessonId] === true;
+}
+
+/**
+ * Mark a lesson as completed
+ * @param {string} lessonId - Lesson ID
+ */
+export function completeLesson(lessonId) {
+  AppState.progress.completedLessons.add(lessonId);
+  saveCompletedLessons(AppState.progress.completedLessons);
+  notify('progress.completedLessons', AppState.progress.completedLessons, null);
+  // Phase 4c.2: Check if any new features should be unlocked
+  checkFeatureUnlocks();
+  // Phase 5.2: Record today as a practice day
+  recordPracticeDay();
+}
+
+/**
+ * Mark a unit as completed
+ * @param {string} unitId - Unit ID
+ */
+export function completeUnit(unitId) {
+  AppState.progress.completedUnits.add(unitId);
+  saveCompletedUnits(AppState.progress.completedUnits);
+  notify('progress.completedUnits', AppState.progress.completedUnits, null);
+}
+
+/**
+ * Award points to the session score
+ * @param {number} points - Points to add
+ * @param {string} [tileName=''] - Tile name for tracking
+ */
+export function awardPoints(points, tileName = '') {
+  if (points <= 0) return;
+
+  const oldScore = AppState.session.score;
+  AppState.session.score += points;
+
+  if (tileName) {
+    AppState.session.tileScores[tileName] =
+      (AppState.session.tileScores[tileName] || 0) + points;
+  }
+
+  notify('session.score', AppState.session.score, oldScore);
+}
+
+/**
+ * Add to maximum possible score
+ * @param {number} points - Points to add to max
+ */
+export function addMaxScore(points) {
+  const oldMax = AppState.session.maxScore;
+  AppState.session.maxScore += points;
+  notify('session.maxScore', AppState.session.maxScore, oldMax);
+}
+
+/**
+ * Reset session score
+ */
+export function resetSessionScore() {
+  AppState.session.score = 0;
+  AppState.session.maxScore = 0;
+  AppState.session.tileScores = {};
+  AppState.session.mistakes = [];
+  AppState.session.startTime = Date.now();
+  notify('session', AppState.session, null);
+}
+
+/**
+ * Toggle teacher mode
+ * @param {boolean} [force] - Optional force value
+ */
+export function toggleTeacherMode(force) {
+  const oldValue = AppState.modes.teacher;
+  AppState.modes.teacher = force !== undefined ? force : !oldValue;
+
+  // Also update window flag for legacy code
+  if (typeof window !== 'undefined') {
+    window.TEACHER_MODE = AppState.modes.teacher;
+  }
+
+  notify('modes.teacher', AppState.modes.teacher, oldValue);
+}
+
+/**
+ * Toggle dev gate bypass mode
+ * @param {boolean} [force] - Optional force value
+ */
+export function toggleDevBypass(force) {
+  const oldValue = AppState.modes.devBypassGates;
+  AppState.modes.devBypassGates = force !== undefined ? force : !oldValue;
+
+  // Also update window flag for legacy code
+  if (typeof window !== 'undefined') {
+    window.DEV_BYPASS_GATES = AppState.modes.devBypassGates;
+  }
+
+  notify('modes.devBypassGates', AppState.modes.devBypassGates, oldValue);
+}
+
+// ============================
+// LANGUAGE DISPLAY CONTROL (Teacher Mode)
+// ============================
+
+/**
+ * Set language display mode
+ * @param {'auto' | 'all-uz' | 'all-en'} mode - Display mode
+ */
+export function setLanguageDisplay(mode) {
+  const validModes = ['auto', 'all-uz', 'all-en'];
+  if (!validModes.includes(mode)) {
+    console.warn(`Invalid language display mode: ${mode}`);
+    return;
+  }
+
+  const oldValue = AppState.modes.languageDisplay;
+  if (oldValue === mode) return;
+
+  AppState.modes.languageDisplay = mode;
+  notify('modes.languageDisplay', mode, oldValue);
+}
+
+/**
+ * Get current language display mode
+ * @returns {'auto' | 'all-uz' | 'all-en'}
+ */
+export function getLanguageDisplay() {
+  return AppState.modes.languageDisplay;
+}
+
+/**
+ * Toggle activity context cards display
+ * @param {boolean} [force] - Optional force value
+ */
+export function toggleActivityCards(force) {
+  const oldValue = AppState.modes.showActivityCards;
+  AppState.modes.showActivityCards = force !== undefined ? force : !oldValue;
+  notify('modes.showActivityCards', AppState.modes.showActivityCards, oldValue);
+}
+
+/**
+ * Check if activity cards should be shown
+ * @returns {boolean}
+ */
+export function shouldShowActivityCards() {
+  // In teacher mode, respect the setting; in student mode, always show
+  if (AppState.modes.teacher) {
+    return AppState.modes.showActivityCards;
+  }
+  return true;
+}
+
+// ============================
+// XP & GAMIFICATION
+// ============================
+
+/** XP thresholds per level (cumulative) */
+export const XP_LEVELS = [0, 100, 250, 500, 850, 1300, 1900, 2600, 3500, 4600, 6000];
+
+/**
+ * Award XP and handle level-ups
+ * @param {number} xp - XP to award
+ * @param {string} [reason=''] - Reason for XP (for logging/display)
+ * @returns {{ newXP: number, leveledUp: boolean, newLevel: number }}
+ */
+export function awardXP(xp, reason = '') {
+  if (xp <= 0) return { newXP: AppState.session.xp, leveledUp: false, newLevel: AppState.session.level };
+
+  const oldXP = AppState.session.xp;
+  const oldLevel = AppState.session.level;
+
+  AppState.session.xp += xp;
+
+  // Check for level up
+  let newLevel = oldLevel;
+  while (newLevel < XP_LEVELS.length && AppState.session.xp >= XP_LEVELS[newLevel]) {
+    newLevel++;
+  }
+
+  const leveledUp = newLevel > oldLevel;
+  if (leveledUp) {
+    AppState.session.level = newLevel;
+    notify('session.level', newLevel, oldLevel);
+
+    // Dispatch level up event for UI
+    window.dispatchEvent(new CustomEvent('levelUp', {
+      detail: { newLevel, oldLevel }
+    }));
+  }
+
+  notify('session.xp', AppState.session.xp, oldXP);
+
+  // Dispatch XP awarded event for UI
+  window.dispatchEvent(new CustomEvent('xpAwarded', {
+    detail: { xp, reason, newXP: AppState.session.xp }
+  }));
+
+  if (reason) {
+    console.log(`🎮 +${xp} XP: ${reason}`);
+  }
+
+  return { newXP: AppState.session.xp, leveledUp, newLevel };
+}
+
+/**
+ * Get XP needed for next level
+ * @returns {{ current: number, needed: number, progress: number }}
+ */
+export function getXPProgress() {
+  const level = AppState.session.level;
+  const currentXP = AppState.session.xp;
+
+  const prevThreshold = XP_LEVELS[level - 1] || 0;
+  const nextThreshold = XP_LEVELS[level] || XP_LEVELS[XP_LEVELS.length - 1];
+
+  const xpInLevel = currentXP - prevThreshold;
+  const xpNeeded = nextThreshold - prevThreshold;
+  const progress = Math.min(1, xpInLevel / xpNeeded);
+
+  return { current: xpInLevel, needed: xpNeeded, progress };
+}
+
+/**
+ * Update streak counter
+ * Called on app init/lesson completion
+ */
+export function updateStreak() {
+  const today = new Date().toISOString().split('T')[0];
+  const lastDate = AppState.session.lastStreakDate;
+
+  if (!lastDate) {
+    // First activity
+    AppState.session.streak = 1;
+    AppState.session.lastStreakDate = today;
+  } else if (lastDate === today) {
+    // Already counted today
+    return;
+  } else {
+    const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0];
+    if (lastDate === yesterday) {
+      // Consecutive day
+      AppState.session.streak++;
+      AppState.session.lastStreakDate = today;
+      notify('session.streak', AppState.session.streak, AppState.session.streak - 1);
+    } else {
+      // Streak broken
+      const oldStreak = AppState.session.streak;
+      AppState.session.streak = 1;
+      AppState.session.lastStreakDate = today;
+      notify('session.streak', 1, oldStreak);
+    }
+  }
+}
+
+/**
+ * Award a badge
+ * @param {string} badgeId - Badge identifier
+ * @returns {boolean} True if badge was newly awarded
+ */
+export function awardBadge(badgeId) {
+  if (AppState.session.badges.includes(badgeId)) {
+    return false; // Already has badge
+  }
+
+  AppState.session.badges.push(badgeId);
+  notify('session.badges', AppState.session.badges, null);
+  console.log(`🏆 Badge earned: ${badgeId}`);
+  return true;
+}
+
+/**
+ * Check if a badge is earned
+ * @param {string} badgeId - Badge identifier
+ * @returns {boolean}
+ */
+export function hasBadge(badgeId) {
+  return AppState.session.badges.includes(badgeId);
+}
+
+/**
+ * Set curriculum data
+ * @param {Object} curriculum - Curriculum data
+ */
+export function setCurriculum(curriculum) {
+  AppState.data.curriculum = curriculum;
+
+  // Also update window for legacy code
+  if (typeof window !== 'undefined') {
+    window.ACTIVE_CURRICULUM = curriculum;
+  }
+
+  notify('data.curriculum', curriculum, null);
+}
+
+/**
+ * Cache vocab data for a unit
+ * @param {string} unitId - Unit ID
+ * @param {Object} vocabData - Vocab data
+ */
+export function cacheVocabData(unitId, vocabData) {
+  AppState.data.vocabCache[unitId] = vocabData;
+}
+
+/**
+ * Get cached vocab data
+ * @param {string} unitId - Unit ID
+ * @returns {Object|null}
+ */
+export function getCachedVocab(unitId) {
+  return AppState.data.vocabCache[unitId] || null;
+}
+
+// ============================
+// PERSISTENCE
+// ============================
+
+/**
+ * Save current state to storage
+ * Skipped in Teacher Mode to protect student data
+ */
+export function persistState() {
+  if (AppState.modes.teacher) {
+    if (window?.__DEV_AUDIT__) {
+      console.log('⭐ State save skipped (Teacher Mode)');
+    }
+    return;
+  }
+
+  const stateToSave = {
+    navigation: {
+      unitId: AppState.navigation.unitId,
+      lessonId: AppState.navigation.lessonId,
+      tile: AppState.navigation.tile,
+    },
+    session: {
+      score: AppState.session.score,
+      maxScore: AppState.session.maxScore,
+      // Gamification data
+      xp: AppState.session.xp,
+      level: AppState.session.level,
+      streak: AppState.session.streak,
+      lastStreakDate: AppState.session.lastStreakDate,
+      badges: AppState.session.badges,
+    },
+  };
+
+  saveGameState(stateToSave);
+  saveCompletedLessons(AppState.progress.completedLessons);
+  saveCompletedUnits(AppState.progress.completedUnits);
+  saveUsageTracker(AppState.progress.usageTracker);
+  saveUnlockedFeatures(AppState.progress.unlockedFeatures);
+  savePracticeDays(AppState.progress.practiceDays);
+}
+
+/**
+ * Load state from storage
+ * @returns {boolean} True if state was loaded
+ */
+export function hydrateState() {
+  try {
+    // Load game state
+    const saved = loadGameState();
+    if (saved) {
+      if (saved.navigation) {
+        Object.assign(AppState.navigation, saved.navigation);
+      }
+      if (saved.session) {
+        // Merge session, ensuring arrays are properly handled
+        AppState.session.score = saved.session.score ?? 0;
+        AppState.session.maxScore = saved.session.maxScore ?? 0;
+        AppState.session.xp = saved.session.xp ?? 0;
+        AppState.session.level = saved.session.level ?? 1;
+        AppState.session.streak = saved.session.streak ?? 0;
+        AppState.session.lastStreakDate = saved.session.lastStreakDate ?? null;
+        AppState.session.badges = Array.isArray(saved.session.badges) ? saved.session.badges : [];
+      }
+    }
+
+    // Load progress
+    AppState.progress.completedLessons = loadCompletedLessons();
+    AppState.progress.completedUnits = loadCompletedUnits();
+    AppState.progress.usageTracker = loadUsageTracker();
+    AppState.progress.unlockedFeatures = loadUnlockedFeatures();
+    AppState.progress.practiceDays = loadPracticeDays();
+
+    if (window?.__DEV_AUDIT__) {
+      console.log('📂 State hydrated from storage');
+    }
+
+    return true;
+  } catch (e) {
+    console.warn('Failed to hydrate state:', e);
+    return false;
+  }
+}
+
+/**
+ * Reset all state to initial values
+ */
+export function resetState() {
+  // Navigation
+  AppState.navigation.unitId = 'U01';
+  AppState.navigation.lessonId = 'U01_L01';
+  AppState.navigation.tile = STATES.INTRO;
+  resetIntegrationState();
+
+  // Progress
+  AppState.progress.completedLessons.clear();
+  AppState.progress.completedUnits.clear();
+  AppState.progress.vocabCompletion = {};
+  AppState.progress.posGamesShown = {};
+  AppState.progress.usageTracker = {};
+  AppState.progress.unlockedFeatures = [];
+  AppState.progress.practiceDays = [];
+
+  // Session
+  resetSessionScore();
+  AppState.session.xp = 0;
+  AppState.session.level = 1;
+  AppState.session.streak = 0;
+  AppState.session.lastStreakDate = null;
+  AppState.session.badges = [];
+  AppState.session.stagesCompleted = 0;
+
+  // Modes
+  AppState.modes.teacher = false;
+  AppState.modes.debug = false;
+  AppState.modes.devBypassGates = false;
+  AppState.modes.languageDisplay = 'auto';
+  AppState.modes.showActivityCards = true;
+
+  notify('state', AppState, null);
+}
+
+// ============================
+// STATE GETTERS (Read-only access)
+// ============================
+
+/**
+ * Get current navigation state (read-only copy)
+ * @returns {Object}
+ */
+export function getNavigation() {
+  return { ...AppState.navigation };
+}
+
+/**
+ * Get current session state (read-only copy)
+ * @returns {Object}
+ */
+export function getSession() {
+  return { ...AppState.session };
+}
+
+/**
+ * Get current tile
+ * @returns {string}
+ */
+export function getCurrentTile() {
+  return AppState.navigation.tile;
+}
+
+/**
+ * Get current lesson ID
+ * @returns {string}
+ */
+export function getCurrentLessonId() {
+  return AppState.navigation.lessonId;
+}
+
+/**
+ * Get current unit ID
+ * @returns {string}
+ */
+export function getCurrentUnitId() {
+  return AppState.navigation.unitId;
+}
+
+/**
+ * Get available units list
+ * @returns {string[]}
+ */
+export function getAvailableUnits() {
+  return AppState.data.availableUnits || [];
+}
+
+/**
+ * Set available units list
+ * @param {string[]} units
+ */
+export function setAvailableUnits(units) {
+  const oldValue = AppState.data.availableUnits;
+  AppState.data.availableUnits = units;
+  notify('data.availableUnits', units, oldValue);
+}
+
+/**
+ * Check if teacher mode is active
+ * @returns {boolean}
+ */
+export function isTeacherMode() {
+  return AppState.modes.teacher;
+}
+
+/**
+ * Get score percentage
+ * @returns {number} Percentage (0-100)
+ */
+export function getScorePercentage() {
+  if (AppState.session.maxScore === 0) return 0;
+  return Math.round((AppState.session.score / AppState.session.maxScore) * 100);
+}
+
+/**
+ * Record a mistake for the review/remediation system
+ * @param {Object} mistake - Mistake details
+ * @param {string} [mistake.vocabId] - Vocab item ID
+ * @param {string} [mistake.stage] - Stage where mistake occurred
+ * @param {string} [mistake.question] - The question/prompt shown
+ * @param {string} [mistake.userAnswer] - What the student answered
+ * @param {string} [mistake.correctAnswer] - The correct answer
+ */
+export function addMistake(mistake) {
+  AppState.session.mistakes.push({
+    ...mistake,
+    timestamp: Date.now()
+  });
+  notify('session.mistakes', AppState.session.mistakes, null);
+}
+
+/**
+ * Get all mistakes from current session
+ * @returns {Array} Copy of mistakes array
+ */
+export function getMistakes() {
+  return [...AppState.session.mistakes];
+}
+
+/**
+ * Get current streak
+ * @returns {number}
+ */
+export function getStreak() {
+  return AppState.session.streak || 0;
+}
+
+/**
+ * Get current XP
+ * @returns {number}
+ */
+export function getXP() {
+  return AppState.session.xp || 0;
+}
+
+/**
+ * Get current level
+ * @returns {number}
+ */
+export function getLevel() {
+  return AppState.session.level || 1;
+}
+
+/**
+ * Get current curriculum
+ * @returns {Object|null}
+ */
+export function getCurriculum() {
+  return AppState.data.curriculum;
+}
+
+/**
+ * Get completed lessons set
+ * @returns {Set<string>}
+ */
+export function getCompletedLessons() {
+  return AppState.progress.completedLessons;
+}
+
+/**
+ * Get completed vocab mapping
+ * @returns {Object}
+ */
+export function getCompletedVocab() {
+  return AppState.progress.vocabCompletion;
+}
+
+// ============================
+// PROGRESSIVE FEATURE DISCLOSURE (Phase 4c.2)
+// ============================
+
+/** Feature IDs that can be unlocked */
+export const FEATURE_IDS = Object.freeze({
+  MIRROR_MODE: 'mirror_mode',
+  VANISHING_SCRIPT: 'vanishing_script',
+  GRAMMAR_FLOOD: 'grammar_flood',
+});
+
+/**
+ * Check if a feature is unlocked
+ * @param {string} featureId - Feature ID from FEATURE_IDS
+ * @returns {boolean}
+ */
+export function isFeatureUnlocked(featureId) {
+  // Teacher mode bypasses all feature gates
+  if (AppState.modes.teacher) return true;
+  return AppState.progress.unlockedFeatures.includes(featureId);
+}
+
+/**
+ * Unlock a feature. No-op if already unlocked.
+ * @param {string} featureId - Feature ID from FEATURE_IDS
+ * @returns {boolean} True if newly unlocked, false if already was
+ */
+export function unlockFeature(featureId) {
+  if (AppState.progress.unlockedFeatures.includes(featureId)) {
+    return false;
+  }
+  AppState.progress.unlockedFeatures.push(featureId);
+  persistState();
+  notify('progress.unlockedFeatures', AppState.progress.unlockedFeatures, null);
+  return true;
+}
+
+/**
+ * Get all unlocked feature IDs
+ * @returns {string[]} Copy of unlocked features array
+ */
+export function getUnlockedFeatures() {
+  return [...AppState.progress.unlockedFeatures];
+}
+
+/**
+ * Check lesson progress and auto-unlock features at appropriate milestones.
+ * Call this after completing a lesson.
+ * - Mirror Mode: unlocked after completing U01_L02
+ * - Vanishing Script: unlocked after completing any U02 lesson
+ * - Grammar Flood: unlocked after completing any U03 lesson
+ */
+export function checkFeatureUnlocks() {
+  const completed = AppState.progress.completedLessons;
+
+  // Mirror Mode: after U01_L02
+  if (completed.has('U01_L02')) {
+    unlockFeature(FEATURE_IDS.MIRROR_MODE);
+  }
+
+  // Vanishing Script: after any U02 lesson
+  for (const id of completed) {
+    if (id.startsWith('U02')) {
+      unlockFeature(FEATURE_IDS.VANISHING_SCRIPT);
+      break;
+    }
+  }
+
+  // Grammar Flood: after any U03 lesson
+  for (const id of completed) {
+    if (id.startsWith('U03')) {
+      unlockFeature(FEATURE_IDS.GRAMMAR_FLOOD);
+      break;
+    }
+  }
+}
+
+// ============================
+// PRACTICE DAY TRACKING (Phase 5.2)
+// ============================
+
+/**
+ * Record today as a practice day (idempotent).
+ * Prunes entries older than 7 days.
+ */
+export function recordPracticeDay() {
+  const today = new Date().toISOString().slice(0, 10); // YYYY-MM-DD
+  if (AppState.progress.practiceDays.includes(today)) return;
+
+  // Prune entries older than 7 days
+  const cutoff = new Date();
+  cutoff.setDate(cutoff.getDate() - 7);
+  const cutoffStr = cutoff.toISOString().slice(0, 10);
+  AppState.progress.practiceDays = AppState.progress.practiceDays.filter(d => d >= cutoffStr);
+
+  AppState.progress.practiceDays.push(today);
+  persistState();
+  notify('progress.practiceDays', AppState.progress.practiceDays, null);
+}
+
+/**
+ * Get the number of practice days in the last 7 days
+ * @returns {number} Count of unique practice days (0-7)
+ */
+export function getPracticeDaysThisWeek() {
+  const cutoff = new Date();
+  cutoff.setDate(cutoff.getDate() - 7);
+  const cutoffStr = cutoff.toISOString().slice(0, 10);
+  return AppState.progress.practiceDays.filter(d => d >= cutoffStr).length;
+}
+
+// ============================
+// STAGE COMPLETION TRACKING (Phase 5.1)
+// ============================
+
+/**
+ * Increment stages completed counter (call after each vocab card stage)
+ * @returns {number} New count
+ */
+export function incrementStagesCompleted() {
+  AppState.session.stagesCompleted++;
+  notify('session.stagesCompleted', AppState.session.stagesCompleted, null);
+  return AppState.session.stagesCompleted;
+}
+
+/**
+ * Get total stages completed in this session
+ * @returns {number}
+ */
+export function getStagesCompleted() {
+  return AppState.session.stagesCompleted;
+}
+
+/**
+ * Get session score as percentage (alias for getScorePercentage)
+ * Used by Phase 6.4 minimum pass threshold
+ * @returns {number} Percentage (0-100)
+ */
+export function getSessionPercentage() {
+  return getScorePercentage();
+}
+
+// ============================
+// EXPOSE STATE OBJECT (for debugging)
+// ============================
+export { AppState };
+
+// ============================
+// BACKWARD COMPATIBILITY BRIDGE
+// ============================
+if (typeof window !== 'undefined') {
+  // Create a GameState-compatible object
+  window.GameState = {
+    get unitId() { return AppState.navigation.unitId; },
+    set unitId(v) { setUnit(v); },
+    get lessonId() { return AppState.navigation.lessonId; },
+    set lessonId(v) { setLesson(v); },
+    get tile() { return AppState.navigation.tile; },
+    set tile(v) { setTile(v); },
+    get score() { return AppState.session.score; },
+    set score(v) { AppState.session.score = v; },
+    get maxScore() { return AppState.session.maxScore; },
+    set maxScore(v) { AppState.session.maxScore = v; },
+    get completedLessons() { return AppState.progress.completedLessons; },
+    get completedUnits() { return AppState.progress.completedUnits; },
+    save: persistState,
+    load: hydrateState,
+    reset: resetState,
+  };
+
+  // Bridge for app.js globals (integration state)
+  Object.defineProperty(window, 'integrationState', {
+    get() { return getIntegrationState(); },
+    set(v) { setIntegrationState(v); },
+    configurable: true
+  });
+
+  Object.defineProperty(window, 'integrationProgress', {
+    get() { return AppState.navigation.integrationProgress; },
+    set(v) {
+      AppState.navigation.integrationProgress = v;
+      notify('navigation.integrationProgress', v, null);
+    },
+    configurable: true
+  });
+
+  // Bridge for CURRENT_UNIT_ID
+  Object.defineProperty(window, 'CURRENT_UNIT_ID', {
+    get() { return AppState.navigation.unitId; },
+    set(v) { setUnit(v); },
+    configurable: true
+  });
+
+  // Bridge for availableUnits
+  Object.defineProperty(window, 'availableUnits', {
+    get() { return getAvailableUnits(); },
+    set(v) { AppState.data.availableUnits = v; },
+    configurable: true
+  });
+
+  // Bridge for scoring — done-tile.js and legacy code read these
+  Object.defineProperty(window, 'sessionScore', {
+    get() { return AppState.session.score; },
+    set(v) { AppState.session.score = typeof v === 'number' ? v : 0; },
+    configurable: true
+  });
+  Object.defineProperty(window, 'sessionMaxScore', {
+    get() { return AppState.session.maxScore; },
+    set(v) { AppState.session.maxScore = typeof v === 'number' ? v : 0; },
+    configurable: true
+  });
+  Object.defineProperty(window, 'tileScores', {
+    get() { return AppState.session.tileScores; },
+    set(v) { AppState.session.tileScores = v && typeof v === 'object' ? v : {}; },
+    configurable: true
+  });
+
+  // Bridge for currentLessonId (if not already defined)
+  if (!Object.getOwnPropertyDescriptor(window, 'currentLessonId')) {
+    Object.defineProperty(window, 'currentLessonId', {
+      get() { return AppState.navigation.lessonId; },
+      set(v) { setLesson(v); },
+      configurable: true
+    });
+  }
+
+  // Expose AppState for debugging
+  window.AppState = AppState;
+
+  // Expose actions
+  window.StateActions = {
+    setTile,
+    setLesson,
+    setUnit,
+    completeVocab,
+    completeLesson,
+    completeUnit,
+    awardPoints,
+    addMaxScore,
+    resetSessionScore,
+    toggleTeacherMode,
+    toggleDevBypass,
+    setCurriculum,
+    persistState,
+    hydrateState,
+    resetState,
+    subscribe,
+    resetIntegrationState,
+    setAvailableUnits,
+    getAvailableUnits,
+    setGate,
+    getGate,
+    // POS Game
+    markPOSGameShown,
+    isPOSGameShown,
+    // NEW: Language display and gamification
+    setLanguageDisplay,
+    getLanguageDisplay,
+    toggleActivityCards,
+    shouldShowActivityCards,
+    awardXP,
+    getXPProgress,
+    updateStreak,
+    awardBadge,
+    hasBadge,
+    // Mistake tracking (Phase 1.1)
+    addMistake,
+    getMistakes,
+    getSessionPercentage,
+    // Progressive feature disclosure (Phase 4c.2)
+    isFeatureUnlocked,
+    unlockFeature,
+    getUnlockedFeatures,
+    checkFeatureUnlocks,
+    FEATURE_IDS,
+    // Practice day tracking (Phase 5.2)
+    recordPracticeDay,
+    getPracticeDaysThisWeek,
+    // Stage completion (Phase 5.1)
+    incrementStagesCompleted,
+    getStagesCompleted,
+  };
+}

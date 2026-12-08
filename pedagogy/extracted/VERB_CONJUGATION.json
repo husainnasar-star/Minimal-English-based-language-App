@@ -1,0 +1,10 @@
+{
+  "conjugate": {
+    "sourceCode": "conjugate(verb, verbForm) {\r\n    if (verbForm === 'base') return verb;\r\n    \r\n    // Handle phrasal verbs (e.g., 'wake up' → 'wakes up')\r\n    const parts = verb.split(' ');\r\n    const mainVerb = parts[0];\r\n    const particle = parts.slice(1).join(' ');\r\n    \r\n    const conjugatedMain = this.addThirdPersonS(mainVerb);\r\n    return particle ? `${conjugatedMain} ${particle}` : conjugatedMain;\r\n  }",
+    "executable": false
+  },
+  "addThirdPersonS": {
+    "sourceCode": "addThirdPersonS(verb) {\r\n    // Irregular verbs\r\n    const irregulars = {\r\n      'have': 'has',\r\n      'do': 'does',\r\n      'go': 'goes',\r\n      'be': 'is'\r\n    };\r\n    \r\n    if (irregulars[verb.toLowerCase()]) {\r\n      return irregulars[verb.toLowerCase()];\r\n    }\r\n    \r\n    // Rules for -es\r\n    if (verb.endsWith('s') || verb.endsWith('x') || verb.endsWith('z') ||\r\n        verb.endsWith('ch') || verb.endsWith('sh') || verb.endsWith('o')) {\r\n      return verb + 'es';\r\n    }\r\n    \r\n    // Consonant + y → -ies\r\n    if (verb.endsWith('y') && !['a', 'e', 'i', 'o', 'u'].includes(verb[verb.length - 2])) {\r\n      return verb.slice(0, -1) + 'ies';\r\n    }\r\n    \r\n    // Default: add -s\r\n    return verb + 's';\r\n  }",
+    "executable": false
+  }
+}

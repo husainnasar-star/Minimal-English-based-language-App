@@ -1,0 +1,2410 @@
+{
+  "unit_id": "U05",
+  "unit_title": "Regular Past Actions",
+  "scalability_level": 3,
+  "grammar_focus": "Past Simple — regular verbs",
+  "recycling": {
+    "mandatory": {},
+    "ratio_target": {
+      "min": 0.2,
+      "max": 0.4
+    }
+  },
+  "mission": {
+    "mission_id": "U05_M01",
+    "flow_model": "sandwich",
+    "target_vocab": [
+      "I played football",
+      "I watched TV",
+      "I visited the museum",
+      "I walked home",
+      "I talked to my friends",
+      "I cleaned my room",
+      "I didn't play",
+      "She didn't visit",
+      "Did you work",
+      "Did they watch",
+      "Yes, I did",
+      "No, I didn't"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "form": "affirmative",
+        "target_vocab": [
+          "I played football",
+          "I watched TV",
+          "I visited the museum",
+          "I walked home",
+          "I talked to my friends"
+        ],
+        "dialogue_id": "U05_L01_D01",
+        "pressure_id": "U05_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 2,
+        "form": "negative",
+        "target_vocab": [
+          "I talked to my friends",
+          "I cleaned my room",
+          "I didn't play",
+          "She didn't visit",
+          "Did you work"
+        ],
+        "dialogue_id": "U05_L01_D01",
+        "pressure_id": "U05_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 3,
+        "form": "interrogative",
+        "target_vocab": [
+          "Did you work",
+          "Did they watch",
+          "Yes, I did",
+          "No, I didn't"
+        ],
+        "dialogue_id": "U05_L01_D01",
+        "pressure_id": "U05_L01_D01_1",
+        "mirror_mode": true
+      }
+    ],
+    "mastery_dialogue_id": "U05_L01_D01_1"
+  },
+  "contrastive_turns": [
+    {
+      "stage": 1,
+      "focus": "Present Habit vs Past Completed Action (Regular -ed)",
+      "dialogue_id": "U05_L01_D01",
+      "speaker_a": {
+        "text": "I \\<blue\\>play\\</blue\\> football on Sundays.",
+        "speaker": "Adam"
+      },
+      "speaker_b": {
+        "text": "Yesterday, I \\<red\\>played\\</red\\> football with my friends.",
+        "speaker": "Adam"
+      },
+      "highlights": []
+    },
+    {
+      "stage": 1,
+      "focus": "Regular Past Affirmative vs Past Negative (Base Verb Return)",
+      "dialogue_id": "U05_L02_D01",
+      "speaker_a": {
+        "text": "I \\<blue\\>visited\\</blue\\> the museum.",
+        "speaker": "Sara"
+      },
+      "speaker_b": {
+        "text": "Adam \\<red\\>didn't visit\\</red\\> the museum.",
+        "speaker": "Sara"
+      },
+      "highlights": []
+    }
+  ],
+  "dialogues": {
+    "U05_L01_D01": {
+      "id": "U05_L01_D01",
+      "title": "Regular Past Actions",
+      "setting": "School hallway.",
+      "characters": [
+        "Adam",
+        "Sara"
+      ],
+      "wsww": {
+        "who": "Adam and Sara",
+        "situation": "Talking about what they did over the weekend.",
+        "where": "School hallway.",
+        "when": "Monday morning."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Adam",
+          "line": "Good morning, Sara. Were you busy yesterday?",
+          "line_uz": "Xayrli tong, Sara. Kecha band edingizmi?",
+          "mirror": "Good morning, Sara. [Kecha band edingizmi?]",
+          "target": [],
+          "mastery_key": "U05_L01_D01_0",
+          "audio_id": "U05_L01_D01_L0"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Hi, Adam. Yes, I was busy. I walked home, and I cleaned my room.",
+          "line_uz": "Salom, Adam. Ha, men band edim. Men uyga yurdim va men xonamni tozaladim.",
+          "mirror": "Hi, Adam. Yes, I was busy. I [yurdim] home, and I [tozaladim] my room.",
+          "target": [],
+          "mastery_key": "U05_L01_D01_1",
+          "audio_id": "U05_L01_D01_L1"
+        },
+        {
+          "speaker": "Adam",
+          "line": "I play football on Sundays. Yesterday, I played football with my friends.",
+          "line_uz": "Men yakshanba kunlari futbol o'ynayman. Kecha, men do'stlarim bilan futbol o'ynadim.",
+          "mirror": "I play football on Sundays. Yesterday, I [o'ynadim] football with my friends.",
+          "target": [],
+          "mastery_key": "U05_L01_D01_2",
+          "audio_id": "U05_L01_D01_L2"
+        },
+        {
+          "speaker": "Sara",
+          "line": "That is fun\\! I visited the museum with my family.",
+          "line_uz": "Bu qiziqarli\\! Men oilam bilan muzeyga tashrif buyurdim.",
+          "mirror": "That is fun! I [tashrif buyurdim] the museum with my family.",
+          "target": [],
+          "mastery_key": "U05_L01_D01_3",
+          "audio_id": "U05_L01_D01_L3"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Was the museum interesting?",
+          "line_uz": "Muzey qiziqarli edimi?",
+          "mirror": "[Muzey qiziqarli edimi?]",
+          "target": [],
+          "mastery_key": "U05_L01_D01_4",
+          "audio_id": "U05_L01_D01_L4"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Yes, it was very interesting. Then, I watched TV at home.",
+          "line_uz": "Ha, u juda qiziqarli edi. Keyin, men uyda televizor ko'rdim.",
+          "mirror": "Yes, it was very interesting. Then, I [ko'rdim] TV at home.",
+          "target": [],
+          "mastery_key": "U05_L01_D01_5",
+          "audio_id": "U05_L01_D01_L5"
+        },
+        {
+          "speaker": "Adam",
+          "line": "I talked to my friends yesterday evening. We were tired.",
+          "line_uz": "Men kecha kechqurun do'stlarim bilan gaplashdim. Biz charchagan edik.",
+          "mirror": "I [gaplashdim] my friends yesterday evening. We [charchagan edik].",
+          "target": [],
+          "mastery_key": "U05_L01_D01_6",
+          "audio_id": "U05_L01_D01_L6"
+        },
+        {
+          "speaker": "Sara",
+          "line": "I was tired too\\! I have class now. Goodbye\\!",
+          "line_uz": "Men ham charchagan edim\\! Menda hozir dars bor. Xayr\\!",
+          "mirror": "I [charchagan edim] too! I have class now. Goodbye!",
+          "target": [],
+          "mastery_key": "U05_L01_D01_7",
+          "audio_id": "U05_L01_D01_L7"
+        }
+      ]
+    },
+    "U05_L02_D01": {
+      "id": "U05_L02_D01",
+      "title": "Past Questions & Negatives",
+      "setting": "School hallway.",
+      "characters": [
+        "Daniel",
+        "Sara"
+      ],
+      "wsww": {
+        "who": "Daniel and Sara",
+        "situation": "Discussing their weekend activities.",
+        "where": "School hallway.",
+        "when": "Monday morning."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Daniel",
+          "line": "Hello, Sara. Did you work at the office yesterday?",
+          "line_uz": "Salom, Sara. Siz kecha ofisda ishladingizmi?",
+          "mirror": "Hello, Sara. [Siz kecha ofisda ishladingizmi?]",
+          "target": [],
+          "mastery_key": "U05_L02_D01_0",
+          "audio_id": "U05_L02_D01_L0"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Hi, Daniel. No, I didn't. I didn't work. I visited the museum.",
+          "line_uz": "Salom, Daniel. Yo'q, men qilmadim. Men ishlamadim. Men muzeyga tashrif buyurdim.",
+          "mirror": "Hi, Daniel. [Yo'q, men qilmadim]. [Men ishlamadim]. I visited the museum.",
+          "target": [],
+          "mastery_key": "U05_L02_D01_1",
+          "audio_id": "U05_L02_D01_L1"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "That is great! Did you visit the museum with Adam?",
+          "line_uz": "Bu ajoyib! Siz Adam bilan muzeyga tashrif buyurdingizmi?",
+          "mirror": "That is great! [Siz Adam bilan muzeyga tashrif buyurdingizmi?]",
+          "target": [],
+          "mastery_key": "U05_L02_D01_2",
+          "audio_id": "U05_L02_D01_L2"
+        },
+        {
+          "speaker": "Sara",
+          "line": "No, I didn't. Adam didn't visit the museum. He played football.",
+          "line_uz": "Yo'q, men qilmadim. Adam muzeyga tashrif buyurmadi. U futbol o'ynadi.",
+          "mirror": "[Yo'q, men qilmadim]. [Adam muzeyga tashrif buyurmadi]. He played football.",
+          "target": [],
+          "mastery_key": "U05_L02_D01_3",
+          "audio_id": "U05_L02_D01_L3"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Did he play football at the park?",
+          "line_uz": "U parkda futbol o'ynadimi?",
+          "mirror": "[U parkda futbol o'ynadimi?]",
+          "target": [],
+          "mastery_key": "U05_L02_D01_4",
+          "audio_id": "U05_L02_D01_L4"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Yes, he did. He played with his friends. Did they watch TV in the evening?",
+          "line_uz": "Ha, u qildi. U do'stlari bilan o'ynadi. Ular kechqurun televizor ko'rdilarmi?",
+          "mirror": "[Ha, u qildi]. He played with his friends. [Ular kechqurun televizor ko'rdilarmi?]",
+          "target": [],
+          "mastery_key": "U05_L02_D01_5",
+          "audio_id": "U05_L02_D01_L5"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "No, they didn't. They studied English.",
+          "line_uz": "Yo'q, ular qilmadilar. Ular ingliz tilini o'qishdi.",
+          "mirror": "[Yo'q, ular qilmadilar]. They studied English.",
+          "target": [],
+          "mastery_key": "U05_L02_D01_6",
+          "audio_id": "U05_L02_D01_L6"
+        },
+        {
+          "speaker": "Sara",
+          "line": "I studied English too. Then I cleaned my room.",
+          "line_uz": "Men ham ingliz tilini o'qidim. Keyin men xonamni tozaladim.",
+          "mirror": "I [o'qidim] English too. Then I [tozaladim] my room.",
+          "target": [],
+          "mastery_key": "U05_L02_D01_7",
+          "audio_id": "U05_L02_D01_L7"
+        }
+      ]
+    }
+  },
+  "lessons": {
+    "U05_L01": {
+      "lesson_id": "U05_L01",
+      "title": "Regular Past Actions",
+      "grammar_target": "Regular Past Actions",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U05_L01_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U05_L01_i_played_football",
+          "headword": "I played football",
+          "chunk": "I played football",
+          "en": "I played football",
+          "uz": "Men futbol o'ynadim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U05_L01",
+          "photo_desc": "A person kicking a soccer ball on a green field.",
+          "mirror": "Men futbol o'ynadim",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L01_D01",
+            "line_index": 2,
+            "speaker": "Adam",
+            "bubble_text": "I play football on Sundays. Yesterday, I played football with my friends."
+          },
+          "trap_data": {
+            "prompt_uz": "Men futbol o'ynadim.",
+            "options": [
+              {
+                "text": "I played football",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I football played",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "I play football",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I am play football",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Directly targets Pattern L2 (SOV word order) while simultaneously establishing the regular '-ed' past suffix."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men futbol o'ynadim?",
+              "audio": "",
+              "uz_mirror_answer": "Men futbol o'ynadim",
+              "hybrid_answer": "**I played football**.",
+              "en_canonical": "I played football.",
+              "syntax_scaffold": "Men futbol o'ynadim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men futbol o'ynadim.",
+                  "options": [
+                    {
+                      "label": "I played football",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I football played",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I play football",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am play football",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I played football.",
+              "highlight_tokens": [
+                "I played football"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I played football",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Directly targets Pattern L2 (SOV word order) while simultaneously establishing the regular '-ed' past suffix.",
+              "mini_rule": "I played football"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I played football.",
+                  "uz": "Men futbol o'ynadim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L01_D01",
+                  "source_line": 2,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men futbol o'ynadim",
+              "model_answer": "I played football",
+              "accepted_answers": [
+                "I played football",
+                "I played football.",
+                "i played football"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I football played",
+                "message": "Diqqat! To'g'ri javob: 'I played football'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L01_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men futbol o'ynadim. Inglizcha yozing.",
+              "focus_pattern": "I played football",
+              "accepted_patterns": [
+                "I played football",
+                "i played football"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I played football' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L01_i_watched_tv",
+          "headword": "I watched TV",
+          "chunk": "I watched TV",
+          "en": "I watched TV",
+          "uz": "Men televizor ko'rdim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U05_L01",
+          "photo_desc": "A person sitting on a sofa looking at a television screen.",
+          "mirror": "Men ko'rdim televizorni",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L01_D01",
+            "line_index": 5,
+            "speaker": "Sara",
+            "bubble_text": "Yes, it was very interesting. Then, I watched TV at home."
+          },
+          "trap_data": {
+            "prompt_uz": "Men televizor ko'rdim.",
+            "options": [
+              {
+                "text": "I watched TV",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I TV watched",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I watch TV",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I watched the TV",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Continues enforcing strict SVO structure against the natural Uzbek SOV tendency with a new regular verb."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men televizor ko'rdim?",
+              "audio": "",
+              "uz_mirror_answer": "Men ko'rdim televizorni",
+              "hybrid_answer": "**I watched TV**.",
+              "en_canonical": "I watched TV.",
+              "syntax_scaffold": "Men ko'rdim televizorni"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men televizor ko'rdim.",
+                  "options": [
+                    {
+                      "label": "I watched TV",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I TV watched",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I watch TV",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I watched the TV",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I watched TV.",
+              "highlight_tokens": [
+                "I watched TV"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I watched TV",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Continues enforcing strict SVO structure against the natural Uzbek SOV tendency with a new regular verb.",
+              "mini_rule": "I watched TV"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I watched TV.",
+                  "uz": "Men televizor ko'rdim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L01_D01",
+                  "source_line": 5,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men televizor ko'rdim",
+              "model_answer": "I watched TV",
+              "accepted_answers": [
+                "I watched TV",
+                "I watched TV.",
+                "i watched tv"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I TV watched",
+                "message": "Diqqat! To'g'ri javob: 'I watched TV'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L01_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men televizor ko'rdim. Inglizcha yozing.",
+              "focus_pattern": "I watched TV",
+              "accepted_patterns": [
+                "I watched TV",
+                "i watched tv"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I watched TV' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L01_i_visited_the_museum",
+          "headword": "I visited the museum",
+          "chunk": "I visited the museum",
+          "en": "I visited the museum",
+          "uz": "Men muzeyga tashrif buyurdim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U05_L01",
+          "photo_desc": "A person walking through a grand hall with historic artifacts.",
+          "mirror": "Men tashrif buyurdim muzeyga",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L01_D01",
+            "line_index": 3,
+            "speaker": "Sara",
+            "bubble_text": "That is fun\\! I visited the museum with my family."
+          },
+          "trap_data": {
+            "prompt_uz": "U muzeyga tashrif buyurdi.",
+            "options": [
+              {
+                "text": "He visited the museum",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "He the museum visited",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "He visits the museum",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "He visit the museum",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Introduces a 3rd person subject to prove that past regular verbs do not take an '-s' suffix, while maintaining the SOV trap."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men muzeyga tashrif buyurdim?",
+              "audio": "",
+              "uz_mirror_answer": "Men tashrif buyurdim muzeyga",
+              "hybrid_answer": "**I visited the museum**.",
+              "en_canonical": "I visited the museum.",
+              "syntax_scaffold": "Men tashrif buyurdim muzeyga"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U muzeyga tashrif buyurdi.",
+                  "options": [
+                    {
+                      "label": "He visited the museum",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "He the museum visited",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "He visits the museum",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "He visit the museum",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I visited the museum.",
+              "highlight_tokens": [
+                "I visited the museum"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I visited the museum",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Introduces a 3rd person subject to prove that past regular verbs do not take an '-s' suffix, while maintaining the SOV trap.",
+              "mini_rule": "I visited the museum"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I visited the museum.",
+                  "uz": "Men muzeyga tashrif buyurdim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L01_D01",
+                  "source_line": 3,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men muzeyga tashrif buyurdim",
+              "model_answer": "I visited the museum",
+              "accepted_answers": [
+                "I visited the museum",
+                "I visited the museum.",
+                "i visited the museum"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "He the museum visited",
+                "message": "Diqqat! To'g'ri javob: 'I visited the museum'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L01_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men muzeyga tashrif buyurdim. Inglizcha yozing.",
+              "focus_pattern": "I visited the museum",
+              "accepted_patterns": [
+                "I visited the museum",
+                "i visited the museum"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I visited the museum' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L01_i_walked_home",
+          "headword": "I walked home",
+          "chunk": "I walked home",
+          "en": "I walked home",
+          "uz": "Men uyga yurdim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U05_L01",
+          "photo_desc": "A person walking down a sidewalk toward their house.",
+          "mirror": "Men yurdim uyga",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L01_D01",
+            "line_index": 1,
+            "speaker": "Sara",
+            "bubble_text": "Hi, Adam. Yes, I was busy. I walked home, and I cleaned my room."
+          },
+          "trap_data": {
+            "prompt_uz": "Biz uyga yurdik.",
+            "options": [
+              {
+                "text": "We walked home",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We home walked",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "We walked to home",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "We walk home",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests SVO structure and the exception that \"home\" does not take a directional preposition."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men uyga yurdim?",
+              "audio": "",
+              "uz_mirror_answer": "Men yurdim uyga",
+              "hybrid_answer": "**I walked home**.",
+              "en_canonical": "I walked home.",
+              "syntax_scaffold": "Men yurdim uyga"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz uyga yurdik.",
+                  "options": [
+                    {
+                      "label": "We walked home",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We home walked",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We walked to home",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "We walk home",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I walked home.",
+              "highlight_tokens": [
+                "I walked home"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I walked home",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests SVO structure and the exception that \"home\" does not take a directional preposition.",
+              "mini_rule": "I walked home"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I walked home.",
+                  "uz": "Men uyga yurdim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men uyga yurdim",
+              "model_answer": "I walked home",
+              "accepted_answers": [
+                "I walked home",
+                "I walked home.",
+                "i walked home"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We home walked",
+                "message": "Diqqat! To'g'ri javob: 'I walked home'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men uyga yurdim. Inglizcha yozing.",
+              "focus_pattern": "I walked home",
+              "accepted_patterns": [
+                "I walked home",
+                "i walked home"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I walked home' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L01_i_talked_to_my_friends",
+          "headword": "I talked to my friends",
+          "chunk": "I talked to my friends",
+          "en": "I talked to my friends",
+          "uz": "Men do'stlarim bilan gaplashdim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U05_L01",
+          "photo_desc": "Two people sitting together on a bench, having a lively conversation.",
+          "mirror": "Men gaplashdim bilan mening do'stlarim",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L01_D01",
+            "line_index": 6,
+            "speaker": "Adam",
+            "bubble_text": "I talked to my friends yesterday evening. We were tired."
+          },
+          "trap_data": {
+            "prompt_uz": "Men do'stlarim bilan gaplashdim.",
+            "options": [
+              {
+                "text": "I talked to my friends",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I to my friends talked",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I talked my friends",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I talk to my friends",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces SVO when the \"object\" is an indirect target requiring a preposition."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men do'stlarim bilan gaplashdim?",
+              "audio": "",
+              "uz_mirror_answer": "Men gaplashdim bilan mening do'stlarim",
+              "hybrid_answer": "**I talked to my friends**.",
+              "en_canonical": "I talked to my friends.",
+              "syntax_scaffold": "Men gaplashdim bilan mening do'stlarim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men do'stlarim bilan gaplashdim.",
+                  "options": [
+                    {
+                      "label": "I talked to my friends",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I to my friends talked",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I talked my friends",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I talk to my friends",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I talked to my friends.",
+              "highlight_tokens": [
+                "I talked to my friends"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I talked to my friends",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces SVO when the \"object\" is an indirect target requiring a preposition.",
+              "mini_rule": "I talked to my friends"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I talked to my friends.",
+                  "uz": "Men do'stlarim bilan gaplashdim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L01_D01",
+                  "source_line": 6,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men do'stlarim bilan gaplashdim",
+              "model_answer": "I talked to my friends",
+              "accepted_answers": [
+                "I talked to my friends",
+                "I talked to my friends.",
+                "i talked to my friends"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I to my friends talked",
+                "message": "Diqqat! To'g'ri javob: 'I talked to my friends'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L01_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men do'stlarim bilan gaplashdim. Inglizcha yozing.",
+              "focus_pattern": "I talked to my friends",
+              "accepted_patterns": [
+                "I talked to my friends",
+                "i talked to my friends"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I talked to my friends' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L01_i_cleaned_my_room",
+          "headword": "I cleaned my room",
+          "chunk": "I cleaned my room",
+          "en": "I cleaned my room",
+          "uz": "Men xonamni tozaladim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U05_L01",
+          "photo_desc": "A tidy bedroom with a freshly made bed and organized desk.",
+          "mirror": "Men tozaladim mening xonamni",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L01_D01",
+            "line_index": 1,
+            "speaker": "Sara",
+            "bubble_text": "Hi, Adam. Yes, I was busy. I walked home, and I cleaned my room."
+          },
+          "trap_data": {
+            "prompt_uz": "U xonasini tozaladi.",
+            "options": [
+              {
+                "text": "She cleaned her room",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "She her room cleaned",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "She clean her room",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She cleaned she room",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Final SOV check utilizing a possessive noun phrase as the direct object."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men xonamni tozaladim?",
+              "audio": "",
+              "uz_mirror_answer": "Men tozaladim mening xonamni",
+              "hybrid_answer": "**I cleaned my room**.",
+              "en_canonical": "I cleaned my room.",
+              "syntax_scaffold": "Men tozaladim mening xonamni"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U xonasini tozaladi.",
+                  "options": [
+                    {
+                      "label": "She cleaned her room",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "She her room cleaned",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "She clean her room",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She cleaned she room",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I cleaned my room.",
+              "highlight_tokens": [
+                "I cleaned my room"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I cleaned my room",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Final SOV check utilizing a possessive noun phrase as the direct object.",
+              "mini_rule": "I cleaned my room"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I cleaned my room.",
+                  "uz": "Men xonamni tozaladim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men xonamni tozaladim",
+              "model_answer": "I cleaned my room",
+              "accepted_answers": [
+                "I cleaned my room",
+                "I cleaned my room.",
+                "i cleaned my room"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "She her room cleaned",
+                "message": "Diqqat! To'g'ri javob: 'I cleaned my room'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men xonamni tozaladim. Inglizcha yozing.",
+              "focus_pattern": "I cleaned my room",
+              "accepted_patterns": [
+                "I cleaned my room",
+                "i cleaned my room"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I cleaned my room' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    },
+    "U05_L02": {
+      "lesson_id": "U05_L02",
+      "title": "Past Questions & Negatives",
+      "grammar_target": "Past Questions & Negatives",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U05_L02_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U05_L02_i_didn_t_play",
+          "headword": "I didn't play",
+          "chunk": "I didn't play",
+          "en": "I didn't play",
+          "uz": "Men o'ynamadim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U05_L02",
+          "photo_desc": "A person shaking their head while holding a deflated football.",
+          "mirror": "[Men o'ynamadim] → I didn't play",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L02_D01",
+            "line_index": 1,
+            "speaker": "Sara",
+            "bubble_text": "Hi, Daniel. No, I didn't. I didn't work. I visited the museum."
+          },
+          "trap_data": {
+            "prompt_uz": "Men futbol o'ynamadim.",
+            "options": [
+              {
+                "text": "I didn't play football",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I didn't played football",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L6"
+              },
+              {
+                "text": "I wasn't play football",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I no play football",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets the L6 tendency to apply the past tense suffix to the main verb after the negative auxiliary."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men o'ynamadim?",
+              "audio": "",
+              "uz_mirror_answer": "[Men o'ynamadim] → I didn't play",
+              "hybrid_answer": "**I didn't play**.",
+              "en_canonical": "I didn't play.",
+              "syntax_scaffold": "[Men o'ynamadim] → I didn't play"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men futbol o'ynamadim.",
+                  "options": [
+                    {
+                      "label": "I didn't play football",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I didn't played football",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I wasn't play football",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I no play football",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I didn't play.",
+              "highlight_tokens": [
+                "I didn't play"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I didn't play",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets the L6 tendency to apply the past tense suffix to the main verb after the negative auxiliary.",
+              "mini_rule": "I didn't play"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I didn't play.",
+                  "uz": "Men o'ynamadim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L02_D01",
+                  "source_line": 1,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men o'ynamadim",
+              "model_answer": "I didn't play",
+              "accepted_answers": [
+                "I didn't play",
+                "I didn't play.",
+                "i didn't play"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I didn't played football",
+                "message": "Diqqat! To'g'ri javob: 'I didn't play'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L02_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men o'ynamadim. Inglizcha yozing.",
+              "focus_pattern": "I didn't play",
+              "accepted_patterns": [
+                "I didn't play",
+                "i didn't play"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I didn't play' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L02_she_didn_t_visit",
+          "headword": "She didn't visit",
+          "chunk": "She didn't visit",
+          "en": "She didn't visit",
+          "uz": "U tashrif buyurmadi",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U05_L02",
+          "photo_desc": "A woman looking at a closed museum door with a disappointed expression.",
+          "mirror": "[U tashrif buyurmadi] → She didn't visit",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L02_D01",
+            "line_index": 1,
+            "speaker": "Sara",
+            "bubble_text": "Hi, Daniel. No, I didn't. I didn't work. I visited the museum."
+          },
+          "trap_data": {
+            "prompt_uz": "U muzeyga tashrif buyurmadi.",
+            "options": [
+              {
+                "text": "She didn't visit the museum",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "She didn't visited the museum",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L6"
+              },
+              {
+                "text": "She doesn't visit the museum",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She not visit the museum",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces the mandatory return to the base verb after the negative past auxiliary for 3rd person subjects."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: U tashrif buyurmadi?",
+              "audio": "",
+              "uz_mirror_answer": "[U tashrif buyurmadi] → She didn't visit",
+              "hybrid_answer": "**She didn't visit**.",
+              "en_canonical": "She didn't visit.",
+              "syntax_scaffold": "[U tashrif buyurmadi] → She didn't visit"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U muzeyga tashrif buyurmadi.",
+                  "options": [
+                    {
+                      "label": "She didn't visit the museum",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "She didn't visited the museum",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "She doesn't visit the museum",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She not visit the museum",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "She didn't visit.",
+              "highlight_tokens": [
+                "She didn't visit"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "She didn't visit",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces the mandatory return to the base verb after the negative past auxiliary for 3rd person subjects.",
+              "mini_rule": "She didn't visit"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "She didn't visit.",
+                  "uz": "U tashrif buyurmadi",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L02_D01",
+                  "source_line": 1,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: U tashrif buyurmadi",
+              "model_answer": "She didn't visit",
+              "accepted_answers": [
+                "She didn't visit",
+                "She didn't visit.",
+                "she didn't visit"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "She didn't visited the museum",
+                "message": "Diqqat! To'g'ri javob: 'She didn't visit'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L02_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: U tashrif buyurmadi. Inglizcha yozing.",
+              "focus_pattern": "She didn't visit",
+              "accepted_patterns": [
+                "She didn't visit",
+                "she didn't visit"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'She didn't visit' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L02_did_you_work",
+          "headword": "Did you work",
+          "chunk": "Did you work",
+          "en": "Did you work",
+          "uz": "Siz ishladingizmi?",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U05_L02",
+          "photo_desc": "A person looking inquiringly at a colleague holding a stack of papers.",
+          "mirror": "[Siz ishladingizmi?] → Did you work",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L02_D01",
+            "line_index": 0,
+            "speaker": "Daniel",
+            "bubble_text": "Hello, Sara. Did you work at the office yesterday?"
+          },
+          "trap_data": {
+            "prompt_uz": "Siz kecha ishladingizmi?",
+            "options": [
+              {
+                "text": "Did you work yesterday?",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "You worked yesterday?",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L4"
+              },
+              {
+                "text": "Were you work yesterday?",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Did you worked yesterday?",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Core diagnostic check for Pattern L4 (missing auxiliary) in the interrogative form."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Siz ishladingizmi??",
+              "audio": "",
+              "uz_mirror_answer": "[Siz ishladingizmi?] → Did you work",
+              "hybrid_answer": "**Did you work**.",
+              "en_canonical": "Did you work.",
+              "syntax_scaffold": "[Siz ishladingizmi?] → Did you work"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Siz kecha ishladingizmi?",
+                  "options": [
+                    {
+                      "label": "Did you work yesterday?",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "You worked yesterday?",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Were you work yesterday?",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Did you worked yesterday?",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Did you work.",
+              "highlight_tokens": [
+                "Did you work"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Did you work",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Core diagnostic check for Pattern L4 (missing auxiliary) in the interrogative form.",
+              "mini_rule": "Did you work"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Did you work.",
+                  "uz": "Siz ishladingizmi?",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L02_D01",
+                  "source_line": 0,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Siz ishladingizmi?",
+              "model_answer": "Did you work",
+              "accepted_answers": [
+                "Did you work",
+                "Did you work.",
+                "did you work"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "You worked yesterday?",
+                "message": "Diqqat! To'g'ri javob: 'Did you work'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L02_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Siz ishladingizmi?. Inglizcha yozing.",
+              "focus_pattern": "Did you work",
+              "accepted_patterns": [
+                "Did you work",
+                "did you work"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Did you work' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L02_did_they_watch",
+          "headword": "Did they watch",
+          "chunk": "Did they watch",
+          "en": "Did they watch",
+          "uz": "Ular ko'rdilarmi?",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U05_L02",
+          "photo_desc": "A person asking a question while pointing towards a television set.",
+          "mirror": "[Ular ko'rdilarmi?] → Did they watch",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L02_D01",
+            "line_index": 5,
+            "speaker": "Sara",
+            "bubble_text": "Yes, he did. He played with his friends. Did they watch TV in the evening?"
+          },
+          "trap_data": {
+            "prompt_uz": "Ular televizor ko'rdilarmi?",
+            "options": [
+              {
+                "text": "Did they watch TV?",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "They watched TV?",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L4"
+              },
+              {
+                "text": "Do they watch TV?",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Did they watched TV?",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Scales the Pattern L4 check to plural subjects to confirm \"did\" is universal across all persons."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Ular ko'rdilarmi??",
+              "audio": "",
+              "uz_mirror_answer": "[Ular ko'rdilarmi?] → Did they watch",
+              "hybrid_answer": "**Did they watch**.",
+              "en_canonical": "Did they watch.",
+              "syntax_scaffold": "[Ular ko'rdilarmi?] → Did they watch"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Ular televizor ko'rdilarmi?",
+                  "options": [
+                    {
+                      "label": "Did they watch TV?",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "They watched TV?",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Do they watch TV?",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Did they watched TV?",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Did they watch.",
+              "highlight_tokens": [
+                "Did they watch"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Did they watch",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Scales the Pattern L4 check to plural subjects to confirm \"did\" is universal across all persons.",
+              "mini_rule": "Did they watch"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Did they watch.",
+                  "uz": "Ular ko'rdilarmi?",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L02_D01",
+                  "source_line": 5,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Ular ko'rdilarmi?",
+              "model_answer": "Did they watch",
+              "accepted_answers": [
+                "Did they watch",
+                "Did they watch.",
+                "did they watch"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "They watched TV?",
+                "message": "Diqqat! To'g'ri javob: 'Did they watch'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L02_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Ular ko'rdilarmi?. Inglizcha yozing.",
+              "focus_pattern": "Did they watch",
+              "accepted_patterns": [
+                "Did they watch",
+                "did they watch"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Did they watch' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L02_yes_i_did",
+          "headword": "Yes, I did",
+          "chunk": "Yes, I did",
+          "en": "Yes, I did",
+          "uz": "Ha, men qildim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U05_L02",
+          "photo_desc": "A person nodding enthusiastically, giving a thumbs-up gesture.",
+          "mirror": "Ha, men qildim",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L02_D01",
+            "line_index": 5,
+            "speaker": "Sara",
+            "bubble_text": "Yes, he did. He played with his friends. Did they watch TV in the evening?"
+          },
+          "trap_data": {
+            "prompt_uz": "Ha, men qildim.",
+            "options": [
+              {
+                "text": "Yes, I did",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Yes, I played",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Yes, I was",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Yes, I do",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Forces the learner to substitute the main verb with the past auxiliary in short affirmative answers."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Ha, men qildim?",
+              "audio": "",
+              "uz_mirror_answer": "Ha, men qildim",
+              "hybrid_answer": "**Yes, I did**.",
+              "en_canonical": "Yes, I did.",
+              "syntax_scaffold": "Ha, men qildim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Ha, men qildim.",
+                  "options": [
+                    {
+                      "label": "Yes, I did",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Yes, I played",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Yes, I was",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Yes, I do",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Yes, I did.",
+              "highlight_tokens": [
+                "Yes, I did"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Yes, I did",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Forces the learner to substitute the main verb with the past auxiliary in short affirmative answers.",
+              "mini_rule": "Yes, I did"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Yes, I did.",
+                  "uz": "Ha, men qildim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L02_D01",
+                  "source_line": 5,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Ha, men qildim",
+              "model_answer": "Yes, I did",
+              "accepted_answers": [
+                "Yes, I did",
+                "Yes, I did.",
+                "yes, i did"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Yes, I played",
+                "message": "Diqqat! To'g'ri javob: 'Yes, I did'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L02_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Ha, men qildim. Inglizcha yozing.",
+              "focus_pattern": "Yes, I did",
+              "accepted_patterns": [
+                "Yes, I did",
+                "yes, i did"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Yes, I did' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U05_L02_no_i_didn_t",
+          "headword": "No, I didn't",
+          "chunk": "No, I didn't",
+          "en": "No, I didn't",
+          "uz": "Yo'q, men qilmadim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U05_L02",
+          "photo_desc": "A person shaking their head 'no' with a polite hand gesture.",
+          "mirror": "Yo'q, men qilmadim",
+          "dialogue_ref": {
+            "dialogue_id": "U05_L02_D01",
+            "line_index": 1,
+            "speaker": "Sara",
+            "bubble_text": "Hi, Daniel. No, I didn't. I didn't work. I visited the museum."
+          },
+          "trap_data": {
+            "prompt_uz": "Yo'q, men qilmadim.",
+            "options": [
+              {
+                "text": "No, I didn't",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "No, I not",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "No, I wasn't",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "No, I don't",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces the past negative auxiliary short answer rule."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Yo'q, men qilmadim?",
+              "audio": "",
+              "uz_mirror_answer": "Yo'q, men qilmadim",
+              "hybrid_answer": "**No, I didn't**.",
+              "en_canonical": "No, I didn't.",
+              "syntax_scaffold": "Yo'q, men qilmadim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Yo'q, men qilmadim.",
+                  "options": [
+                    {
+                      "label": "No, I didn't",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "No, I not",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "No, I wasn't",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "No, I don't",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "No, I didn't.",
+              "highlight_tokens": [
+                "No, I didn't"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "No, I didn't",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces the past negative auxiliary short answer rule.",
+              "mini_rule": "No, I didn't"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "No, I didn't.",
+                  "uz": "Yo'q, men qilmadim",
+                  "is_anchor": true,
+                  "source_dialogue": "U05_L02_D01",
+                  "source_line": 1,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Yo'q, men qilmadim",
+              "model_answer": "No, I didn't",
+              "accepted_answers": [
+                "No, I didn't",
+                "No, I didn't.",
+                "no, i didn't"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "No, I not",
+                "message": "Diqqat! To'g'ri javob: 'No, I didn't'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U05_L02_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Yo'q, men qilmadim. Inglizcha yozing.",
+              "focus_pattern": "No, I didn't",
+              "accepted_patterns": [
+                "No, I didn't",
+                "no, i didn't"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'No, I didn't' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+/* ==========================================================================
+   UNIT THEMES — "The Academy" Design System
+   Per-unit colour variables triggered by [data-unit] attribute.
+
+   Each unit gets its own accent colour, tinted background, and glow.
+   Apply via: <div data-unit="u04"> ... </div>
+   Then use: var(--unit-color), var(--unit-bg), var(--unit-glow)
+
+   Colour map from project_analysis.md §8:
+   u00: #78909C (slate)         u06: #37474F (slate navy)
+   u01: #4A90D9 (warm blue)     u07: #FF6B6B (coral)
+   u02: #F5A623 (amber)         u08: #26A69A (mint)
+   u03: #4CAF50 (green)         u09: #E8A0BF (rose gold)
+   u03+: #00897B (deep teal)    u10: #FF8A65 (deep orange)
+   u04: #7E57C2 (violet)
+   u05: #009688 (teal)
+   ========================================================================== */
+
+/* ── Default (fallback when no data-unit set) ── */
+:root {
+    --unit-color: var(--primary);
+    --unit-bg: var(--surface-container-low);
+    --unit-glow: rgba(74, 64, 224, 0.12);
+    --unit-gradient: linear-gradient(135deg, var(--primary), var(--primary-container));
+    --unit-text: #ffffff;
+}
+
+/* ── U00 — Foundation ── */
+[data-unit="u00"] {
+    --unit-color: #78909C;
+    --unit-bg: #ECEFF1;
+    --unit-glow: rgba(120, 144, 156, 0.15);
+    --unit-gradient: linear-gradient(135deg, #78909C, #B0BEC5);
+    --unit-text: #ffffff;
+}
+
+/* ── U01 — People ── */
+[data-unit="u01"] {
+    --unit-color: #4A90D9;
+    --unit-bg: #EBF3FC;
+    --unit-glow: rgba(74, 144, 217, 0.15);
+    --unit-gradient: linear-gradient(135deg, #4A90D9, #82B4E8);
+    --unit-text: #ffffff;
+}
+
+/* ── U02 — Home & Family ── */
+[data-unit="u02"] {
+    --unit-color: #F5A623;
+    --unit-bg: #FEF7E8;
+    --unit-glow: rgba(245, 166, 35, 0.15);
+    --unit-gradient: linear-gradient(135deg, #F5A623, #FBC96D);
+    --unit-text: #ffffff;
+}
+
+/* ── U03 — Food & Drink ── */
+[data-unit="u03"] {
+    --unit-color: #4CAF50;
+    --unit-bg: #EDF7ED;
+    --unit-glow: rgba(76, 175, 80, 0.15);
+    --unit-gradient: linear-gradient(135deg, #4CAF50, #81C784);
+    --unit-text: #ffffff;
+}
+
+/* ── U03+ — Can/Can't ── */
+[data-unit="u03plus"] {
+    --unit-color: #00897B;
+    --unit-bg: #E0F2F1;
+    --unit-glow: rgba(0, 137, 123, 0.15);
+    --unit-gradient: linear-gradient(135deg, #00897B, #4DB6AC);
+    --unit-text: #ffffff;
+}
+
+/* ── U04 — Talking About the Past ── */
+[data-unit="u04"] {
+    --unit-color: #7E57C2;
+    --unit-bg: #EDE7F6;
+    --unit-glow: rgba(126, 87, 194, 0.15);
+    --unit-gradient: linear-gradient(135deg, #7E57C2, #B39DDB);
+    --unit-text: #ffffff;
+}
+
+/* ── U05 — What You Did ── */
+[data-unit="u05"] {
+    --unit-color: #009688;
+    --unit-bg: #E0F2F1;
+    --unit-glow: rgba(0, 150, 136, 0.15);
+    --unit-gradient: linear-gradient(135deg, #009688, #4DB6AC);
+    --unit-text: #ffffff;
+}
+
+/* ── U06 — Asking About the Past ── */
+[data-unit="u06"] {
+    --unit-color: #37474F;
+    --unit-bg: #ECEFF1;
+    --unit-glow: rgba(55, 71, 79, 0.15);
+    --unit-gradient: linear-gradient(135deg, #37474F, #78909C);
+    --unit-text: #ffffff;
+}
+
+/* ── U07 — Stories & Experiences ── */
+[data-unit="u07"] {
+    --unit-color: #FF6B6B;
+    --unit-bg: #FFF0F0;
+    --unit-glow: rgba(255, 107, 107, 0.15);
+    --unit-gradient: linear-gradient(135deg, #FF6B6B, #FFA0A0);
+    --unit-text: #ffffff;
+}
+
+/* ── U08 — Describing Places ── */
+[data-unit="u08"] {
+    --unit-color: #26A69A;
+    --unit-bg: #E0F2F1;
+    --unit-glow: rgba(38, 166, 154, 0.15);
+    --unit-gradient: linear-gradient(135deg, #26A69A, #80CBC4);
+    --unit-text: #ffffff;
+}
+
+/* ── U09 — Things You Own ── */
+[data-unit="u09"] {
+    --unit-color: #E8A0BF;
+    --unit-bg: #FCE4EC;
+    --unit-glow: rgba(232, 160, 191, 0.15);
+    --unit-gradient: linear-gradient(135deg, #E8A0BF, #F3C5D9);
+    --unit-text: #ffffff;
+}
+
+/* ── U10 — Shopping & Amounts ── */
+[data-unit="u10"] {
+    --unit-color: #FF8A65;
+    --unit-bg: #FBE9E7;
+    --unit-glow: rgba(255, 138, 101, 0.15);
+    --unit-gradient: linear-gradient(135deg, #FF8A65, #FFAB91);
+    --unit-text: #ffffff;
+}
+
+/* ═══ Unit-Aware Component Overrides ═══ */
+
+/* Unit accent on progress bars */
+[data-unit] .unit-progress-bar {
+    background: var(--unit-color);
+}
+
+[data-unit] .unit-progress-track {
+    background: var(--unit-bg);
+}
+
+/* Unit-tinted card glow */
+[data-unit] .unit-glow-card {
+    box-shadow: 0 20px 40px -12px var(--unit-glow);
+}
+
+/* Unit accent badge */
+[data-unit] .unit-badge {
+    background: var(--unit-bg);
+    color: var(--unit-color);
+}
+
+/* Unit gradient header */
+[data-unit] .unit-header-gradient {
+    background: var(--unit-gradient);
+    color: var(--unit-text);
+}
+
+/* Unit icon accent */
+[data-unit] .unit-icon {
+    color: var(--unit-color);
+}

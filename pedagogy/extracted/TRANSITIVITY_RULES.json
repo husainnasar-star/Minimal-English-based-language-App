@@ -1,0 +1,56 @@
+{
+  "VERB_MERGE_RULES": {
+    "transitive": {
+      "canMergeWith": [
+        "transitive"
+      ],
+      "requiresObjectCategory": true,
+      "validObjectCategories": [
+        "OBJECT_FOOD",
+        "OBJECT_ENTERTAINMENT",
+        "OBJECT_FURNITURE"
+      ],
+      "notes": "Transitive verbs can swap if they take same object types"
+    },
+    "transitive_fixed": {
+      "canMergeWith": [
+        "transitive_fixed",
+        "intransitive"
+      ],
+      "requiresObjectCategory": false,
+      "notes": "Fixed transitives act like intransitives for swapping"
+    },
+    "intransitive": {
+      "canMergeWith": [
+        "intransitive",
+        "transitive_fixed"
+      ],
+      "requiresObjectCategory": false,
+      "notes": "Intransitives can swap freely (same sentence structure)"
+    },
+    "copula": {
+      "canMergeWith": [
+        "copula"
+      ],
+      "requiresComplement": true,
+      "validComplementCategories": [
+        "STATE_FEELING",
+        "STATE_TEMPORAL"
+      ],
+      "notes": "Copula verbs require adjective/noun complement"
+    }
+  },
+  "SENTENCE_PATTERNS": {
+    "transitive": "[SUBJECT] [VERB] [OBJECT] ([ADVERB/TIME])",
+    "transitive_fixed": "[SUBJECT] [VERB-PHRASE] ([ADVERB/TIME])",
+    "intransitive": "[SUBJECT] [VERB] ([ADVERB]) ([PLACE]) ([TIME])",
+    "copula": "[SUBJECT] [BE] [COMPLEMENT] ([ADVERB/TIME])"
+  },
+  "CATEGORY_TRANSITIVITY": {
+    "ROUTINE_MORNING": "mixed",
+    "ROUTINE_DAILY": "mixed",
+    "ROUTINE_EATING": "transitive_fixed",
+    "PREFERENCE_VERB": "transitive",
+    "PAST_IRREGULAR": "mixed"
+  }
+}

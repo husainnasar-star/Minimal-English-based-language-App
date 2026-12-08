@@ -1,0 +1,1233 @@
+{
+  "unit_id": "U12",
+  "unit_title": "Going-to Future",
+  "scalability_level": 5,
+  "grammar_focus": "going to — affirmative, negative, questions",
+  "recycling": {
+    "mandatory": {},
+    "ratio_target": {
+      "min": 0.2,
+      "max": 0.4
+    }
+  },
+  "mission": {
+    "mission_id": "U12_M01",
+    "flow_model": "sandwich",
+    "target_vocab": [
+      "I'm going to study",
+      "She's going to travel",
+      "We're going to eat",
+      "He is going to work",
+      "tomorrow",
+      "next week"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "form": "affirmative",
+        "target_vocab": [
+          "I'm going to study",
+          "She's going to travel",
+          "We're going to eat"
+        ],
+        "dialogue_id": "U12_L01_D01",
+        "pressure_id": "U12_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 2,
+        "form": "negative",
+        "target_vocab": [
+          "We're going to eat",
+          "He is going to work",
+          "tomorrow"
+        ],
+        "dialogue_id": "U12_L01_D01",
+        "pressure_id": "U12_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 3,
+        "form": "interrogative",
+        "target_vocab": [
+          "tomorrow",
+          "next week"
+        ],
+        "dialogue_id": "U12_L01_D01",
+        "pressure_id": "U12_L01_D01_1",
+        "mirror_mode": true
+      }
+    ],
+    "mastery_dialogue_id": "U12_L01_D01_1"
+  },
+  "contrastive_turns": [
+    {
+      "stage": 1,
+      "focus": "Continuous (Now) vs. Going-to (Plan)",
+      "dialogue_id": "U12_L01_D01",
+      "speaker_a": {
+        "text": "I \\<blue\\>am reading\\</blue\\> a great book now.",
+        "speaker": "Nora"
+      },
+      "speaker_b": {
+        "text": "I \\<red\\>am going to study\\</red\\> tomorrow.",
+        "speaker": "Nora"
+      },
+      "highlights": []
+    }
+  ],
+  "dialogues": {
+    "U12_L01_D01": {
+      "id": "U12_L01_D01",
+      "title": "Affirmative Plans",
+      "setting": "School library.",
+      "characters": [
+        "Daniel",
+        "Nora"
+      ],
+      "wsww": {
+        "who": "Daniel and Nora",
+        "situation": "Discussing upcoming plans for the weekend and the following week.",
+        "where": "School library.",
+        "when": "Friday afternoon."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Daniel",
+          "line": "Hello Nora. What are you doing right now?",
+          "line_uz": "Salom Nora. Ayni damda nima qilyapsiz?",
+          "mirror": "Hello Nora. [Ayni damda nima qilyapsiz?]",
+          "target": [],
+          "mastery_key": "U12_L01_D01_0",
+          "audio_id": "U12_L01_D01_L0"
+        },
+        {
+          "speaker": "Nora",
+          "line": "I am reading a great book now, but I am going to study tomorrow.",
+          "line_uz": "Men hozir ajoyib kitob o'qiyapman, lekin ertaga dars qilmoqchiman.",
+          "mirror": "I am reading a great book now, but I [ertaga dars qilmoqchiman].",
+          "target": [],
+          "mastery_key": "U12_L01_D01_1",
+          "audio_id": "U12_L01_D01_L1"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Tomorrow is Saturday. I am going to work next week.",
+          "line_uz": "Ertaga shanba. Men keyingi hafta ishlamoqchiman.",
+          "mirror": "Tomorrow is Saturday. I [keyingi hafta ishlamoqchiman].",
+          "target": [],
+          "mastery_key": "U12_L01_D01_2",
+          "audio_id": "U12_L01_D01_L2"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Really? That is good. My sister is going to travel to London next week.",
+          "line_uz": "Rostdanmi? Bu yaxshi. Mening singlim keyingi hafta Londonga sayohat qilmoqchi.",
+          "mirror": "Really? That is good. My sister [keyingi hafta Londonga sayohat qilmoqchi].",
+          "target": [],
+          "mastery_key": "U12_L01_D01_3",
+          "audio_id": "U12_L01_D01_L3"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "London is beautiful. Is Adam going to study with you tomorrow?",
+          "line_uz": "London go'zal. Adam ertaga siz bilan dars qilmoqchimi?",
+          "mirror": "London is beautiful. [Adam ertaga siz bilan dars qilmoqchimi?]",
+          "target": [],
+          "mastery_key": "U12_L01_D01_4",
+          "audio_id": "U12_L01_D01_L4"
+        },
+        {
+          "speaker": "Nora",
+          "line": "No, he isn't. He is going to work on his car.",
+          "line_uz": "Yo'q. U o'z mashinasini tuzatmoqchi (ishlamoqchi).",
+          "mirror": "No, he isn't. He [o'z mashinasini tuzatmoqchi].",
+          "target": [],
+          "mastery_key": "U12_L01_D01_5",
+          "audio_id": "U12_L01_D01_L5"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "I see. We are going to eat at a restaurant tomorrow evening.",
+          "line_uz": "Tushunarli. Biz ertaga kechqurun restoranda ovqatlanmoqchimiz.",
+          "mirror": "I see. We [ertaga kechqurun restoranda ovqatlanmoqchimiz].",
+          "target": [],
+          "mastery_key": "U12_L01_D01_6",
+          "audio_id": "U12_L01_D01_L6"
+        },
+        {
+          "speaker": "Nora",
+          "line": "That sounds fun\\! I have class now. See you tomorrow.",
+          "line_uz": "Bu qiziqarli eshitiladi\\! Mening hozir darsim bor. Ertagacha xayr.",
+          "mirror": "That sounds fun! I have class now. See you tomorrow.",
+          "target": [],
+          "mastery_key": "U12_L01_D01_7",
+          "audio_id": "U12_L01_D01_L7"
+        }
+      ]
+    }
+  },
+  "lessons": {
+    "U12_L01": {
+      "lesson_id": "U12_L01",
+      "title": "Affirmative Plans",
+      "grammar_target": "Affirmative Plans",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U12_L01_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U12_L01_i_m_going_to_study",
+          "headword": "I'm going to study",
+          "chunk": "I'm going to study",
+          "en": "I'm going to study",
+          "uz": "Men dars qilmoqchiman (dars qilaman)",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U12_L01",
+          "photo_desc": "Photo of a person at a tidy desk with an open textbook, looking ready to start.",
+          "mirror": "[Men dars qilmoqchiman] → I'm going to study",
+          "dialogue_ref": {
+            "dialogue_id": "U12_L01_D01",
+            "line_index": 1,
+            "speaker": "Nora",
+            "bubble_text": "I am reading a great book now, but I am going to study tomorrow."
+          },
+          "trap_data": {
+            "prompt_uz": "Men dars qilmoqchiman.",
+            "options": [
+              {
+                "text": "I'm going to study",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I going to study",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "I'm going study",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I am go to study",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets the missing copula and the requirement of \"to\" before the infinitive in the \"going to\" structure."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men dars qilmoqchiman (dars qilaman)?",
+              "audio": "",
+              "uz_mirror_answer": "[Men dars qilmoqchiman] → I'm going to study",
+              "hybrid_answer": "**I'm going to study**.",
+              "en_canonical": "I'm going to study.",
+              "syntax_scaffold": "[Men dars qilmoqchiman] → I'm going to study"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men dars qilmoqchiman.",
+                  "options": [
+                    {
+                      "label": "I'm going to study",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I going to study",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I'm going study",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am go to study",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I'm going to study.",
+              "highlight_tokens": [
+                "I'm going to study"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I'm going to study",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets the missing copula and the requirement of \"to\" before the infinitive in the \"going to\" structure.",
+              "mini_rule": "I'm going to study"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I'm going to study.",
+                  "uz": "Men dars qilmoqchiman (dars qilaman)",
+                  "is_anchor": true,
+                  "source_dialogue": "U12_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men dars qilmoqchiman (dars qilaman)",
+              "model_answer": "I'm going to study",
+              "accepted_answers": [
+                "I'm going to study",
+                "I'm going to study.",
+                "i'm going to study"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I going to study",
+                "message": "Diqqat! To'g'ri javob: 'I'm going to study'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U12_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men dars qilmoqchiman (dars qilaman). Inglizcha yozing.",
+              "focus_pattern": "I'm going to study",
+              "accepted_patterns": [
+                "I'm going to study",
+                "i'm going to study"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I'm going to study' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U12_L01_she_s_going_to_travel",
+          "headword": "She's going to travel",
+          "chunk": "She's going to travel",
+          "en": "She's going to travel",
+          "uz": "U sayohat qilmoqchi",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U12_L01",
+          "photo_desc": "Photo of a woman standing with a suitcase and a passport, looking excited.",
+          "mirror": "[U sayohat qilmoqchi] → She's going to travel",
+          "dialogue_ref": {
+            "dialogue_id": "U12_L01_D01",
+            "line_index": 1,
+            "speaker": "Nora",
+            "bubble_text": "I am reading a great book now, but I am going to study tomorrow."
+          },
+          "trap_data": {
+            "prompt_uz": "U sayohat qilmoqchi.",
+            "options": [
+              {
+                "text": "She's going to travel",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "She going to travel",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "She's go to travel",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She travel going",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces the mandatory copula \"is\" and the SVO structure of future plans."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: U sayohat qilmoqchi?",
+              "audio": "",
+              "uz_mirror_answer": "[U sayohat qilmoqchi] → She's going to travel",
+              "hybrid_answer": "**She's going to travel**.",
+              "en_canonical": "She's going to travel.",
+              "syntax_scaffold": "[U sayohat qilmoqchi] → She's going to travel"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U sayohat qilmoqchi.",
+                  "options": [
+                    {
+                      "label": "She's going to travel",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "She going to travel",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "She's go to travel",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She travel going",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "She's going to travel.",
+              "highlight_tokens": [
+                "She's going to travel"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "She's going to travel",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces the mandatory copula \"is\" and the SVO structure of future plans.",
+              "mini_rule": "She's going to travel"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "She's going to travel.",
+                  "uz": "U sayohat qilmoqchi",
+                  "is_anchor": true,
+                  "source_dialogue": "U12_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: U sayohat qilmoqchi",
+              "model_answer": "She's going to travel",
+              "accepted_answers": [
+                "She's going to travel",
+                "She's going to travel.",
+                "she's going to travel"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "She going to travel",
+                "message": "Diqqat! To'g'ri javob: 'She's going to travel'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U12_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: U sayohat qilmoqchi. Inglizcha yozing.",
+              "focus_pattern": "She's going to travel",
+              "accepted_patterns": [
+                "She's going to travel",
+                "she's going to travel"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'She's going to travel' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U12_L01_we_re_going_to_eat",
+          "headword": "We're going to eat",
+          "chunk": "We're going to eat",
+          "en": "We're going to eat",
+          "uz": "Biz ovqatlanmoqchimiz",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U12_L01",
+          "photo_desc": "Photo of a family or group of friends walking toward the entrance of a restaurant.",
+          "mirror": "[Biz ovqatlanmoqchimiz] → We're going to eat",
+          "dialogue_ref": {
+            "dialogue_id": "U12_L01_D01",
+            "line_index": 1,
+            "speaker": "Nora",
+            "bubble_text": "I am reading a great book now, but I am going to study tomorrow."
+          },
+          "trap_data": {
+            "prompt_uz": "Biz ovqatlanmoqchimiz.",
+            "options": [
+              {
+                "text": "We're going to eat",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We going to eat",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "We're going to eating",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "We are go to eat",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets the 1st person plural copula and the \"to + base verb\" requirement."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Biz ovqatlanmoqchimiz?",
+              "audio": "",
+              "uz_mirror_answer": "[Biz ovqatlanmoqchimiz] → We're going to eat",
+              "hybrid_answer": "**We're going to eat**.",
+              "en_canonical": "We're going to eat.",
+              "syntax_scaffold": "[Biz ovqatlanmoqchimiz] → We're going to eat"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz ovqatlanmoqchimiz.",
+                  "options": [
+                    {
+                      "label": "We're going to eat",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We going to eat",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We're going to eating",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "We are go to eat",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "We're going to eat.",
+              "highlight_tokens": [
+                "We're going to eat"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "We're going to eat",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets the 1st person plural copula and the \"to + base verb\" requirement.",
+              "mini_rule": "We're going to eat"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "We're going to eat.",
+                  "uz": "Biz ovqatlanmoqchimiz",
+                  "is_anchor": true,
+                  "source_dialogue": "U12_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Biz ovqatlanmoqchimiz",
+              "model_answer": "We're going to eat",
+              "accepted_answers": [
+                "We're going to eat",
+                "We're going to eat.",
+                "we're going to eat"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We going to eat",
+                "message": "Diqqat! To'g'ri javob: 'We're going to eat'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U12_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Biz ovqatlanmoqchimiz. Inglizcha yozing.",
+              "focus_pattern": "We're going to eat",
+              "accepted_patterns": [
+                "We're going to eat",
+                "we're going to eat"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'We're going to eat' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U12_L01_he_is_going_to_work",
+          "headword": "He is going to work",
+          "chunk": "He is going to work",
+          "en": "He is going to work",
+          "uz": "U ishlamoqchi",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U12_L01",
+          "photo_desc": "Photo of a man in professional clothing holding a briefcase, walking toward an office building.",
+          "mirror": "[U ishlamoqchi] → He is going to work",
+          "dialogue_ref": {
+            "dialogue_id": "U12_L01_D01",
+            "line_index": 5,
+            "speaker": "Nora",
+            "bubble_text": "No, he isn't. He is going to work on his car."
+          },
+          "trap_data": {
+            "prompt_uz": "U ishlamoqchi.",
+            "options": [
+              {
+                "text": "He is going to work",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "He going to work",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "He is going work",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "He is go to work",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces the full \"be + going to + base verb\" formula for plans."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: U ishlamoqchi?",
+              "audio": "",
+              "uz_mirror_answer": "[U ishlamoqchi] → He is going to work",
+              "hybrid_answer": "**He is going to work**.",
+              "en_canonical": "He is going to work.",
+              "syntax_scaffold": "[U ishlamoqchi] → He is going to work"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U ishlamoqchi.",
+                  "options": [
+                    {
+                      "label": "He is going to work",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "He going to work",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "He is going work",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "He is go to work",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "He is going to work.",
+              "highlight_tokens": [
+                "He is going to work"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "He is going to work",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces the full \"be + going to + base verb\" formula for plans.",
+              "mini_rule": "He is going to work"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "He is going to work.",
+                  "uz": "U ishlamoqchi",
+                  "is_anchor": true,
+                  "source_dialogue": "U12_L01_D01",
+                  "source_line": 5,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: U ishlamoqchi",
+              "model_answer": "He is going to work",
+              "accepted_answers": [
+                "He is going to work",
+                "He is going to work.",
+                "he is going to work"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "He going to work",
+                "message": "Diqqat! To'g'ri javob: 'He is going to work'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U12_L01_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: U ishlamoqchi. Inglizcha yozing.",
+              "focus_pattern": "He is going to work",
+              "accepted_patterns": [
+                "He is going to work",
+                "he is going to work"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'He is going to work' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U12_L01_tomorrow",
+          "headword": "tomorrow",
+          "chunk": "tomorrow",
+          "en": "tomorrow",
+          "uz": "ertaga",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U12_L01",
+          "photo_desc": "Illustration of a calendar showing an arrow pointing from \"Today\" to the next day.",
+          "mirror": "ertaga",
+          "dialogue_ref": {
+            "dialogue_id": "U12_L01_D01",
+            "line_index": 1,
+            "speaker": "Nora",
+            "bubble_text": "I am reading a great book now, but I am going to study tomorrow."
+          },
+          "trap_data": {
+            "prompt_uz": "Ertaga.",
+            "options": [
+              {
+                "text": "tomorrow",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "yesterday",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "every day",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "next week",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Pure vocabulary recognition to anchor the future tense shift."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: ertaga?",
+              "audio": "",
+              "uz_mirror_answer": "ertaga",
+              "hybrid_answer": "**tomorrow**.",
+              "en_canonical": "tomorrow.",
+              "syntax_scaffold": "ertaga"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Ertaga.",
+                  "options": [
+                    {
+                      "label": "tomorrow",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "yesterday",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "every day",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "next week",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "tomorrow.",
+              "highlight_tokens": [
+                "tomorrow"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "tomorrow",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Pure vocabulary recognition to anchor the future tense shift.",
+              "mini_rule": "tomorrow"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "tomorrow.",
+                  "uz": "ertaga",
+                  "is_anchor": true,
+                  "source_dialogue": "U12_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: ertaga",
+              "model_answer": "tomorrow",
+              "accepted_answers": [
+                "tomorrow",
+                "tomorrow.",
+                "tomorrow"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "yesterday",
+                "message": "Diqqat! To'g'ri javob: 'tomorrow'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U12_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: ertaga. Inglizcha yozing.",
+              "focus_pattern": "tomorrow",
+              "accepted_patterns": [
+                "tomorrow",
+                "tomorrow"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'tomorrow' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U12_L01_next_week",
+          "headword": "next week",
+          "chunk": "next week",
+          "en": "next week",
+          "uz": "o'tgan hafta",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U12_L01",
+          "photo_desc": "Illustration of a calendar with the entire following week highlighted.",
+          "mirror": "keyingi hafta",
+          "dialogue_ref": {
+            "dialogue_id": "U12_L01_D01",
+            "line_index": 2,
+            "speaker": "Daniel",
+            "bubble_text": "Tomorrow is Saturday. I am going to work next week."
+          },
+          "trap_data": {
+            "prompt_uz": "Keyingi hafta.",
+            "options": [
+              {
+                "text": "next week",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "last week",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "tomorrow",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "the week next",
+                "correct": false,
+                "is_trap": true
+              }
+            ],
+            "trap_reason": "Reinforces the future time marker collocation \"next + time\"."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: o'tgan hafta?",
+              "audio": "",
+              "uz_mirror_answer": "keyingi hafta",
+              "hybrid_answer": "**next week**.",
+              "en_canonical": "next week.",
+              "syntax_scaffold": "keyingi hafta"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Keyingi hafta.",
+                  "options": [
+                    {
+                      "label": "next week",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "last week",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "tomorrow",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "the week next",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "next week.",
+              "highlight_tokens": [
+                "next week"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "next week",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces the future time marker collocation \"next + time\".",
+              "mini_rule": "next week"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "next week.",
+                  "uz": "o'tgan hafta",
+                  "is_anchor": true,
+                  "source_dialogue": "U12_L01_D01",
+                  "source_line": 2,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: o'tgan hafta",
+              "model_answer": "next week",
+              "accepted_answers": [
+                "next week",
+                "next week.",
+                "next week"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "the week next",
+                "message": "Diqqat! To'g'ri javob: 'next week'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U12_L01_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: o'tgan hafta. Inglizcha yozing.",
+              "focus_pattern": "next week",
+              "accepted_patterns": [
+                "next week",
+                "next week"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'next week' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

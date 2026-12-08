@@ -1,0 +1,92 @@
+/**
+ * RTL Overrides — Phase 7.2
+ * Applied when locale is Arabic (or other RTL languages).
+ * Uses CSS logical properties where possible.
+ *
+ * To activate: add dir="rtl" to the root container via getDirection().
+ * Usage in JS:
+ *   import { getDirection } from '../core/i18n.js';
+ *   document.getElementById('app').dir = getDirection();
+ */
+
+/* ─── Global RTL layout ──────────────────────────────────── */
+[dir="rtl"] {
+  text-align: right;
+}
+
+/* ─── Dialogue bubbles: flip alignment ───────────────────── */
+[dir="rtl"] .dialogue-turn {
+  /* Logical properties flip margin automatically */
+  margin-inline-start: auto;
+  margin-inline-end: 0;
+}
+
+[dir="rtl"] .speaker-a {
+  /* Speaker A normally left-aligned, flip to right for RTL */
+  margin-inline-end: auto;
+  margin-inline-start: 0;
+}
+
+[dir="rtl"] .speaker-b {
+  margin-inline-start: auto;
+  margin-inline-end: 0;
+}
+
+/* ─── Vocab cards: flip borders and alignment ────────────── */
+[dir="rtl"] .vocab-card {
+  border-left: none;
+  border-right: 4px solid #2196f3;
+  text-align: right;
+}
+
+[dir="rtl"] .vocab-card .vocab-word {
+  direction: rtl;
+}
+
+/* ─── Navigation and buttons ─────────────────────────────── */
+[dir="rtl"] .nav-buttons {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .back-button {
+  margin-inline-start: 0;
+  margin-inline-end: auto;
+}
+
+/* ─── Instruction banners ────────────────────────────────── */
+[dir="rtl"] .instruction-banner {
+  text-align: right;
+  padding-inline-start: 16px;
+  padding-inline-end: 12px;
+}
+
+/* ─── Settings panel ─────────────────────────────────────── */
+[dir="rtl"] .dialogue-settings-panel {
+  left: auto;
+  right: 0;
+}
+
+/* ─── Word bank chips ────────────────────────────────────── */
+[dir="rtl"] .word-bank {
+  direction: rtl;
+}
+
+/* ─── Score and progress sections ────────────────────────── */
+[dir="rtl"] .tile-section {
+  text-align: right;
+}
+
+[dir="rtl"] .score-display {
+  direction: ltr; /* numbers always LTR */
+  unicode-bidi: embed;
+}
+
+/* ─── Modal ──────────────────────────────────────────────── */
+[dir="rtl"] #vocab-card-modal .vc-close-btn {
+  left: 12px;
+  right: auto;
+}
+
+[dir="rtl"] #vocab-card-modal .vc-header-row {
+  flex-direction: row-reverse;
+}

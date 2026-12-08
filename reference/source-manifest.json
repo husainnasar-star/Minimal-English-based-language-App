@@ -1,0 +1,717 @@
+[
+  {
+    "path": "app-main.js",
+    "bytes": 9369,
+    "sha256": "add944f3d86121807823e9cb6c75bc649361144f30108eeb8d18b3a2432be68b"
+  },
+  {
+    "path": "components/activity-context-card.js",
+    "bytes": 10408,
+    "sha256": "a92ee2531ac456ab32706680e3d17afb2dbd00be3e06f2dce41614979b536770"
+  },
+  {
+    "path": "components/button.js",
+    "bytes": 10032,
+    "sha256": "69c04e635523e71002eec35672d4005f1fdb9a00ee39dd6436c97d5a0cf356e7"
+  },
+  {
+    "path": "components/class-profile.js",
+    "bytes": 50187,
+    "sha256": "8d84d8d66f2dc9ee313430cd67e49729268bbdcc9943fa99a5d9df2861553c57"
+  },
+  {
+    "path": "components/dialogue-settings-panel.js",
+    "bytes": 6281,
+    "sha256": "81feb0daddff59d802b6cc5d8260566a37246d231683d12c67736b3399240a18"
+  },
+  {
+    "path": "components/feature-coach-mark.js",
+    "bytes": 5266,
+    "sha256": "a2ae573c3d30a2de12a89fb4c38d3e122ef2daaddb2bacad0c5a352b767787de"
+  },
+  {
+    "path": "components/index.js",
+    "bytes": 359,
+    "sha256": "b02d515924e7b647abc714ceb3ca8dfb07d575244512eb9e38cf680fb1b462ba"
+  },
+  {
+    "path": "components/instruction-banner.js",
+    "bytes": 8410,
+    "sha256": "da350aff060a3cdc1a2a493afa8e18724a12da36151b4153cc5658f1396e93f3"
+  },
+  {
+    "path": "components/language-selector.js",
+    "bytes": 2060,
+    "sha256": "e9ab20d7e3f9ca40a77c732b1e59dc6c03370bbaea3800393fcbed60a5adcead"
+  },
+  {
+    "path": "components/loading-spinner.js",
+    "bytes": 1632,
+    "sha256": "1051ffa96c611a22cce075c1a38f1882e9db4faa93193b676308aa415ca7989c"
+  },
+  {
+    "path": "components/mission-briefing.js",
+    "bytes": 13351,
+    "sha256": "e4814fc82e8e5788ff00910c3655de8eeb32c848cbae2d265ff0c6b1ac223398"
+  },
+  {
+    "path": "components/xp-display.js",
+    "bytes": 15179,
+    "sha256": "2a477542ed985e6151a4975bc2294cc1e3e4e70eed58936d95676d7c05b86675"
+  },
+  {
+    "path": "core/badge-catalog.js",
+    "bytes": 11454,
+    "sha256": "4b779911952b22a59184a6de767af72c4d773821272ddfc176037ae3ad8ef499"
+  },
+  {
+    "path": "core/chunk-system.js",
+    "bytes": 23361,
+    "sha256": "b16988fa40b834762a10ab9ee2de1b01cfb14773ff8134f42f8338ec3a65c297"
+  },
+  {
+    "path": "core/classroom-mode.js",
+    "bytes": 10364,
+    "sha256": "89445c1a7f3c0e28e153346ca2b31e6b48f6b9da8a87e997b1ae9e6652b0bb57"
+  },
+  {
+    "path": "core/curriculum-loader.js",
+    "bytes": 26570,
+    "sha256": "ec668440a34c5797b41b60021697ade2c9ab21469eaac25b808490ee28ba4b4b"
+  },
+  {
+    "path": "core/example-variation-engine.js",
+    "bytes": 13988,
+    "sha256": "576207f0c560308a5bbf714d58d6cb5bc0d2004bbdfac5469d76a6a0b71006bd"
+  },
+  {
+    "path": "core/helpers.js",
+    "bytes": 9639,
+    "sha256": "b7440bd52fa31a716a02ceee2608a4ab1edd225973b7329641f0174945716c9f"
+  },
+  {
+    "path": "core/i18n.js",
+    "bytes": 770,
+    "sha256": "2789e125eabca7156a71f00bfc3b1b9eedbc29c513c8ba793c3cd19ea2779ab1"
+  },
+  {
+    "path": "core/index.js",
+    "bytes": 2966,
+    "sha256": "88f34026ff8586bfe5f6e223e27fad8f3b5600c8c8b37ba97aeeba13c67aa7b6"
+  },
+  {
+    "path": "core/navigation.js",
+    "bytes": 22024,
+    "sha256": "18484abfe2bfbd6ee410e04506695a938d8d795d88a571ae6d5de2f27d54f2bb"
+  },
+  {
+    "path": "core/semantic-tags.js",
+    "bytes": 77102,
+    "sha256": "bbaa2ea4d1c6884a43b01e6f7e55e767e0bd84362b32b28e5e10a6294e8a742c"
+  },
+  {
+    "path": "core/teacher-mode.js",
+    "bytes": 15017,
+    "sha256": "934d6192f2b11f72c56adf07275a563560e0cbd58de1bf827915ca16889c5a87"
+  },
+  {
+    "path": "core/ui-builders.js",
+    "bytes": 6002,
+    "sha256": "a7ebb181f900a8ade3e2270db4e9fd2612c709bdbc8f3b751086ddf43f64b2f6"
+  },
+  {
+    "path": "core/uz-instructions.js",
+    "bytes": 2265,
+    "sha256": "e191aeef745bb6d23c7955d26671cd9a2e691b585c22e9033f34166d3715b746"
+  },
+  {
+    "path": "data/vocab_cards_u00_4act.js",
+    "bytes": 39009,
+    "sha256": "20f85edde7332b1b019d6e108940f0bb5d8d3875e85870eb68f65ab0c5e67878"
+  },
+  {
+    "path": "data/vocab_cards_u01_4act.js",
+    "bytes": 108094,
+    "sha256": "f83415e0f92017c18731c535aae2f494e0615e9d10a8bb11ea9adad42545c69a"
+  },
+  {
+    "path": "data/vocab_cards_u01_plus_4act.js",
+    "bytes": 120434,
+    "sha256": "fa598371045ec46ef135443a1643f6e4a7e3ecdaed96773d751143efde666aa0"
+  },
+  {
+    "path": "data/vocab_cards_u02_4act.js",
+    "bytes": 161560,
+    "sha256": "a7f8c60ecd50f4e54c8415adb97aa769b7d3d66f2bc4d6c04a817f99bbfec964"
+  },
+  {
+    "path": "data/vocab_cards_u03_4act.js",
+    "bytes": 166519,
+    "sha256": "04857be2c68fd714fd55773f2878d90e12e374099e458531d1171227b2ced183"
+  },
+  {
+    "path": "data/vocab_cards_u04_4act.js",
+    "bytes": 206267,
+    "sha256": "d5a095f167603177bd9681456fb6b3740feaef0b4c35516a8c24cd6873d663b9"
+  },
+  {
+    "path": "data/vocab_cards_u05_4act.js",
+    "bytes": 85898,
+    "sha256": "46a5eafca607b466d71dff557e457f18e8f7b0f418e817893400acacf63be88e"
+  },
+  {
+    "path": "data/vocab_cards_u06_4act.js",
+    "bytes": 84165,
+    "sha256": "df9232aecb63ae84c74ff5e7c254224c008248fa6558fa41dffb022180386fff"
+  },
+  {
+    "path": "data/vocab_cards_u07_4act.js",
+    "bytes": 84543,
+    "sha256": "797cdf01cbe733ef569106c5fbd0c0ecf274f5af34bde496d84b0ae0891e7120"
+  },
+  {
+    "path": "data/vocab_cards_u08_4act.js",
+    "bytes": 126353,
+    "sha256": "40250a5d14fa09fad725fff7214e7b1220176baf705d38146a4d82a9397a9f2e"
+  },
+  {
+    "path": "data/vocab_cards_u09_4act.js",
+    "bytes": 124737,
+    "sha256": "c586171927f2731c243afe6bd00c4818a20f37d3fe787af15bff3a04de4ca09d"
+  },
+  {
+    "path": "data/vocab_cards_u10_4act.js",
+    "bytes": 128882,
+    "sha256": "f415b7f69c942029e741a2ea56e59e30b1d5e5b92874c88ff4ea821d8f26b226"
+  },
+  {
+    "path": "data/vocab_cards_u11_4act.js",
+    "bytes": 42095,
+    "sha256": "3358ab57286e072ff66962eade740e714289536d6cffaa9d685b6f4f48cd076d"
+  },
+  {
+    "path": "data/vocab_cards_u12_4act.js",
+    "bytes": 43386,
+    "sha256": "6c82892800fd2029e886e80f61cdbc510b0a318665aada6955438d75fa06156d"
+  },
+  {
+    "path": "features/index.js",
+    "bytes": 825,
+    "sha256": "03c04a0c516c4989ad154ea1388c1685db13f45f9b4a1657f8503b2320c24ae7"
+  },
+  {
+    "path": "features/scoring.js",
+    "bytes": 7727,
+    "sha256": "d65fd3e8aea78d5a92032f7624c4ec8316552b07a6390d7e124d1e56f96ffbbd"
+  },
+  {
+    "path": "features/touch-handler.js",
+    "bytes": 7716,
+    "sha256": "a306b17a505837c687298507ffce1e45a4114020c5c2da12a74ee9934d6afd50"
+  },
+  {
+    "path": "features/ui-redesign.js",
+    "bytes": 30556,
+    "sha256": "60c78fafcd1d355c29e2a586d90ae78b396c2ed80378ece0cac50fe08fce5ef4"
+  },
+  {
+    "path": "features/vocab-card-renderer.js",
+    "bytes": 29435,
+    "sha256": "f47f5d0163b2ff802e173fa486ff42ccbfd90bba3e17d6b9684591811c3572b5"
+  },
+  {
+    "path": "features/vocab-card-state.js",
+    "bytes": 7970,
+    "sha256": "b241e72ed8a611d0bfee8c440fd105922e59a539c45e0fdeb47ead0122a1250a"
+  },
+  {
+    "path": "features/vocab-exercises.js",
+    "bytes": 5351,
+    "sha256": "9439fc585d6a017ceff228335cabd4e8ae7845c4ee4fec9af0e5f5df1e370824"
+  },
+  {
+    "path": "features/vocab-slide-adapters.js",
+    "bytes": 12290,
+    "sha256": "629e7d187b632ee7259b21a96339a2629d018370ac0fcf29df770bff814dbc14"
+  },
+  {
+    "path": "features/vocab-stages/discovery.js",
+    "bytes": 6676,
+    "sha256": "58150e3a73900b59b6a74e1c18763f99dcf5ed5c57d0ab2edc03b965cebd2278"
+  },
+  {
+    "path": "features/vocab-stages/drill.js",
+    "bytes": 14727,
+    "sha256": "67bcf5393352c897fe6ede8b0543a2f6a4bedf62b778c6683732bc717eb1a962"
+  },
+  {
+    "path": "features/vocab-stages/exercise.js",
+    "bytes": 9160,
+    "sha256": "e24009cbc35acfae61624280e142cc747dc11d184e5d148522d2fab4f438267e"
+  },
+  {
+    "path": "features/vocab-stages/personalization.js",
+    "bytes": 5782,
+    "sha256": "0ed74a15d62095e10121b7e7e8ec0a7ea2eb8b53091bcda4c8cf309bd512629e"
+  },
+  {
+    "path": "features/vocab-stages/presentation.js",
+    "bytes": 14567,
+    "sha256": "ff4854bfb3824ae9d7e4894132b268e704681b1a293fc9477965af016e0ade95"
+  },
+  {
+    "path": "features/vocab-stages/production.js",
+    "bytes": 14263,
+    "sha256": "d10f449dd7482232d2e563eebbe7c1ce279cc1b756503e20d8b9675916eb4453"
+  },
+  {
+    "path": "games/index.js",
+    "bytes": 349,
+    "sha256": "84dffeacf0044ade8cc02480ac3ae50bd954368bcd09d378c170a618270b102b"
+  },
+  {
+    "path": "games/pos-speed-game.js",
+    "bytes": 20683,
+    "sha256": "4c1bd37a399c4f941b50309e04324e6e443e170f3e66db1495cb51675f2c647f"
+  },
+  {
+    "path": "i18n/index.js",
+    "bytes": 8114,
+    "sha256": "de098420136a203a45c46335cc2bb5c1941cac4e6afd8e63cef63572b60ab512"
+  },
+  {
+    "path": "i18n/locales/ar.js",
+    "bytes": 49563,
+    "sha256": "2e2e1f6c8b6bd04c4d7484d8a5128e1dda54a0aac3d98f9cdfe7183e1d961b09"
+  },
+  {
+    "path": "i18n/locales/en.js",
+    "bytes": 56659,
+    "sha256": "b83091dd37d793c6b92bfb860aa9fe07ef3eedcbb9e7b22e70b49cbc6f62c8b8"
+  },
+  {
+    "path": "i18n/locales/id.js",
+    "bytes": 471,
+    "sha256": "745bc98bd94462de1a87eb1761818c240c2ada60998a5451f9c3cb301b4dc27e"
+  },
+  {
+    "path": "i18n/locales/ru.js",
+    "bytes": 455,
+    "sha256": "3e8a1caa2639121c28a955ba7b20bfc80fdeb86505ba72e1289cfb82f43f0521"
+  },
+  {
+    "path": "i18n/locales/uz.js",
+    "bytes": 60545,
+    "sha256": "f698a6990b80cc4e653e3288d21006a1fe981e678f03351937481dbf431b8efc"
+  },
+  {
+    "path": "i18n/locales/zh.js",
+    "bytes": 443,
+    "sha256": "87404b7726f83700d1734f6898a2dbb5abd3c169711a32d287d4aef29e6e1428"
+  },
+  {
+    "path": "state/app-state.js",
+    "bytes": 33109,
+    "sha256": "6fab96be8e167c0127791293b02324986cd0f4bf468680a4484d3783f72d7873"
+  },
+  {
+    "path": "state/index.js",
+    "bytes": 165,
+    "sha256": "ba932964fe33e25609fe16f666ce878f3309b4bd40231a7a496bbc527f56d75b"
+  },
+  {
+    "path": "styles/base.css",
+    "bytes": 3696,
+    "sha256": "63606a423b7e761509e5ecae0da5061503a8a875a423b0704762ca888e78716e"
+  },
+  {
+    "path": "styles/components/bridge-card.css",
+    "bytes": 14469,
+    "sha256": "c4476801714a4626555c0b0dd85a7177fea7f0c72b1ff35abbd08f8fa9a019d8"
+  },
+  {
+    "path": "styles/components/can-do-checklist.css",
+    "bytes": 1783,
+    "sha256": "58da14ca9ca0f733af68c3192c3f989f5a58f5f4cb4bc08cbaa0867abb520793"
+  },
+  {
+    "path": "styles/components/class-profile.css",
+    "bytes": 21411,
+    "sha256": "2dd277cbb2ae7ddb67f19ccecfb2473757de217d0422a9b0c394d2589f719a58"
+  },
+  {
+    "path": "styles/components/grammar-tool.css",
+    "bytes": 29113,
+    "sha256": "cbb3146c084d2cdd100d02db6126760c3496aaedb2c75fa76898ef5c7f5d2fd1"
+  },
+  {
+    "path": "styles/components/mirror-toggle.css",
+    "bytes": 1052,
+    "sha256": "e04d9f4e3df8a0e202fa5e97b18987026642d38c3ecedc382e122b2af1b844e2"
+  },
+  {
+    "path": "styles/components/mission-briefing.css",
+    "bytes": 7453,
+    "sha256": "5a7e233ec58fef277191bff00d8bde427185ce941f5244a0a36cd8e97f2a8b2f"
+  },
+  {
+    "path": "styles/components/quick-recall.css",
+    "bytes": 2992,
+    "sha256": "5c06cc93c26cc2891d32accc261bd1b89453a9708c4918f815b70f60894718a6"
+  },
+  {
+    "path": "styles/components/vocab-stages.css",
+    "bytes": 40818,
+    "sha256": "5022d01c95850565b9f26edf7ef6835936ab42126a1308279d76bdf519c0b71f"
+  },
+  {
+    "path": "styles/dashboard.css",
+    "bytes": 10159,
+    "sha256": "cf94cf8b8eb179d43e6e7584a914171d6f82c34e6ba48664260e527f7e8a43d9"
+  },
+  {
+    "path": "styles/dialogue.css",
+    "bytes": 28649,
+    "sha256": "d6f1515de41866d55fbdb65d6b2f197b74fc9ca9510a0e6fdb02b8627641d185"
+  },
+  {
+    "path": "styles/done-tile.css",
+    "bytes": 4621,
+    "sha256": "455b8e9b5ba27074753a1a8047bcafd63469fa9c6116492dfb267f62d7ac8e5f"
+  },
+  {
+    "path": "styles/enhancements.css",
+    "bytes": 22057,
+    "sha256": "2c783c157220696ce5458f57a8a36a864ba06ab84a71332f06ef60cbe78276ed"
+  },
+  {
+    "path": "styles/redesign.css",
+    "bytes": 34986,
+    "sha256": "f2db281ac8ee810f8c52aed57246822f4ca9168a1ba5fa8e5d86ce97816691b7"
+  },
+  {
+    "path": "styles/rtl-overrides.css",
+    "bytes": 2901,
+    "sha256": "aba76413c40746581751b5bf4281f75e8f5f3c24c1098c9c84ba7bef40cf9aed"
+  },
+  {
+    "path": "styles/themes/unit-themes.css",
+    "bytes": 4820,
+    "sha256": "8c601cec05c6f14bf569b92fd8223cb51193be041a48fc53434ed64fab505d75"
+  },
+  {
+    "path": "styles/tokens.css",
+    "bytes": 11042,
+    "sha256": "d3358eb986cd12612e24ce91f3fb8d55fb3c3b279a059fbee9c28140458680ca"
+  },
+  {
+    "path": "styles/utilities.css",
+    "bytes": 6124,
+    "sha256": "738629794727ba5a374eb6bff88179ee40da55e6a7f25a9c15dd8b31f10b3ef1"
+  },
+  {
+    "path": "styles/vocab-card.css",
+    "bytes": 23746,
+    "sha256": "844c848c3cf92266501862b4a5f33dae0eea924e1e6bdfa3eafc65ef70b6ac91"
+  },
+  {
+    "path": "styles_backup/base.css",
+    "bytes": 3696,
+    "sha256": "63606a423b7e761509e5ecae0da5061503a8a875a423b0704762ca888e78716e"
+  },
+  {
+    "path": "styles_backup/components/bridge-card.css",
+    "bytes": 15322,
+    "sha256": "9fcecf64475c1f40596d4676619457dd1fc81ba7dae8a707ea6c0a1aa81d89e1"
+  },
+  {
+    "path": "styles_backup/components/class-profile.css",
+    "bytes": 21411,
+    "sha256": "2dd277cbb2ae7ddb67f19ccecfb2473757de217d0422a9b0c394d2589f719a58"
+  },
+  {
+    "path": "styles_backup/components/grammar-tool.css",
+    "bytes": 30451,
+    "sha256": "c7e9f58b80ec8e2fa442f05463849ae2625f7059639af79dd8dd44ebff6ed65f"
+  },
+  {
+    "path": "styles_backup/components/mirror-toggle.css",
+    "bytes": 1052,
+    "sha256": "e04d9f4e3df8a0e202fa5e97b18987026642d38c3ecedc382e122b2af1b844e2"
+  },
+  {
+    "path": "styles_backup/components/mission-briefing.css",
+    "bytes": 7453,
+    "sha256": "5a7e233ec58fef277191bff00d8bde427185ce941f5244a0a36cd8e97f2a8b2f"
+  },
+  {
+    "path": "styles_backup/components/vocab-stages.css",
+    "bytes": 47020,
+    "sha256": "fd35fcceca413c3be275c885f728da90cebd93d095d4afb4e84522ce3ec64b26"
+  },
+  {
+    "path": "styles_backup/dashboard.css",
+    "bytes": 26526,
+    "sha256": "f1faf04cf6178016418f3b825ed5f6ed3881da80533eb5ac71034cdf517d3e48"
+  },
+  {
+    "path": "styles_backup/dialogue-extracted.css",
+    "bytes": 12186,
+    "sha256": "0af1bdb7b49d1f5dba29dc5610768bad559cd5348c6ba523c3268f074371b3c1"
+  },
+  {
+    "path": "styles_backup/dialogue.css",
+    "bytes": 22666,
+    "sha256": "d6c339f0f21f71d9910b8945ae9a44f4728e2a9a3c19e6f028c0d6de08bd82ea"
+  },
+  {
+    "path": "styles_backup/done-tile.css",
+    "bytes": 5131,
+    "sha256": "6d11db56b45425fcfd5acb5b7764d39e45cf34ba9369e1031dfb5f632ac03a3e"
+  },
+  {
+    "path": "styles_backup/enhancements.css",
+    "bytes": 30845,
+    "sha256": "8c039bb34f815d0f607e3141ae4ae6f075c9ecc4f2b9e3efb39e2ceef1ca35f2"
+  },
+  {
+    "path": "styles_backup/feedback-states.css",
+    "bytes": 7635,
+    "sha256": "38c3ceaeced52e331500221fb29473c71781d1e255c7ad8de113ae317712de3c"
+  },
+  {
+    "path": "styles_backup/main.css",
+    "bytes": 137858,
+    "sha256": "32d8781740fa55e15e43719ad4c0bfd8e528bb664a0e9e920a2de8e07ffce120"
+  },
+  {
+    "path": "styles_backup/orphaned.css",
+    "bytes": 10091,
+    "sha256": "6551096da7c01db9a6d8ae012a98bb2f3902a5f50c9a515c966dfa8f249029d2"
+  },
+  {
+    "path": "styles_backup/psycholinguistic.css",
+    "bytes": 3176,
+    "sha256": "990a8f5123c534ba518c12c440d1aa736865488492c5be8ccf762a96377386b4"
+  },
+  {
+    "path": "styles_backup/redesign.css",
+    "bytes": 36273,
+    "sha256": "f3951dab3ab678fc3cd02b35d91a7ff4052c25db06c0d34b4c61a3580f694091"
+  },
+  {
+    "path": "styles_backup/repractice.css",
+    "bytes": 2883,
+    "sha256": "8708d847a25eab08e18696ddb3789d6da94c47e244dada55162d8f0675fae32d"
+  },
+  {
+    "path": "styles_backup/rtl-overrides.css",
+    "bytes": 2901,
+    "sha256": "aba76413c40746581751b5bf4281f75e8f5f3c24c1098c9c84ba7bef40cf9aed"
+  },
+  {
+    "path": "styles_backup/themes/unit-themes.css",
+    "bytes": 4820,
+    "sha256": "8c601cec05c6f14bf569b92fd8223cb51193be041a48fc53434ed64fab505d75"
+  },
+  {
+    "path": "styles_backup/tokens.css",
+    "bytes": 7903,
+    "sha256": "04cda853a06fd224f29aa2edeb37c909996656425a99f0315bfc6b29562585d0"
+  },
+  {
+    "path": "styles_backup/utilities.css",
+    "bytes": 5908,
+    "sha256": "8a72235190cf705f4764ca6c5e20d89d30223221f88122d5ab699f6f3032ff5b"
+  },
+  {
+    "path": "styles_backup/vocab-card.css",
+    "bytes": 46565,
+    "sha256": "6011edeb356a71022d43189f856f63c4b46df583c000f4a0c1bb71e9fce38e4a"
+  },
+  {
+    "path": "styles_backup/vocab-gap.css",
+    "bytes": 2234,
+    "sha256": "cca4d0df627a5bf8e22d0e088c639ed576aee6299508baed257e5f186d171c27"
+  },
+  {
+    "path": "test/app-state.test.js",
+    "bytes": 448,
+    "sha256": "d2165f1b06c72d3c0865b581e919f0c505e2d23e5b0b927c69b46c81702ba5f0"
+  },
+  {
+    "path": "test/smoke.test.js",
+    "bytes": 2096,
+    "sha256": "3588773e27f3e0039cda3c9cec0474823cb9e072fc331de89835c04f0deef47d"
+  },
+  {
+    "path": "tiles/bridge-card.js",
+    "bytes": 10873,
+    "sha256": "94bfdf835ec5e43d145ca2ded79621eb394261101b1544cd365479dfe33e57af"
+  },
+  {
+    "path": "tiles/dialogue-practice-tile.js",
+    "bytes": 12153,
+    "sha256": "cbcc47eb84e6856e534a462ae320e73906eaf247ff15887c485cc98bda95d03b"
+  },
+  {
+    "path": "tiles/dialogue-tile.js",
+    "bytes": 99967,
+    "sha256": "218e851d8ddeafab7a5cebb697c1fc3978a9a9483c39a9b70d3240d8e8597187"
+  },
+  {
+    "path": "tiles/done-tile.js",
+    "bytes": 45248,
+    "sha256": "6bb64737913193d1d93572c05d43a7698dbe0ae775b400eafa419240854a0616"
+  },
+  {
+    "path": "tiles/grammar-tool-card.js",
+    "bytes": 29101,
+    "sha256": "63f5f30ad7e8fc62951df505f35a174f49a7c5df0b8de8ca17b64396387860d4"
+  },
+  {
+    "path": "tiles/home-dashboard.js",
+    "bytes": 15908,
+    "sha256": "09982e337ba5151d8e6cc53e6e1c158295c6161c74c71b7b0816e2fc31af7025"
+  },
+  {
+    "path": "tiles/index.js",
+    "bytes": 959,
+    "sha256": "3621124e51770cfb05666abad48eea00d86c00970ecc352ed853684a3cc059d2"
+  },
+  {
+    "path": "tiles/intro-tile.js",
+    "bytes": 11973,
+    "sha256": "ec150162d425a4e46690b8b42fb304f4b3233feb076ceef4ffd83f6d3cfda79b"
+  },
+  {
+    "path": "tiles/quick-recall-tile.js",
+    "bytes": 9696,
+    "sha256": "06ae91c304ba4ce9a84ad1fc511444bebca1818175314d9d41171456b60ea503"
+  },
+  {
+    "path": "tiles/tile-registrations.js",
+    "bytes": 2146,
+    "sha256": "20fb54f15ff9235525921791401e5ed04a716a90fb69fc147daba5b4f32ca39c"
+  },
+  {
+    "path": "tiles/tile-registry.js",
+    "bytes": 4206,
+    "sha256": "f536d1f6a1270549b8fa1c12a43025110b4b7484604b185c070eb8790c75e76a"
+  },
+  {
+    "path": "tiles/tile-utils.js",
+    "bytes": 5714,
+    "sha256": "ab52431780340a67f78ec3bdf896be047ef63ebe37c48de50b83733eedabe7d1"
+  },
+  {
+    "path": "tiles/vocab-tile.js",
+    "bytes": 45275,
+    "sha256": "cd504b8084cf46b5a5b980dbd089da5bb6e2fe6ee3e51558bb1dc0fdf49b750a"
+  },
+  {
+    "path": "types/chunk.d.ts",
+    "bytes": 7018,
+    "sha256": "1efeaf5d2b52bb944177fe251375f0a0d49c125415dd7dff42d37045eed1aa56"
+  },
+  {
+    "path": "types/curriculum.d.ts",
+    "bytes": 2727,
+    "sha256": "ce5412aa54d4016fcac42e19fc9e3739e2293d46c8d8bd0a23bc0a40cd690512"
+  },
+  {
+    "path": "types/global.d.ts",
+    "bytes": 15213,
+    "sha256": "2e841bf3347a2d83c3f8a93e7481d1f283ea36c11900e80360c70344b8c8c1bb"
+  },
+  {
+    "path": "types/globals.d.ts",
+    "bytes": 226,
+    "sha256": "d639ea5ea5c4b4d22f914f80ef8fbf3a54b967da17dfddce39558a962119ddaf"
+  },
+  {
+    "path": "types/index.d.ts",
+    "bytes": 1007,
+    "sha256": "8386dc6dbd566af8baeca2e042902ba33e6b9848236de44e124608cdccfde6f1"
+  },
+  {
+    "path": "types/semantic-tags.d.ts",
+    "bytes": 8864,
+    "sha256": "cbeb32b19f97b3cb1208c42cae9f666318ce22b9c0ebc41ec6c106d0938fe357"
+  },
+  {
+    "path": "types/state.d.ts",
+    "bytes": 5815,
+    "sha256": "4e53b0868af21e2d340a916cb0227f5508890faf978de3c9fcf03c15427edb86"
+  },
+  {
+    "path": "types/vocab.d.ts",
+    "bytes": 10112,
+    "sha256": "336db253f2b0312142c28ff99542e18a3e1bbefc680e9ff411d206fb946b7772"
+  },
+  {
+    "path": "types/vocab_slide.d.ts",
+    "bytes": 7672,
+    "sha256": "7c46adb37638e6a85b1e74d9a8ce0a7c37abadb2d24c1d42932038f25347bd15"
+  },
+  {
+    "path": "utils/array.js",
+    "bytes": 680,
+    "sha256": "c07ea4da38593784eefc2723d3d4df9aad53443af7bcd49dfda1e7026d92f61d"
+  },
+  {
+    "path": "utils/audio.js",
+    "bytes": 5451,
+    "sha256": "ccb75cfe29426037a37000a792a375e454887225366d944a24f61f007c4faf8e"
+  },
+  {
+    "path": "utils/constants.js",
+    "bytes": 5712,
+    "sha256": "d43b7431bb5db505b7d01dad1c7982c201eb7d7fbe3040d69adb78ef0374309f"
+  },
+  {
+    "path": "utils/dom.js",
+    "bytes": 8819,
+    "sha256": "bcf39ad9534308452d595b083198c2870b1dee27dbdc3124006b423cf7c17e80"
+  },
+  {
+    "path": "utils/fuzzy.js",
+    "bytes": 3658,
+    "sha256": "4e5354c1d044dd85fc54330b6b215cfbb5282e9e300f3e10b95261febbcb5250"
+  },
+  {
+    "path": "utils/index.js",
+    "bytes": 695,
+    "sha256": "c6a1791b9a66a3260c2d84516ea5117ebe1570be9f0e146200e77e6547415e28"
+  },
+  {
+    "path": "utils/language-display.js",
+    "bytes": 7656,
+    "sha256": "1ac146af1c5d72ddc0c5c378b240c38867a6cd84b3da0f85545268af57701579"
+  },
+  {
+    "path": "utils/language.js",
+    "bytes": 4040,
+    "sha256": "942702caed0589bc5a1acee7ccd07eeec60f6c54ca325cf1d5c10b9b75be5cad"
+  },
+  {
+    "path": "utils/mirror-toggle.js",
+    "bytes": 10083,
+    "sha256": "d255b11ed5206d72afb5808740f9da4ef1e395666e1358b0b7e9df9d884bc52d"
+  },
+  {
+    "path": "utils/schema-validator.js",
+    "bytes": 10776,
+    "sha256": "ec102d9106ee279bdf0b4cc1477ebbb9224ff2bc795d37b1915e9975113fbf96"
+  },
+  {
+    "path": "utils/storage.js",
+    "bytes": 11276,
+    "sha256": "38f6c8c0540205daf5bb0f23043bb9dde73ff4bb798ec73cbb544beb83a46d32"
+  },
+  {
+    "path": "utils/timing.js",
+    "bytes": 4682,
+    "sha256": "8a552fc0d7a2d1b1ec728a4243739dc723a59b16d17b17b9da98d1685530025b"
+  }
+]

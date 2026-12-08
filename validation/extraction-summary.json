@@ -1,0 +1,21 @@
+{
+  "units": 14,
+  "lessons": 37,
+  "cards": 220,
+  "dialogues": 37,
+  "dialogueLines": 305,
+  "activities": 1320,
+  "sourceFiles": 143,
+  "issueCounts": {
+    "missing_optional_bridge": 14,
+    "missing_optional_grammar_tool": 14,
+    "empty_dialogue_targets": 299,
+    "legacy_renderer_mismatch": 220,
+    "empty_drill": 220,
+    "unresolved_mission_pressure_id": 42,
+    "unresolved_mastery_dialogue": 14
+  },
+  "cardDialogueLinks": {
+    "valid": 220
+  }
+}

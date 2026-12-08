@@ -10,7 +10,7 @@ The supplied rebuild package was prepared on 25 October 2026. Its proposed targe
 - 220 English/Uzbek vocabulary targets.
 - 48 feature requirements traced to original modules, proposed screens and acceptance criteria.
 
-## Package structure (pending source import)
+## Package structure
 
 | Directory | Contents |
 | --- | --- |

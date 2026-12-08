@@ -1,0 +1,418 @@
+{
+  "TIME_CLOCK": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "PLACE_BUILDING",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "MANNER_SPEED",
+      "MANNER_QUALITY"
+    ],
+    "incompatible": [
+      "TIME_DAY_PART",
+      "TIME_NOW",
+      "TIME_PAST"
+    ],
+    "notes": "Use clock time OR day part, not both"
+  },
+  "TIME_DAY_PART": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "PLACE_BUILDING",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_SEQUENCE",
+      "MANNER_SPEED"
+    ],
+    "incompatible": [
+      "TIME_CLOCK"
+    ],
+    "notes": "Day parts are broader than clock times"
+  },
+  "TIME_FREQUENCY_PHRASE": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "PLACE_BUILDING",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "FREQUENCY_ADVERB"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "TIME_PAST"
+    ],
+    "notes": "Every day/week patterns for routines"
+  },
+  "TIME_SEQUENCE": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "TIME_DAY_PART",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY"
+    ],
+    "incompatible": [
+      "TIME_NOW"
+    ],
+    "notes": "Before/after sequences for routine ordering"
+  },
+  "TIME_NOW": {
+    "compatible": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING",
+      "PLACE_ROOM"
+    ],
+    "incompatible": [
+      "TIME_PAST",
+      "TIME_CLOCK",
+      "TIME_FREQUENCY_PHRASE",
+      "FREQUENCY_ADVERB",
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY"
+    ],
+    "notes": "NOW triggers continuous tense, not routines"
+  },
+  "TIME_PAST": {
+    "compatible": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PAST_IRREGULAR",
+      "PLACE_BUILDING",
+      "TIME_CLOCK"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "FREQUENCY_ADVERB"
+    ],
+    "notes": "Past markers require past tense verbs"
+  },
+  "TIME_ADVERB": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_DAY_PART"
+    ],
+    "incompatible": [
+      "TIME_NOW"
+    ],
+    "notes": "Early/late as adverbs modify when action happens"
+  },
+  "FREQUENCY_ADVERB": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_DAY_PART",
+      "TIME_FREQUENCY_PHRASE",
+      "PLACE_BUILDING"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "TIME_PAST"
+    ],
+    "notes": "Frequency adverbs go with present simple (routines)"
+  },
+  "PLACE_BUILDING": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_PAST",
+      "FREQUENCY_ADVERB",
+      "MANNER_SPEED"
+    ],
+    "incompatible": [],
+    "notes": "At home/school/work - location context"
+  },
+  "PLACE_ROOM": {
+    "compatible": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_NOW",
+      "STATE_FEELING",
+      "OBJECT_FURNITURE"
+    ],
+    "incompatible": [
+      "ROUTINE_MORNING"
+    ],
+    "notes": "In the bedroom/kitchen - indoor locations (Unit 8+)"
+  },
+  "PLACE_DIRECTION": {
+    "compatible": [
+      "ROUTINE_DAILY",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_CLOCK",
+      "TIME_DAY_PART"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "STATE_FEELING"
+    ],
+    "notes": "To/from places - movement verbs"
+  },
+  "MANNER_SPEED": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "PLACE_BUILDING"
+    ],
+    "incompatible": [
+      "STATE_FEELING",
+      "STATE_TEMPORAL"
+    ],
+    "notes": "How fast an action is performed"
+  },
+  "MANNER_QUALITY": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING"
+    ],
+    "incompatible": [
+      "STATE_FEELING",
+      "STATE_TEMPORAL"
+    ],
+    "notes": "Quality of how action is performed"
+  },
+  "ROUTINE_MORNING": {
+    "compatible": [
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_FREQUENCY_PHRASE",
+      "TIME_SEQUENCE",
+      "TIME_ADVERB",
+      "FREQUENCY_ADVERB",
+      "MANNER_SPEED",
+      "MANNER_QUALITY",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "TIME_PAST",
+      "STATE_FEELING",
+      "PREFERENCE_VERB"
+    ],
+    "notes": "Morning routines are present simple actions"
+  },
+  "ROUTINE_DAILY": {
+    "compatible": [
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_FREQUENCY_PHRASE",
+      "TIME_SEQUENCE",
+      "TIME_ADVERB",
+      "FREQUENCY_ADVERB",
+      "MANNER_SPEED",
+      "MANNER_QUALITY",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING",
+      "PLACE_DIRECTION",
+      "OBJECT_ENTERTAINMENT"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "TIME_PAST",
+      "STATE_FEELING"
+    ],
+    "notes": "Daily activities - can take objects (watch TV, play games)"
+  },
+  "ROUTINE_EATING": {
+    "compatible": [
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_FREQUENCY_PHRASE",
+      "TIME_SEQUENCE",
+      "FREQUENCY_ADVERB",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING",
+      "OBJECT_FOOD"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "TIME_PAST",
+      "STATE_FEELING",
+      "MANNER_SPEED"
+    ],
+    "notes": "Eating activities with fixed objects"
+  },
+  "PREFERENCE_VERB": {
+    "compatible": [
+      "OBJECT_FOOD",
+      "OBJECT_ENTERTAINMENT",
+      "OBJECT_FURNITURE",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "FREQUENCY_ADVERB"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "TIME_PAST",
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY"
+    ],
+    "notes": "Like/love/hate are STATIVE - never use -ing"
+  },
+  "PAST_IRREGULAR": {
+    "compatible": [
+      "TIME_PAST",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING",
+      "OBJECT_FOOD",
+      "OBJECT_ENTERTAINMENT"
+    ],
+    "incompatible": [
+      "TIME_NOW",
+      "FREQUENCY_ADVERB",
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY"
+    ],
+    "notes": "Irregular past verbs require past time markers"
+  },
+  "SUBJECT_PRONOUN": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "PREFERENCE_VERB",
+      "PAST_IRREGULAR",
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_NOW",
+      "TIME_PAST",
+      "FREQUENCY_ADVERB",
+      "PLACE_BUILDING",
+      "PLACE_ROOM",
+      "STATE_FEELING",
+      "STATE_TEMPORAL"
+    ],
+    "incompatible": [],
+    "notes": "Pronouns are universal subjects"
+  },
+  "SUBJECT_FAMILY": {
+    "compatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "PREFERENCE_VERB",
+      "PAST_IRREGULAR",
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_NOW",
+      "TIME_PAST",
+      "FREQUENCY_ADVERB",
+      "PLACE_BUILDING",
+      "STATE_FEELING"
+    ],
+    "incompatible": [],
+    "notes": "Family members require 3rd person -s on verbs"
+  },
+  "STATE_FEELING": {
+    "compatible": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_NOW",
+      "TIME_PAST",
+      "FREQUENCY_ADVERB",
+      "PLACE_BUILDING",
+      "PLACE_ROOM"
+    ],
+    "incompatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "MANNER_SPEED",
+      "MANNER_QUALITY"
+    ],
+    "notes": "Happy/tired/hungry require BE verb"
+  },
+  "STATE_TEMPORAL": {
+    "compatible": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_NOW",
+      "TIME_DAY_PART",
+      "PLACE_BUILDING"
+    ],
+    "incompatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "MANNER_SPEED",
+      "MANNER_QUALITY"
+    ],
+    "notes": "I am late/early - temporal states with BE"
+  },
+  "OBJECT_FOOD": {
+    "compatible": [
+      "PREFERENCE_VERB",
+      "ROUTINE_EATING",
+      "PAST_IRREGULAR",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY"
+    ],
+    "incompatible": [
+      "ROUTINE_MORNING",
+      "TIME_NOW"
+    ],
+    "notes": "Food items as objects of transitive verbs"
+  },
+  "OBJECT_ENTERTAINMENT": {
+    "compatible": [
+      "ROUTINE_DAILY",
+      "PREFERENCE_VERB",
+      "PAST_IRREGULAR",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_DAY_PART",
+      "FREQUENCY_ADVERB"
+    ],
+    "incompatible": [
+      "ROUTINE_MORNING",
+      "STATE_FEELING"
+    ],
+    "notes": "TV/games/books as objects"
+  },
+  "OBJECT_FURNITURE": {
+    "compatible": [
+      "PREFERENCE_VERB",
+      "PLACE_ROOM",
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY"
+    ],
+    "incompatible": [
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "TIME_NOW"
+    ],
+    "notes": "Furniture items for describing rooms"
+  }
+}

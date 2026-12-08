@@ -1,0 +1,1227 @@
+{
+  "TIME_CLOCK": {
+    "id": "TIME_CLOCK",
+    "label": "Clock Times",
+    "description": "Specific clock times (at + number)",
+    "position": "end",
+    "introducedUnit": 2,
+    "instances": {
+      "at_seven": {
+        "en": "at seven",
+        "uz": "soat yettida",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_eight": {
+        "en": "at eight",
+        "uz": "soat sakkizda",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_nine": {
+        "en": "at nine",
+        "uz": "soat to'qqizda",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_ten": {
+        "en": "at ten",
+        "uz": "soat o'nda",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_seven_oclock": {
+        "en": "at 7 o'clock",
+        "uz": "soat yettida",
+        "units": [
+          "U07"
+        ]
+      },
+      "at_noon": {
+        "en": "at noon",
+        "uz": "tushda",
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "TIME_DAY_PART": {
+    "id": "TIME_DAY_PART",
+    "label": "Parts of Day",
+    "description": "Periods within a day (morning/evening/night)",
+    "position": "end",
+    "introducedUnit": 2,
+    "instances": {
+      "in_the_morning": {
+        "en": "in the morning",
+        "uz": "ertalab",
+        "units": [
+          "U02"
+        ]
+      },
+      "in_the_afternoon": {
+        "en": "in the afternoon",
+        "uz": "tushdan keyin",
+        "units": [
+          "U02"
+        ]
+      },
+      "in_the_evening": {
+        "en": "in the evening",
+        "uz": "kechqurun",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_night": {
+        "en": "at night",
+        "uz": "kechasi",
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "TIME_ADVERB": {
+    "id": "TIME_ADVERB",
+    "label": "Time Adverbs",
+    "description": "Adverbs modifying when (early/late as adverbs)",
+    "position": "end",
+    "introducedUnit": 2,
+    "instances": {
+      "early_adv": {
+        "en": "early",
+        "uz": "erta",
+        "function": "adverb",
+        "units": [
+          "U02",
+          "U03"
+        ]
+      },
+      "late_adv": {
+        "en": "late",
+        "uz": "kech",
+        "function": "adverb",
+        "units": [
+          "U02",
+          "U04"
+        ]
+      }
+    }
+  },
+  "TIME_FREQUENCY_PHRASE": {
+    "id": "TIME_FREQUENCY_PHRASE",
+    "label": "Frequency Phrases",
+    "description": "How often (every day, on weekends)",
+    "position": "start_or_end",
+    "introducedUnit": 2,
+    "instances": {
+      "every_day": {
+        "en": "every day",
+        "uz": "har kuni",
+        "units": [
+          "U02"
+        ]
+      },
+      "every_morning": {
+        "en": "every morning",
+        "uz": "har kuni ertalab",
+        "units": [
+          "U02"
+        ]
+      },
+      "every_evening": {
+        "en": "every evening",
+        "uz": "har oqshom",
+        "units": [
+          "U02"
+        ]
+      },
+      "on_weekends": {
+        "en": "on weekends",
+        "uz": "dam olish kunlari",
+        "units": [
+          "U02"
+        ]
+      },
+      "on_weekdays": {
+        "en": "on weekdays",
+        "uz": "ish kunlari",
+        "units": [
+          "U02"
+        ]
+      },
+      "every_week": {
+        "en": "every week",
+        "uz": "har hafta",
+        "units": [
+          "U03"
+        ]
+      }
+    }
+  },
+  "TIME_SEQUENCE": {
+    "id": "TIME_SEQUENCE",
+    "label": "Time Sequences",
+    "description": "Before/after relationships",
+    "position": "end",
+    "introducedUnit": 2,
+    "instances": {
+      "after_school": {
+        "en": "after school",
+        "uz": "maktabdan keyin",
+        "units": [
+          "U02"
+        ]
+      },
+      "after_work": {
+        "en": "after work",
+        "uz": "ishdan keyin",
+        "units": [
+          "U04"
+        ]
+      },
+      "before_breakfast": {
+        "en": "before breakfast",
+        "uz": "nonushtadan oldin",
+        "units": [
+          "U02"
+        ]
+      },
+      "after_breakfast": {
+        "en": "after breakfast",
+        "uz": "nonushtadan keyin",
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "TIME_NOW": {
+    "id": "TIME_NOW",
+    "label": "Present Moment",
+    "description": "Markers for \"happening now\"",
+    "position": "end",
+    "introducedUnit": 2,
+    "triggersTense": "continuous",
+    "instances": {
+      "now": {
+        "en": "now",
+        "uz": "hozir",
+        "units": [
+          "U02"
+        ]
+      },
+      "right_now": {
+        "en": "right now",
+        "uz": "hozir",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_the_moment": {
+        "en": "at the moment",
+        "uz": "hozirgi paytda",
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "TIME_PAST": {
+    "id": "TIME_PAST",
+    "label": "Past Time Markers",
+    "description": "Markers for past events",
+    "position": "start_or_end",
+    "introducedUnit": 4,
+    "triggersTense": "past",
+    "instances": {
+      "yesterday": {
+        "en": "yesterday",
+        "uz": "kecha",
+        "units": [
+          "U04",
+          "U05"
+        ]
+      },
+      "last_night": {
+        "en": "last night",
+        "uz": "kecha kechqurun",
+        "units": [
+          "U04",
+          "U05"
+        ]
+      },
+      "last_week": {
+        "en": "last week",
+        "uz": "o'tgan hafta",
+        "units": [
+          "U05",
+          "U07"
+        ]
+      },
+      "last_summer": {
+        "en": "last summer",
+        "uz": "o'tgan yoz",
+        "units": [
+          "U07"
+        ]
+      },
+      "ago": {
+        "en": "ago",
+        "uz": "oldin",
+        "units": [
+          "U05"
+        ]
+      }
+    }
+  },
+  "FREQUENCY_ADVERB": {
+    "id": "FREQUENCY_ADVERB",
+    "label": "Frequency Adverbs",
+    "description": "Adverbs of frequency (position: before verb, after BE)",
+    "position": "before_main_verb",
+    "specialPosition": {
+      "afterBe": true
+    },
+    "introducedUnit": 2,
+    "instances": {
+      "always": {
+        "en": "always",
+        "uz": "doim",
+        "frequency": 100,
+        "units": [
+          "U02"
+        ]
+      },
+      "usually": {
+        "en": "usually",
+        "uz": "odatda",
+        "frequency": 80,
+        "units": [
+          "U02"
+        ]
+      },
+      "often": {
+        "en": "often",
+        "uz": "ko'pincha",
+        "frequency": 60,
+        "units": [
+          "U02"
+        ]
+      },
+      "sometimes": {
+        "en": "sometimes",
+        "uz": "ba'zan",
+        "frequency": 40,
+        "units": [
+          "U02"
+        ],
+        "canStartSentence": true
+      },
+      "rarely": {
+        "en": "rarely",
+        "uz": "kamdan-kam",
+        "frequency": 20,
+        "units": [
+          "U02"
+        ]
+      },
+      "never": {
+        "en": "never",
+        "uz": "hech qachon",
+        "frequency": 0,
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "PLACE_BUILDING": {
+    "id": "PLACE_BUILDING",
+    "label": "Buildings/Locations",
+    "description": "Named locations (at + building)",
+    "position": "end",
+    "introducedUnit": 2,
+    "instances": {
+      "at_home": {
+        "en": "at home",
+        "uz": "uyda",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_school": {
+        "en": "at school",
+        "uz": "maktabda",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_work": {
+        "en": "at work",
+        "uz": "ishda",
+        "units": [
+          "U02"
+        ]
+      },
+      "at_the_cinema": {
+        "en": "at the cinema",
+        "uz": "kinoteatrda",
+        "units": [
+          "U07"
+        ]
+      },
+      "at_a_restaurant": {
+        "en": "at a restaurant",
+        "uz": "restoranda",
+        "units": [
+          "U07",
+          "U10"
+        ]
+      }
+    }
+  },
+  "PLACE_ROOM": {
+    "id": "PLACE_ROOM",
+    "label": "Rooms",
+    "description": "Rooms in a house",
+    "position": "end",
+    "introducedUnit": 8,
+    "instances": {
+      "in_the_bedroom": {
+        "en": "in the bedroom",
+        "uz": "yotoq xonasida",
+        "units": [
+          "U08"
+        ]
+      },
+      "in_the_kitchen": {
+        "en": "in the kitchen",
+        "uz": "oshxonada",
+        "units": [
+          "U08"
+        ]
+      },
+      "in_the_living_room": {
+        "en": "in the living room",
+        "uz": "yashash xonasida",
+        "units": [
+          "U08"
+        ]
+      }
+    }
+  },
+  "PLACE_DIRECTION": {
+    "id": "PLACE_DIRECTION",
+    "label": "Direction/Movement",
+    "description": "Movement to/from places",
+    "position": "after_verb",
+    "introducedUnit": 2,
+    "instances": {
+      "to_school": {
+        "en": "to school",
+        "uz": "maktabga",
+        "units": [
+          "U02"
+        ]
+      },
+      "to_work": {
+        "en": "to work",
+        "uz": "ishga",
+        "units": [
+          "U02"
+        ]
+      },
+      "from_home": {
+        "en": "from home",
+        "uz": "uydan",
+        "units": [
+          "U02"
+        ]
+      },
+      "to_the_cinema": {
+        "en": "to the cinema",
+        "uz": "kinoteatrga",
+        "units": [
+          "U07"
+        ]
+      }
+    }
+  },
+  "MANNER_SPEED": {
+    "id": "MANNER_SPEED",
+    "label": "Speed/Pace",
+    "description": "How fast/slow",
+    "position": "end",
+    "introducedUnit": 2,
+    "instances": {
+      "quickly": {
+        "en": "quickly",
+        "uz": "tez",
+        "units": [
+          "U02"
+        ]
+      },
+      "slowly": {
+        "en": "slowly",
+        "uz": "sekin",
+        "units": [
+          "U02"
+        ]
+      },
+      "fast": {
+        "en": "fast",
+        "uz": "tez",
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "MANNER_QUALITY": {
+    "id": "MANNER_QUALITY",
+    "label": "Quality/Care",
+    "description": "How carefully/well",
+    "position": "end",
+    "introducedUnit": 2,
+    "instances": {
+      "carefully": {
+        "en": "carefully",
+        "uz": "ehtiyotkorlik bilan",
+        "units": [
+          "U02"
+        ]
+      },
+      "quietly": {
+        "en": "quietly",
+        "uz": "jimgina",
+        "units": [
+          "U02"
+        ]
+      },
+      "loudly": {
+        "en": "loudly",
+        "uz": "baland ovozda",
+        "units": [
+          "U02"
+        ]
+      },
+      "well": {
+        "en": "well",
+        "uz": "yaxshi",
+        "units": [
+          "U03"
+        ]
+      }
+    }
+  },
+  "ROUTINE_MORNING": {
+    "id": "ROUTINE_MORNING",
+    "label": "Morning Routine",
+    "description": "Actions typically done in morning",
+    "position": "verb",
+    "introducedUnit": 2,
+    "instances": {
+      "wake_up": {
+        "en": "wake up",
+        "uz": "uyg'onmoq",
+        "thirdPerson": "wakes up",
+        "transitivity": "intransitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "get_up": {
+        "en": "get up",
+        "uz": "turmoq",
+        "thirdPerson": "gets up",
+        "transitivity": "intransitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "get_dressed": {
+        "en": "get dressed",
+        "uz": "kiyinmoq",
+        "thirdPerson": "gets dressed",
+        "transitivity": "intransitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "brush_teeth": {
+        "en": "brush my teeth",
+        "uz": "tish yuvmoq",
+        "thirdPerson": "brushes his/her teeth",
+        "transitivity": "transitive_fixed",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "leave_house": {
+        "en": "leave the house",
+        "uz": "uydan chiqmoq",
+        "thirdPerson": "leaves the house",
+        "transitivity": "transitive_fixed",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "take_shower": {
+        "en": "take a shower",
+        "uz": "dush qabul qilmoq",
+        "thirdPerson": "takes a shower",
+        "transitivity": "transitive_fixed",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "ROUTINE_DAILY": {
+    "id": "ROUTINE_DAILY",
+    "label": "Daily Activities",
+    "description": "General daily activities",
+    "position": "verb",
+    "introducedUnit": 2,
+    "instances": {
+      "go_to_school": {
+        "en": "go to school",
+        "uz": "maktabga bormoq",
+        "thirdPerson": "goes to school",
+        "transitivity": "intransitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "do_homework": {
+        "en": "do homework",
+        "uz": "uy vazifasini qilmoq",
+        "thirdPerson": "does homework",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02",
+          "U03"
+        ]
+      },
+      "watch_tv": {
+        "en": "watch TV",
+        "uz": "televizor ko'rmoq",
+        "thirdPerson": "watches TV",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "play_games": {
+        "en": "play games",
+        "uz": "o'yin o'ynamoq",
+        "thirdPerson": "plays games",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "read_books": {
+        "en": "read books",
+        "uz": "kitob o'qimoq",
+        "thirdPerson": "reads books",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02",
+          "U03"
+        ]
+      },
+      "study": {
+        "en": "study",
+        "uz": "o'qimoq",
+        "thirdPerson": "studies",
+        "transitivity": "intransitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02",
+          "U05"
+        ]
+      }
+    }
+  },
+  "ROUTINE_EATING": {
+    "id": "ROUTINE_EATING",
+    "label": "Eating Activities",
+    "description": "Meals and eating",
+    "position": "verb",
+    "introducedUnit": 2,
+    "instances": {
+      "have_breakfast": {
+        "en": "have breakfast",
+        "uz": "nonushta qilmoq",
+        "thirdPerson": "has breakfast",
+        "transitivity": "transitive_fixed",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "have_lunch": {
+        "en": "have lunch",
+        "uz": "tushlik qilmoq",
+        "thirdPerson": "has lunch",
+        "transitivity": "transitive_fixed",
+        "animacy": "animate_only",
+        "units": [
+          "U02"
+        ]
+      },
+      "have_dinner": {
+        "en": "have dinner",
+        "uz": "kechki ovqat yemoq",
+        "thirdPerson": "has dinner",
+        "transitivity": "transitive_fixed",
+        "animacy": "animate_only",
+        "units": [
+          "U02",
+          "U07"
+        ]
+      },
+      "eat": {
+        "en": "eat",
+        "uz": "yemoq",
+        "thirdPerson": "eats",
+        "pastSimple": "ate",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U02",
+          "U07"
+        ]
+      }
+    }
+  },
+  "SUBJECT_PRONOUN": {
+    "id": "SUBJECT_PRONOUN",
+    "label": "Subject Pronouns",
+    "description": "Personal pronouns as subjects",
+    "position": "start",
+    "introducedUnit": 1,
+    "instances": {
+      "i": {
+        "en": "I",
+        "uz": "Men",
+        "beForm": "am",
+        "verbEnding": "",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "you": {
+        "en": "You",
+        "uz": "Siz",
+        "beForm": "are",
+        "verbEnding": "",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "he": {
+        "en": "He",
+        "uz": "U",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "she": {
+        "en": "She",
+        "uz": "U",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "it": {
+        "en": "It",
+        "uz": "U",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "inanimate",
+        "units": [
+          "U01"
+        ]
+      },
+      "we": {
+        "en": "We",
+        "uz": "Biz",
+        "beForm": "are",
+        "verbEnding": "",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "they": {
+        "en": "They",
+        "uz": "Ular",
+        "beForm": "are",
+        "verbEnding": "",
+        "animacy": "both",
+        "units": [
+          "U01"
+        ]
+      }
+    }
+  },
+  "SUBJECT_FAMILY": {
+    "id": "SUBJECT_FAMILY",
+    "label": "Family Members",
+    "description": "Family as subjects (3rd person)",
+    "position": "start",
+    "introducedUnit": 1,
+    "requiresThirdPerson": true,
+    "animacy": "animate",
+    "instances": {
+      "my_father": {
+        "en": "My father",
+        "uz": "Mening otam",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "my_mother": {
+        "en": "My mother",
+        "uz": "Mening onam",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "my_sister": {
+        "en": "My sister",
+        "uz": "Mening singlim",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "my_brother": {
+        "en": "My brother",
+        "uz": "Mening akam",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "my_parents": {
+        "en": "My parents",
+        "uz": "Mening ota-onam",
+        "beForm": "are",
+        "verbEnding": "",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      },
+      "my_family": {
+        "en": "My family",
+        "uz": "Mening oilam",
+        "beForm": "is",
+        "verbEnding": "s",
+        "animacy": "animate",
+        "units": [
+          "U01"
+        ]
+      }
+    }
+  },
+  "STATE_FEELING": {
+    "id": "STATE_FEELING",
+    "label": "Feelings/Emotions",
+    "description": "Emotional states (used with BE)",
+    "position": "after_be",
+    "introducedUnit": 4,
+    "requiresBe": true,
+    "instances": {
+      "happy": {
+        "en": "happy",
+        "uz": "xursand",
+        "units": [
+          "U02",
+          "U04"
+        ]
+      },
+      "tired": {
+        "en": "tired",
+        "uz": "charchagan",
+        "units": [
+          "U02",
+          "U04"
+        ]
+      },
+      "hungry": {
+        "en": "hungry",
+        "uz": "och",
+        "units": [
+          "U03",
+          "U04"
+        ]
+      },
+      "busy": {
+        "en": "busy",
+        "uz": "band",
+        "units": [
+          "U02",
+          "U04"
+        ]
+      },
+      "fine": {
+        "en": "fine",
+        "uz": "yaxshi",
+        "units": [
+          "U01",
+          "U04"
+        ]
+      }
+    }
+  },
+  "STATE_TEMPORAL": {
+    "id": "STATE_TEMPORAL",
+    "label": "Temporal States",
+    "description": "Time-related states (early/late)",
+    "position": "after_be",
+    "introducedUnit": 2,
+    "requiresBe": true,
+    "instances": {
+      "late": {
+        "en": "late",
+        "uz": "kech",
+        "units": [
+          "U02",
+          "U04"
+        ]
+      },
+      "early": {
+        "en": "early",
+        "uz": "erta",
+        "units": [
+          "U02"
+        ]
+      },
+      "on_time": {
+        "en": "on time",
+        "uz": "vaqtida",
+        "units": [
+          "U02"
+        ]
+      }
+    }
+  },
+  "PREFERENCE_VERB": {
+    "id": "PREFERENCE_VERB",
+    "label": "Preference Verbs",
+    "description": "Verbs of liking/wanting (STATIVE - no -ing)",
+    "position": "verb",
+    "introducedUnit": 3,
+    "isStative": true,
+    "noContinuous": true,
+    "instances": {
+      "like": {
+        "en": "like",
+        "uz": "yoqtirmoq",
+        "thirdPerson": "likes",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U03"
+        ]
+      },
+      "love": {
+        "en": "love",
+        "uz": "sevmoq",
+        "thirdPerson": "loves",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U03"
+        ]
+      },
+      "hate": {
+        "en": "hate",
+        "uz": "yomon ko'rmoq",
+        "thirdPerson": "hates",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U03"
+        ]
+      },
+      "want": {
+        "en": "want",
+        "uz": "xohlamoq",
+        "thirdPerson": "wants",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U03"
+        ]
+      },
+      "need": {
+        "en": "need",
+        "uz": "kerak",
+        "thirdPerson": "needs",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U03",
+          "U08"
+        ]
+      }
+    }
+  },
+  "OBJECT_FOOD": {
+    "id": "OBJECT_FOOD",
+    "label": "Food Items",
+    "description": "Food as objects",
+    "position": "after_verb",
+    "introducedUnit": 3,
+    "animacy": "inanimate",
+    "instances": {
+      "pizza": {
+        "en": "pizza",
+        "uz": "pitsa",
+        "animacy": "inanimate",
+        "units": [
+          "U03",
+          "U07"
+        ]
+      },
+      "breakfast": {
+        "en": "breakfast",
+        "uz": "nonushta",
+        "animacy": "inanimate",
+        "units": [
+          "U02"
+        ]
+      },
+      "lunch": {
+        "en": "lunch",
+        "uz": "tushlik",
+        "animacy": "inanimate",
+        "units": [
+          "U02"
+        ]
+      },
+      "dinner": {
+        "en": "dinner",
+        "uz": "kechki ovqat",
+        "animacy": "inanimate",
+        "units": [
+          "U02",
+          "U07"
+        ]
+      }
+    }
+  },
+  "OBJECT_ENTERTAINMENT": {
+    "id": "OBJECT_ENTERTAINMENT",
+    "label": "Entertainment Objects",
+    "description": "Things for entertainment",
+    "position": "after_verb",
+    "introducedUnit": 2,
+    "animacy": "inanimate",
+    "instances": {
+      "tv": {
+        "en": "TV",
+        "uz": "televizor",
+        "animacy": "inanimate",
+        "units": [
+          "U02"
+        ]
+      },
+      "games": {
+        "en": "games",
+        "uz": "o'yinlar",
+        "animacy": "inanimate",
+        "units": [
+          "U02"
+        ]
+      },
+      "music": {
+        "en": "music",
+        "uz": "musiqa",
+        "animacy": "inanimate",
+        "units": [
+          "U03"
+        ]
+      },
+      "book": {
+        "en": "a book",
+        "uz": "kitob",
+        "animacy": "inanimate",
+        "units": [
+          "U02",
+          "U03"
+        ]
+      },
+      "movie": {
+        "en": "a movie",
+        "uz": "film",
+        "animacy": "inanimate",
+        "units": [
+          "U06",
+          "U07"
+        ]
+      }
+    }
+  },
+  "OBJECT_FURNITURE": {
+    "id": "OBJECT_FURNITURE",
+    "label": "Furniture Items",
+    "description": "Furniture and room objects",
+    "position": "after_verb",
+    "introducedUnit": 8,
+    "animacy": "inanimate",
+    "instances": {
+      "bed": {
+        "en": "bed",
+        "uz": "karavot",
+        "animacy": "inanimate",
+        "units": [
+          "U08"
+        ]
+      },
+      "chair": {
+        "en": "chair",
+        "uz": "stul",
+        "animacy": "inanimate",
+        "units": [
+          "U08"
+        ]
+      },
+      "armchair": {
+        "en": "armchair",
+        "uz": "kreslo",
+        "animacy": "inanimate",
+        "units": [
+          "U08"
+        ]
+      },
+      "table": {
+        "en": "table",
+        "uz": "stol",
+        "animacy": "inanimate",
+        "units": [
+          "U08"
+        ]
+      },
+      "bookshelf": {
+        "en": "bookshelf",
+        "uz": "kitob javoni",
+        "animacy": "inanimate",
+        "units": [
+          "U08"
+        ]
+      }
+    }
+  },
+  "PAST_IRREGULAR": {
+    "id": "PAST_IRREGULAR",
+    "label": "Irregular Past Verbs",
+    "description": "Irregular past tense verbs",
+    "position": "verb",
+    "introducedUnit": 7,
+    "instances": {
+      "went": {
+        "en": "went",
+        "uz": "bordi",
+        "base": "go",
+        "transitivity": "intransitive",
+        "animacy": "animate_only",
+        "units": [
+          "U07"
+        ]
+      },
+      "ate": {
+        "en": "ate",
+        "uz": "yedi",
+        "base": "eat",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U07"
+        ]
+      },
+      "saw": {
+        "en": "saw",
+        "uz": "ko'rdi",
+        "base": "see",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U06",
+          "U07"
+        ]
+      },
+      "had": {
+        "en": "had",
+        "uz": "edi/bor edi",
+        "base": "have",
+        "transitivity": "transitive",
+        "animacy": "animate_only",
+        "units": [
+          "U07"
+        ]
+      },
+      "was": {
+        "en": "was",
+        "uz": "edi",
+        "base": "be",
+        "transitivity": "copula",
+        "animacy": "both",
+        "units": [
+          "U04"
+        ]
+      },
+      "were": {
+        "en": "were",
+        "uz": "edi (ko'plik)",
+        "base": "be",
+        "transitivity": "copula",
+        "animacy": "both",
+        "units": [
+          "U04"
+        ]
+      }
+    }
+  }
+}

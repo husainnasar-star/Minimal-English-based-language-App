@@ -1,0 +1,952 @@
+/* ═══════════════════════════════════════════════════════════════════════════════
+   DASHBOARD CSS — Mobile-First Learning Pathway
+   The Academy Design System — indigo/violet anti-gravity layering
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Override tile container for dashboard view ─── */
+.dashboard-container {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 560px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 16px !important;
+    border-radius: 0 !important;
+    min-height: auto !important;
+}
+
+/* ═══════ WELCOME BANNER ═══════ */
+.dash-welcome {
+    padding: 24px 0 16px;
+}
+
+.dash-welcome-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--on-surface);
+    margin: 0 0 4px;
+    line-height: 1.2;
+}
+
+.dash-welcome-sub {
+    font-size: 0.9rem;
+    color: var(--on-surface-variant);
+    margin: 0;
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+    line-height: 1.5;
+}
+
+/* ═══════ METRIC CARDS ═══════ */
+.dash-metrics {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 8px 0 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.dash-metrics::-webkit-scrollbar {
+    display: none;
+}
+
+.metric-card {
+    flex: 0 0 auto;
+    min-width: 140px;
+    flex: 1;
+    background: var(--surface);
+    border-radius: 16px;
+    padding: 20px 16px;
+    box-shadow: var(--shadow-subtle);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-ring-wrap {
+    position: relative;
+    width: 72px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.metric-ring {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.metric-ring-value {
+    font-size: 1.15rem;
+    font-weight: 800;
+    position: relative;
+    z-index: 1;
+}
+
+.metric-amber {
+    color: #FFB300;
+}
+
+.metric-green {
+    color: var(--primary);
+}
+
+.metric-violet {
+    color: #7E57C2;
+}
+
+.metric-label {
+    text-align: center;
+}
+
+.metric-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--on-surface-variant);
+    margin: 0;
+}
+
+.metric-sub {
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin: 2px 0 0;
+}
+
+/* ═══════ UNIT HEADER CARD ═══════ */
+.dash-unit-header {
+    background: var(--gradient-brand); color: var(--on-primary);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 8px 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+.dash-unit-info {
+    flex: 1;
+    max-width: 65%;
+    position: relative;
+    z-index: 1;
+}
+
+.dash-unit-tag {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: rgba(255,255,255,0.8);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin: 0 0 6px;
+}
+
+.dash-unit-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--on-primary);
+    margin: 0 0 6px;
+    line-height: 1.3;
+}
+
+.dash-unit-desc {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.75);
+    margin: 0;
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+    line-height: 1.5;
+}
+
+.dash-unit-mascot {
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 0;
+}
+
+.dash-unit-mascot img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.3);
+    mix-blend-mode: multiply;
+}
+
+/* ═══════ LEARNING PATHWAY ═══════ */
+.dash-pathway {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 0 40px;
+}
+
+/* Vertical connecting line */
+.pathway-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 6px;
+    background: var(--surface-container-high);
+    border-radius: 3px;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+/* Node container */
+.pathway-node {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 16px;
+}
+
+/* Alternating layout */
+.pathway-node--left {
+    flex-direction: row;
+}
+
+.pathway-node--right {
+    flex-direction: row-reverse;
+}
+
+.pathway-node--left .pathway-node-label {
+    text-align: left;
+    padding-left: 8px;
+}
+
+.pathway-node--right .pathway-node-label {
+    text-align: right;
+    padding-right: 8px;
+}
+
+.pathway-node-content {
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* Circle nodes */
+.pathway-node-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+    position: relative;
+    z-index: 2;
+}
+
+.pathway-node-circle .material-symbols-outlined {
+    font-size: 28px;
+}
+
+/* --- Completed node --- */
+.pathway-node-circle.pathway-node--completed {
+    background: var(--primary);
+    color: #fff;
+    border: 4px solid var(--primary-fixed);
+    box-shadow: var(--shadow-float);
+}
+
+.pathway-node-circle.pathway-node--completed:hover {
+    transform: scale(1.08);
+}
+
+/* --- Active node --- */
+.pathway-node-circle.pathway-node--active {
+    width: 80px;
+    height: 80px;
+    background: var(--primary);
+    color: #fff;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 16px rgba(74, 64, 224, 0.4);
+}
+
+.pathway-node-circle.pathway-node--active .material-symbols-outlined {
+    font-size: 36px;
+}
+
+.pathway-node-circle.pathway-node--active:hover {
+    transform: scale(1.08);
+}
+
+/* Pulse ring */
+.pathway-pulse {
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    background: rgba(74, 64, 224, 0.15);
+    animation: pathwayPulse 2s ease-in-out infinite;
+    z-index: 0;
+}
+
+@keyframes pathwayPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: scale(1.15);
+        opacity: 0;
+    }
+}
+
+/* --- Locked node --- */
+.pathway-node-circle.pathway-node--locked {
+    width: 52px;
+    height: 52px;
+    background: var(--surface-container-high);
+    color: var(--on-surface-variant);
+    border: none;
+    box-shadow: var(--shadow-subtle);
+    cursor: not-allowed;
+}
+
+.pathway-node-circle.pathway-node--locked .material-symbols-outlined {
+    font-size: 20px;
+}
+
+/* Star decoration */
+.pathway-star {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    z-index: 3;
+}
+
+/* Node label */
+.pathway-node-label {
+    flex: 1;
+}
+
+.pathway-lesson-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--on-surface);
+    margin: 0;
+}
+
+.pathway-node--locked .pathway-lesson-title {
+    color: var(--on-surface-variant);
+}
+
+.pathway-lesson-sub {
+    font-size: 0.8rem;
+    color: var(--on-surface-variant);
+    margin: 2px 0 0;
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+}
+
+.pathway-node--locked .pathway-lesson-sub {
+    color: var(--surface-container-high);
+}
+
+.pathway-resume-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 16px;
+    background: rgba(74, 64, 224, 0.08);
+    color: var(--primary);
+    border: none;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.pathway-resume-btn:hover {
+    background: rgba(74, 64, 224, 0.15);
+}
+
+/* Locked node overall fade */
+.pathway-node.pathway-node--locked .pathway-node-content {
+    opacity: 0.5;
+}
+
+/* Unit Chest */
+.pathway-chest {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-bottom: 0 !important;
+}
+
+.pathway-chest-box {
+    width: 64px;
+    height: 52px;
+    background: var(--surface-container-high);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: not-allowed;
+}
+
+.pathway-chest-box .material-symbols-outlined {
+    font-size: 28px;
+    color: var(--on-surface-variant);
+}
+
+.pathway-chest-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--on-surface-variant);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.pathway-empty {
+    color: var(--on-surface-variant);
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* ═══════ MOBILE RESPONSIVE ═══════ */
+@media (max-width: 480px) {
+    .dash-welcome-title {
+        font-size: 1.35rem;
+    }
+
+    .dash-metrics {
+        /* Bleed horizontal scrolling to screen edges */
+        margin: 0 -16px;
+        padding-left: 16px;
+        padding-right: 16px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .dash-metrics::after {
+        /* Invisible spacer so the last card has trailing padding when scrolled */
+        content: "";
+        flex: 0 0 1px;
+    }
+
+    .metric-card {
+        flex: 0 0 130px;
+        min-width: unset;
+        padding: 16px 12px;
+        scroll-snap-align: start;
+    }
+
+    .metric-ring-wrap {
+        width: 60px;
+        height: 60px;
+    }
+
+    .metric-ring-value {
+        font-size: 1rem;
+    }
+
+    .dash-unit-header {
+        padding: 20px;
+    }
+
+    .dash-unit-title {
+        font-size: 1.05rem;
+    }
+
+    .pathway-node {
+        margin-bottom: 32px;
+    }
+
+    /* Stack left-aligned on very small screens */
+    .pathway-node--right {
+        flex-direction: row;
+    }
+
+    .pathway-node--right .pathway-node-label {
+        text-align: left;
+        padding-right: 0;
+        padding-left: 8px;
+    }
+}
+
+/* ========================================================================= */
+/* UTILITY CLASSES FOR DASHBOARD INLINE STYLES                               */
+/* ========================================================================= */
+.dash-svg-chart { transform: rotate(-90deg); transform-origin: center; }
+.material-filled { font-variation-settings: 'FILL' 1; }
+.pathway-star-icon { color: var(--primary); font-size: 16px; }
+
+/* ========================================================================= */
+/* LANGUAGE SELECTOR / SETTINGS OVERRIDES                                    */
+/* ========================================================================= */
+.ls-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.85); z-index: 10000;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  font-family: 'Inter', sans-serif;
+  animation: fadeIn 0.3s ease-out;
+}
+.ls-container {
+  background: var(--surface); padding: 2rem; border-radius: 20px;
+  width: 90%; max-width: 400px; text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  box-sizing: border-box;
+}
+.ls-title { margin-bottom: 1.5rem; color: var(--on-surface); }
+.ls-grid { display: grid; gap: 1rem; }
+
+.ls-btn {
+  display: flex; align-items: center; justify-content: center; width: 100%; padding: 1rem 1.5rem;
+  border: 2px solid var(--surface-variant); border-radius: 12px; background: var(--surface);
+  color: var(--on-surface); cursor: pointer; font-size: 1.1rem; transition: all 0.2s;
+  box-shadow: var(--shadow-subtle); box-sizing: border-box;
+}
+.ls-btn:hover { background: var(--surface-hover); border-color: var(--outline); }
+.ls-btn.ls-selected {
+  border-color: var(--primary); background: var(--primary-container); color: var(--on-primary-container);
+}
+.ls-btn.ls-active {
+  background: var(--primary); color: var(--on-primary);
+}
+.ls-flag-icon { font-size: 1.5rem; margin-right: 10px; }
+.ls-label-text { font-weight: 600; }
+
+/* =========================================================================
+   NEW ACADEMY SEMANTIC CLASSES — v2 Dashboard
+   Replaces 53 Tailwind classes stripped from home-dashboard.js
+   All values via tokens.css custom properties.
+   Component-local aliases use color-mix() for alpha variants.
+   ========================================================================= */
+
+.dashboard-container {
+  /* Also defined in utilities.css — dashboard.css adds the override layer */
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  min-height: auto !important;
+}
+
+/* ── Welcome Banner ──────────────────────────────────────────── */
+
+/* Replaces: rounded-3xl p-8 overflow-hidden (bg-brand-gradient + anti-gravity-shadow kept as Academy classes) */
+.dashboard-banner {
+  position: relative;
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-2xl);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Replaces: relative z-10 max-w-[60%] */
+.dashboard-banner__content {
+  position: relative;
+  z-index: 1;
+  max-width: 60%;
+}
+
+/* Replaces: font-headline text-3xl font-extrabold text-white mb-2 leading-tight */
+.dashboard-banner__title {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 800;
+  color: var(--on-primary);
+  margin: 0 0 var(--spacing-sm);
+  line-height: 1.2;
+}
+
+/* Replaces: text-on-primary text-lg font-medium opacity-90 */
+.dashboard-banner__subtitle {
+  color: color-mix(in srgb, var(--on-primary) 90%, transparent);
+  font-size: var(--text-title);
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Replaces: absolute -right-4 -bottom-6 w-48 h-48 drop-shadow-2xl */
+.dashboard-mascot {
+  position: absolute;
+  right: calc(-1 * var(--spacing-md));
+  bottom: calc(-1 * var(--spacing-lg));
+  width: 192px;
+  height: 192px;
+  filter: drop-shadow(var(--shadow-float));
+  pointer-events: none;
+}
+
+/* Replaces: w-full h-full object-contain */
+.dashboard-mascot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ── Metric Cards ────────────────────────────────────────────── */
+
+/* Replaces: p-4 rounded-2xl flex flex-col items-center justify-center text-center border border-white/40
+   (glass-card + float-shadow compose the visual — this class adds only the internal layout) */
+.dashboard-metric-card {
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--spacing-xs);
+}
+
+/* Replaces: relative w-12 h-12 mb-2 flex items-center justify-center */
+.dashboard-metric-icon-wrap {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--spacing-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Replaces: absolute inset-0 w-full h-full */
+.dashboard-metric-ring-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Replaces: font-headline font-bold text-on-surface text-lg */
+.dashboard-metric-value {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--on-surface);
+  font-size: var(--text-title);
+}
+
+/* Replaces: text-[10px] uppercase tracking-wider font-bold text-outline */
+.dashboard-metric-label {
+  font-size: var(--text-meta);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing);
+  font-weight: 700;
+  color: var(--outline);
+}
+
+/* Per-metric icon colors mapped to semantic tokens */
+/* Replaces: text-orange-500 → var(--warning) */
+.ds-icon-streak  { color: var(--warning);  font-size: var(--text-heading); }
+/* Replaces: text-emerald-500 → var(--success) */
+.ds-icon-xp      { color: var(--success);  font-size: var(--text-heading); }
+/* Replaces: text-violet-500 → var(--primary) */
+.ds-icon-mastery { color: var(--primary);  font-size: var(--text-heading); }
+/* Done node icon */
+.ds-icon-done    { color: var(--success);  font-weight: 700; font-size: var(--text-heading); }
+
+/* Phrases card icon bg — Replaces: bg-indigo-50 rounded-full flex items-center justify-center */
+.dashboard-phrase-icon-bg {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: var(--primary-fixed);  /* light lavender = semantic equivalent of indigo-50 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Unit Header ─────────────────────────────────────────────── */
+
+/* Replaces: pt-6 wrapper */
+.dashboard-unit-header {
+  padding-top: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+/* Replaces: flex items-center justify-between mb-2 */
+.dashboard-unit-header__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Replaces: px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest
+   (bg-brand-gradient + glow-shadow kept as Academy classes) */
+.dashboard-unit-badge {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-full);
+  font-size: var(--text-meta);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--on-primary);
+}
+
+/* Replaces: font-headline text-3xl font-extrabold text-on-background tracking-tight */
+.dashboard-unit-title {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 800;
+  color: var(--on-surface);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+/* Replaces: text-outline font-medium mt-1 */
+.dashboard-unit-desc {
+  color: var(--outline);
+  font-weight: 500;
+  margin: 0;
+  font-size: var(--text-body);
+}
+
+/* ── Pathway Section ─────────────────────────────────────────── */
+
+/* Replaces: relative py-12 flex flex-col items-center gap-16 overflow-hidden mt-4 */
+.dashboard-pathway {
+  position: relative;
+  padding-block: var(--spacing-3xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-3xl);
+  overflow: hidden;
+  margin-top: var(--spacing-md);
+}
+
+/* Replaces: absolute top-0 left-1/2 -translate-x-1/2 w-48 h-full z-0 opacity-40 */
+.dashboard-pathway__spine {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 192px;
+  height: 100%;
+  z-index: 0;
+  opacity: 0.4;
+}
+
+/* ── Unit Chest ──────────────────────────────────────────────── */
+
+/* Replaces: relative z-10 flex w-full justify-center mt-8 */
+.dashboard-chest-wrapper {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  margin-top: var(--spacing-xl);
+}
+
+/* Replaces: flex flex-col items-center opacity-60 */
+.dashboard-chest-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0.6;
+  gap: var(--spacing-sm);
+}
+
+/* Replaces: w-20 h-20 bg-surface-container-highest rounded-[2rem] flex items-center justify-center shadow-inner */
+.dashboard-chest-box {
+  width: 80px;
+  height: 80px;
+  background: var(--surface-container-highest);
+  border-radius: var(--radius-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-chest-box .material-symbols-outlined { color: var(--outline); font-size: 30px; }
+
+/* Replaces: mt-3 font-headline font-bold text-sm text-outline */
+.dashboard-chest-label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-support);
+  color: var(--outline);
+}
+
+/* ── Pathway Node Rows ───────────────────────────────────────── */
+
+/* Shared row wrapper */
+.db-node-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+}
+
+/* Replaces: justify-start translate-x-4 md:translate-x-12 */
+.db-node-left  { justify-content: flex-start;  transform: translateX(var(--spacing-md)); }
+/* Replaces: justify-end -translate-x-4 md:-translate-x-12 */
+.db-node-right { justify-content: flex-end;    transform: translateX(calc(-1 * var(--spacing-md))); }
+
+@media (min-width: 768px) {
+  .db-node-left  { transform: translateX(var(--spacing-3xl)); }
+  .db-node-right { transform: translateX(calc(-1 * var(--spacing-3xl))); }
+}
+
+/* Replaces: flex flex-col items-center (and group) */
+.db-node-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Replaces: opacity-40 on locked wrapper */
+.db-node-inner--locked { opacity: 0.4; }
+
+/* ── Node Circles ────────────────────────────────────────────── */
+
+/* Replaces: w-16 h-16 bg-white rounded-full flex items-center justify-center
+             shadow-lg border-4 border-emerald-500 cursor-pointer hover:scale-105 transition-transform */
+.db-node-circle--done {
+  width: 64px;
+  height: 64px;
+  background: var(--surface);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-float);
+  outline: 4px solid var(--success);
+  cursor: pointer;
+  transition: transform var(--transition-fast) var(--ease-smooth);
+}
+.db-node-circle--done:hover { transform: scale(1.05); }
+
+/* Replaces: w-20 h-20 bg-brand-gradient rounded-[2.5rem] flex items-center justify-center
+             relative z-20 cursor-pointer hover:scale-105 transition-transform
+             (float-shadow kept as Academy class) */
+.db-node-circle--active {
+  width: 80px;
+  height: 80px;
+  background: var(--gradient-brand);
+  border-radius: var(--radius-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  cursor: pointer;
+  transition: transform var(--transition-fast) var(--ease-smooth);
+}
+.db-node-circle--active:hover { transform: scale(1.05); }
+
+/* Replaces: w-16 h-16 bg-surface-container-highest rounded-[1.5rem] flex items-center justify-center shadow-inner */
+.db-node-circle--locked {
+  width: 64px;
+  height: 64px;
+  background: var(--surface-container-highest);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Active node icon */
+.db-node-icon--active {
+  color: var(--on-primary);
+  font-size: 30px;
+}
+
+/* ── Active Node Glow ────────────────────────────────────────── */
+
+/* Replaces: absolute -inset-4 bg-primary-container rounded-full blur-xl animate-pulse opacity-50 */
+.db-node-glow {
+  position: absolute;
+  inset: calc(-1 * var(--spacing-md));
+  background: var(--primary-container);
+  border-radius: var(--radius-full);
+  filter: blur(var(--spacing-xl));
+  opacity: 0.5;
+  animation: db-pulse 2s var(--ease-smooth) infinite;
+  z-index: 0;
+}
+
+@keyframes db-pulse {
+  0%, 100% { transform: scale(1);    opacity: 0.5; }
+  50%       { transform: scale(1.15); opacity: 0.2; }
+}
+
+/* ── Resume Button ───────────────────────────────────────────── */
+
+/* Core resume button — extends existing .pathway-resume-btn rule
+   Replaces: absolute top-1/2 -translate-y-1/2 whitespace-nowrap px-6 py-2
+             bg-white text-primary font-headline font-extrabold rounded-full
+             active:scale-95 transition-transform (float-shadow kept as Academy class) */
+.pathway-resume-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  padding: var(--spacing-sm) var(--spacing-xl);
+  background: var(--surface);
+  color: var(--primary);
+  font-family: var(--font-display);
+  font-weight: 800;
+  border-radius: var(--radius-full);
+  z-index: 3;
+  transition: transform var(--transition-fast) var(--ease-smooth);
+  cursor: pointer;
+  border: none;
+}
+.pathway-resume-btn:active { transform: translateY(-50%) scale(0.95); }
+
+/* Dynamic side placement — replaces inline left-full/right-full ml-4/mr-4 */
+.db-node-btn--right { left: 100%;  margin-left:  var(--spacing-md); }
+.db-node-btn--left  { right: 100%; margin-right: var(--spacing-md); }
+
+/* ── Node Labels ─────────────────────────────────────────────── */
+
+/* Replaces: mt-2 font-headline font-bold text-sm text-outline */
+.db-node-label {
+  margin-top: var(--spacing-sm);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-support);
+  color: var(--outline);
+}
+
+/* Replaces: mt-4 font-headline font-black text-on-surface text-sm */
+.db-node-label--active {
+  margin-top: var(--spacing-md);
+  color: var(--on-surface);
+  font-weight: 900;
+}
+
+/* ── Reduced Motion ──────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .db-node-glow { animation: none !important; }
+  .db-node-circle--done:hover,
+  .db-node-circle--active:hover { transform: none !important; }
+}

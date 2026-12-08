@@ -1,0 +1,50 @@
+{
+  "generateExamples": {
+    "sourceCode": "generateExamples(vocabCard, options = {}) {\r\n    const {\r\n      unitId = vocabCard.tags?.find(t => t.startsWith('U'))?.split('_')[0] || 'U02',\r\n      lessonGrammar = null,\r\n      includeUzTranslation = true,\r\n      preserveAnchor = true\r\n    } = options;\r\n\r\n    const examples = [];\r\n    const anchor = vocabCard.slides?.[0]?.practice?.anchor || vocabCard.en;\r\n    const baseVerb = this.extractVerb(anchor);\r\n\r\n    // ─── P1: Target Grammar (Lesson Focus) ───\r\n    // Use first person or direct target grammar demonstration\r\n    examples.push(this.createP1Example(vocabCard, anchor, baseVerb, {\r\n      unitId,\r\n      lessonGrammar,\r\n      includeUzTranslation\r\n    }));\r\n\r\n    // ─── P2: Unit Variation (3rd person -s, other subjects) ───\r\n    examples.push(this.createP2Example(vocabCard, anchor, baseVerb, {\r\n      unitId,\r\n      includeUzTranslation\r\n    }));\r\n\r\n    // ─── P3: Recycling (Subjects from previous units) ───\r\n    examples.push(this.createP3Example(vocabCard, anchor, baseVerb, {\r\n      unitId,\r\n      includeUzTranslation\r\n    }));\r\n\r\n    return examples;\r\n  }",
+    "executable": false
+  },
+  "createP1Example": {
+    "sourceCode": "createP1Example(vocabCard, anchor, baseVerb, options) {\r\n    const { unitId, lessonGrammar, includeUzTranslation } = options;\r\n    \r\n    // P1 typically uses \"I\" for simple present to show base form\r\n    const subject = { en: 'I', uz: 'Men', verbForm: 'base' };\r\n    const verb = VERB_CONJUGATION.conjugate(baseVerb, subject.verbForm);\r\n    const sentence = this.buildSentence(subject.en, verb, anchor, baseVerb);\r\n\r\n    return {\r\n      sentence: `**${subject.en}** ${verb}${this.getAnchorSuffix(anchor, baseVerb)}`,\r\n      subject: subject.en,\r\n      priority: 'P1_LESSON',\r\n      grammarFocus: lessonGrammar || 'present_simple',\r\n      ...(includeUzTranslation && { sentence_uz: this.generateUzTranslation(subject, anchor, vocabCard) })\r\n    };\r\n  }",
+    "executable": false
+  },
+  "createP2Example": {
+    "sourceCode": "createP2Example(vocabCard, anchor, baseVerb, options) {\r\n    const { unitId, includeUzTranslation } = options;\r\n    \r\n    // P2 uses 3rd person singular to demonstrate -s rule\r\n    const thirdPersonSubjects = SUBJECT_LIBRARY.third.singular.filter(s => !s.recycledFrom);\r\n    const subject = thirdPersonSubjects[Math.floor(Math.random() * thirdPersonSubjects.length)];\r\n    const verb = VERB_CONJUGATION.conjugate(baseVerb, subject.verbForm);\r\n\r\n    return {\r\n      sentence: `**${subject.en}** ${verb}${this.getAnchorSuffix(anchor, baseVerb)}`,\r\n      subject: subject.en,\r\n      priority: 'P2_UNIT',\r\n      grammarFocus: 'third_person_s',\r\n      ...(includeUzTranslation && { sentence_uz: this.generateUzTranslation(subject, anchor, vocabCard) })\r\n    };\r\n  }",
+    "executable": false
+  },
+  "createP3Example": {
+    "sourceCode": "createP3Example(vocabCard, anchor, baseVerb, options) {\r\n    const { unitId, includeUzTranslation } = options;\r\n    \r\n    // P3 uses recycled subjects from U01 (possessives)\r\n    const recycledSubjects = [\r\n      ...SUBJECT_LIBRARY.third.singular.filter(s => s.recycledFrom),\r\n      ...SUBJECT_LIBRARY.third.plural.filter(s => s.recycledFrom)\r\n    ];\r\n    \r\n    // Fallback to 'They' if no recycled available\r\n    const subject = recycledSubjects.length > 0 \r\n      ? recycledSubjects[Math.floor(Math.random() * recycledSubjects.length)]\r\n      : { en: 'They', uz: 'Ular', verbForm: 'base' };\r\n    \r\n    const verb = VERB_CONJUGATION.conjugate(baseVerb, subject.verbForm);\r\n\r\n    return {\r\n      sentence: `**${subject.en}** ${verb}${this.getAnchorSuffix(anchor, baseVerb)}`,\r\n      subject: subject.en,\r\n      priority: 'P3_RECYCLE',\r\n      recycledFrom: subject.recycledFrom || null,\r\n      grammarFocus: subject.verbForm === 'third_s' ? 'third_person_s' : 'present_simple_plural',\r\n      ...(includeUzTranslation && { sentence_uz: this.generateUzTranslation(subject, anchor, vocabCard) })\r\n    };\r\n  }",
+    "executable": false
+  },
+  "generateChunkVariations": {
+    "sourceCode": "generateChunkVariations(vocabCard, chunkType, options = {}) {\r\n    const { unitId = 'U02' } = options;\r\n    const chunks = ChunkSystem.getVariationsForChunkType(chunkType, unitId);\r\n    \r\n    if (chunks.length === 0) return [];\r\n\r\n    const anchor = vocabCard.slides?.[0]?.practice?.anchor || vocabCard.en;\r\n    const baseVerb = this.extractVerb(anchor);\r\n\r\n    return chunks.slice(0, 3).map((chunk, idx) => {\r\n      const subject = SUBJECT_LIBRARY.first.singular[0]; // Use \"I\"\r\n      const verb = VERB_CONJUGATION.conjugate(baseVerb, subject.verbForm);\r\n      \r\n      // Replace the chunk part in the anchor\r\n      const newAnchor = this.replaceChunkInAnchor(anchor, chunkType, chunk);\r\n\r\n      return {\r\n        sentence: `**${subject.en}** ${verb} ${chunk.en}.`,\r\n        subject: subject.en,\r\n        chunk: chunk,\r\n        chunkType: chunkType,\r\n        priority: idx === 0 ? 'P1_LESSON' : idx === 1 ? 'P2_UNIT' : 'P3_RECYCLE'\r\n      };\r\n    });\r\n  }",
+    "executable": false
+  },
+  "extractVerb": {
+    "sourceCode": "extractVerb(anchor) {\r\n    // Common phrasal verb patterns\r\n    const phrasalPatterns = [\r\n      /^(wake up|get up|get dressed|get ready|go to|come to|leave the|have breakfast|have lunch|have dinner|brush my|take a)/i\r\n    ];\r\n\r\n    for (const pattern of phrasalPatterns) {\r\n      const match = anchor.match(pattern);\r\n      if (match) return match[1].toLowerCase();\r\n    }\r\n\r\n    // Default: first word(s) before preposition\r\n    const parts = anchor.split(/\\s+(at|in|on|to|from)\\s+/);\r\n    return parts[0].trim();\r\n  }",
+    "executable": false
+  },
+  "getAnchorSuffix": {
+    "sourceCode": "getAnchorSuffix(anchor, baseVerb) {\r\n    const idx = anchor.toLowerCase().indexOf(baseVerb.toLowerCase());\r\n    if (idx === -1) return ` ${anchor}.`;\r\n    \r\n    const suffix = anchor.substring(idx + baseVerb.length).trim();\r\n    return suffix ? ` ${suffix}.` : '.';\r\n  }",
+    "executable": false
+  },
+  "buildSentence": {
+    "sourceCode": "buildSentence(subject, verb, anchor, baseVerb) {\r\n    const suffix = this.getAnchorSuffix(anchor, baseVerb);\r\n    return `${subject} ${verb}${suffix}`;\r\n  }",
+    "executable": false
+  },
+  "replaceChunkInAnchor": {
+    "sourceCode": "replaceChunkInAnchor(anchor, chunkType, newChunk) {\r\n    const chunkTypeData = CHUNK_TYPES[chunkType];\r\n    if (!chunkTypeData || !chunkTypeData.instances) return anchor;\r\n\r\n    // Find and replace any existing instance of this chunk type\r\n    for (const instance of Object.values(chunkTypeData.instances)) {\r\n      if (anchor.toLowerCase().includes(instance.en.toLowerCase())) {\r\n        return anchor.replace(new RegExp(instance.en, 'i'), newChunk.en);\r\n      }\r\n    }\r\n\r\n    // If no existing chunk, append based on position\r\n    if (chunkTypeData.position === 'end') {\r\n      return `${anchor} ${newChunk.en}`;\r\n    }\r\n\r\n    return anchor;\r\n  }",
+    "executable": false
+  },
+  "generateUzTranslation": {
+    "sourceCode": "generateUzTranslation(subject, anchor, vocabCard) {\r\n    // Use existing translation from vocab card if available\r\n    if (vocabCard.slides?.[0]?.presentation?.uz_mirror_answer) {\r\n      // Try to adapt the mirror answer with new subject\r\n      const baseUz = vocabCard.slides[0].presentation.uz_mirror_answer;\r\n      // Simple subject replacement (would need more sophisticated logic for real app)\r\n      if (subject.uz) {\r\n        return baseUz.replace(/^(Yo'q, )?(men|u|siz|biz|ular)/i, `$1${subject.uz}`);\r\n      }\r\n    }\r\n    return null; // Let the caller decide what to do with missing translation\r\n  }",
+    "executable": false
+  },
+  "validateExamples": {
+    "sourceCode": "validateExamples(examples, unitId) {\r\n    const issues = [];\r\n    const progression = UNIT_CHUNK_PROGRESSION[unitId];\r\n    \r\n    if (!progression) {\r\n      issues.push(`Unknown unit: ${unitId}`);\r\n      return { valid: false, issues };\r\n    }\r\n\r\n    examples.forEach((ex, idx) => {\r\n      // Check for priority labels\r\n      if (!ex.priority) {\r\n        issues.push(`Example ${idx + 1} missing priority label`);\r\n      }\r\n\r\n      // Check for required fields\r\n      if (!ex.sentence || !ex.subject) {\r\n        issues.push(`Example ${idx + 1} missing required fields`);\r\n      }\r\n\r\n      // Check chunk usage is appropriate for unit\r\n      if (ex.chunkType && !progression.availableChunks.includes(ex.chunkType)) {\r\n        issues.push(`Example ${idx + 1} uses chunk '${ex.chunkType}' not available in ${unitId}`);\r\n      }\r\n    });\r\n\r\n    return {\r\n      valid: issues.length === 0,\r\n      issues\r\n    };\r\n  }",
+    "executable": false
+  },
+  "getExamplesForLoad": {
+    "sourceCode": "getExamplesForLoad(vocabCard, loadLevel = 'optimal') {\r\n    const examples = this.generateExamples(vocabCard, {});\r\n\r\n    // Under high load, show only P1 (target grammar)\r\n    if (loadLevel === 'heavy') {\r\n      return [examples[0]]; // Just P1\r\n    }\r\n\r\n    // Moderate load: P1 + P2\r\n    if (loadLevel === 'moderate') {\r\n      return examples.slice(0, 2); // P1 and P2\r\n    }\r\n\r\n    // Optimal/light: all 3\r\n    return examples;\r\n  }",
+    "executable": false
+  }
+}

@@ -1,0 +1,3092 @@
+[
+  {
+    "source": "src/app-main.js",
+    "line": 54,
+    "function": "initApp"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 129,
+    "function": "loadTileModules"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 143,
+    "function": "initAdditionalSystems"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 162,
+    "function": "createDialogueAudioPlayer"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 167,
+    "function": "resetButton"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 238,
+    "function": "printDevCommands"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 262,
+    "function": "reset"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 279,
+    "function": "getLoadingOverlay"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 286,
+    "function": "showLoading"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 291,
+    "function": "hideLoading"
+  },
+  {
+    "source": "src/components/activity-context-card.js",
+    "line": 79,
+    "function": "injectActivityCardCSS"
+  },
+  {
+    "source": "src/components/activity-context-card.js",
+    "line": 273,
+    "function": "showActivityContextCard"
+  },
+  {
+    "source": "src/components/activity-context-card.js",
+    "line": 333,
+    "function": "dismiss"
+  },
+  {
+    "source": "src/components/activity-context-card.js",
+    "line": 364,
+    "function": "getActivityMetadata"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 37,
+    "function": "createButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 97,
+    "function": "createPrimaryButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 108,
+    "function": "createSecondaryButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 119,
+    "function": "createSuccessButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 130,
+    "function": "createDangerButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 141,
+    "function": "createNavButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 160,
+    "function": "createTileNavButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 175,
+    "function": "createBackButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 205,
+    "function": "addRippleEffect"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 242,
+    "function": "createButtonGroup"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 265,
+    "function": "createActionButtons"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 291,
+    "function": "createIconButton"
+  },
+  {
+    "source": "src/components/button.js",
+    "line": 316,
+    "function": "createPlayButton"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 115,
+    "function": "generateId"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 123,
+    "function": "loadAllClasses"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 142,
+    "function": "migrateLegacyData"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 165,
+    "function": "ensureStudentFields"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 179,
+    "function": "saveAll"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 187,
+    "function": "debouncedSave"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 195,
+    "function": "showSaveIndicator"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 207,
+    "function": "createNewClass"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 231,
+    "function": "deleteClass"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 243,
+    "function": "duplicateClass"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 262,
+    "function": "switchToClass"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 274,
+    "function": "createStudent"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 307,
+    "function": "updateStudent"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 316,
+    "function": "deleteStudent"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 326,
+    "function": "getStudent"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 334,
+    "function": "syncProgressToStudent"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 363,
+    "function": "markAttendance"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 375,
+    "function": "getClassAnalytics"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 418,
+    "function": "getStudentProgress"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 442,
+    "function": "renderClassesHub"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 520,
+    "function": "attachHubListeners"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 594,
+    "function": "renderRosterTab"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 661,
+    "function": "renderStudentDetail"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 752,
+    "function": "renderAnalyticsTab"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 807,
+    "function": "renderSettingsTab"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 863,
+    "function": "createPanelDOM"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 910,
+    "function": "renderView"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 974,
+    "function": "attachRosterListeners"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1047,
+    "function": "saveStudentFromForm"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1067,
+    "function": "attachSettingsListeners"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1117,
+    "function": "downloadBlob"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1126,
+    "function": "exportCSV"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1145,
+    "function": "openClassProfile"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1168,
+    "function": "closeClassProfile"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1176,
+    "function": "isClassProfileOpen"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1180,
+    "function": "initClassProfile"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1199,
+    "function": "getClassData"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1203,
+    "function": "getActiveStudentId"
+  },
+  {
+    "source": "src/components/class-profile.js",
+    "line": 1207,
+    "function": "setActiveStudent"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 30,
+    "function": "createDialogueSettingsPanel"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 130,
+    "function": "togglePanel"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 146,
+    "function": "updateModeButtons"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 154,
+    "function": "updateVanishButtons"
+  },
+  {
+    "source": "src/components/dialogue-settings-panel.js",
+    "line": 163,
+    "function": "setVanishVisible"
+  },
+  {
+    "source": "src/components/feature-coach-mark.js",
+    "line": 20,
+    "function": "hasBeenSeen"
+  },
+  {
+    "source": "src/components/feature-coach-mark.js",
+    "line": 30,
+    "function": "markSeen"
+  },
+  {
+    "source": "src/components/feature-coach-mark.js",
+    "line": 57,
+    "function": "showCoachMark"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 22,
+    "function": "injectBannerCSS"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 145,
+    "function": "isCollapsed"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 152,
+    "function": "setCollapsed"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 172,
+    "function": "createInstructionBanner"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 252,
+    "function": "readAloud"
+  },
+  {
+    "source": "src/components/language-selector.js",
+    "line": 11,
+    "function": "showLanguageSelector"
+  },
+  {
+    "source": "src/components/loading-spinner.js",
+    "line": 16,
+    "function": "createLoadingSpinner"
+  },
+  {
+    "source": "src/components/loading-spinner.js",
+    "line": 36,
+    "function": "createLoadingOverlay"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 28,
+    "function": "extractDialogueChunks"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 81,
+    "function": "showMissionBriefing"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 156,
+    "function": "renderExercise"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 201,
+    "function": "setupDragAndDrop"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 278,
+    "function": "updateCheckButton"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 359,
+    "function": "cleanup"
+  },
+  {
+    "source": "src/components/mission-briefing.js",
+    "line": 367,
+    "function": "handleKeydown"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 332,
+    "function": "injectXPCSS"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 351,
+    "function": "mountXPDisplay"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 400,
+    "function": "getBadgeHTML"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 427,
+    "function": "getPanelHTML"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 468,
+    "function": "togglePanel"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 483,
+    "function": "updateXPDisplay"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 492,
+    "function": "handleXPGain"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 520,
+    "function": "handleLevelUp"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 557,
+    "function": "hideXPDisplay"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 567,
+    "function": "showXPDisplay"
+  },
+  {
+    "source": "src/components/xp-display.js",
+    "line": 577,
+    "function": "unmountXPDisplay"
+  },
+  {
+    "source": "src/core/badge-catalog.js",
+    "line": 248,
+    "function": "checkBadges"
+  },
+  {
+    "source": "src/core/badge-catalog.js",
+    "line": 271,
+    "function": "getBadge"
+  },
+  {
+    "source": "src/core/badge-catalog.js",
+    "line": 280,
+    "function": "getBadgesByCategory"
+  },
+  {
+    "source": "src/core/badge-catalog.js",
+    "line": 289,
+    "function": "getTierClass"
+  },
+  {
+    "source": "src/core/badge-catalog.js",
+    "line": 298,
+    "function": "injectNotifCSS"
+  },
+  {
+    "source": "src/core/badge-catalog.js",
+    "line": 373,
+    "function": "showBadgeNotification"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 46,
+    "function": "initClassroomMode"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 67,
+    "function": "saveClassroomState"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 77,
+    "function": "injectClassroomCSS"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 208,
+    "function": "buildClassroomSection"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 314,
+    "function": "createToggleRow"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 338,
+    "function": "getClassroomState"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 342,
+    "function": "getPaceMultiplier"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 18,
+    "function": "runSchemaValidation"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 84,
+    "function": "detectAvailableUnits"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 177,
+    "function": "setActiveUnit"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 494,
+    "function": "_backfillFunctionData"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 533,
+    "function": "hideLoading"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 543,
+    "function": "getActiveCurriculum"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 547,
+    "function": "getCurrentUnitId"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 551,
+    "function": "getMissingKeys"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 555,
+    "function": "mergeMissingKeys"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 562,
+    "function": "getUnit"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 569,
+    "function": "getUnitLessonIds"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 573,
+    "function": "getCurrentLesson"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 578,
+    "function": "getVocab"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 582,
+    "function": "getAudioEntry"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 599,
+    "function": "getMission"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 607,
+    "function": "getDialogues"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 616,
+    "function": "getDialogue"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 624,
+    "function": "getContrastiveTurns"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 633,
+    "function": "getContrastiveTurnsForLesson"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 642,
+    "function": "getGrammarFocus"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 652,
+    "function": "getMissionStageForLesson"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 686,
+    "function": "getUnitDisplayName"
+  },
+  {
+    "source": "src/core/curriculum-loader.js",
+    "line": 703,
+    "function": "getFriendlyLessonName"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 28,
+    "function": "normalizeText"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 42,
+    "function": "compareAnswers"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 51,
+    "function": "fuzzyCompare"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 72,
+    "function": "levenshteinDistance"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 110,
+    "function": "detectCommonErrors"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 162,
+    "function": "evaluateTextAnswer"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 196,
+    "function": "evaluateMultipleChoice"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 211,
+    "function": "evaluateReorder"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 230,
+    "function": "evaluateGapFill"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 259,
+    "function": "evaluateMasterOutput"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 309,
+    "function": "shuffle"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 321,
+    "function": "pickRandom"
+  },
+  {
+    "source": "src/core/helpers.js",
+    "line": 329,
+    "function": "pickOne"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 49,
+    "function": "getCurrentLessonIdInternal"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 50,
+    "function": "getCurrentStateInternal"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 62,
+    "function": "initNavigation"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 82,
+    "function": "injectModernWrapper"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 150,
+    "function": "setState"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 177,
+    "function": "transitionToTile"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 205,
+    "function": "setCurrentLesson"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 226,
+    "function": "getCurrentState"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 230,
+    "function": "getCurrentLessonId"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 242,
+    "function": "flushRender"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 247,
+    "function": "doRender"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 345,
+    "function": "render"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 355,
+    "function": "renderIntegrationLesson"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 383,
+    "function": "getTileContainer"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 387,
+    "function": "clearTileContainer"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 410,
+    "function": "createProgressBar"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 468,
+    "function": "createBackButton"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 493,
+    "function": "updateDebug"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 502,
+    "function": "resetSessionScore"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 506,
+    "function": "awardPoints"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 511,
+    "function": "addMaxScore"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 516,
+    "function": "getSessionScore"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 528,
+    "function": "markLessonCompleted"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 532,
+    "function": "markUnitCompleted"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 536,
+    "function": "isLessonCompleted"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 540,
+    "function": "isUnitCompleted"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 544,
+    "function": "getCompletedLessons"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 548,
+    "function": "getCompletedUnits"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 556,
+    "function": "setLastMasterPassed"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 557,
+    "function": "getLastMasterPassed"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 54,
+    "function": "initTeacherMode"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 149,
+    "function": "toggleTeacherMode"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 153,
+    "function": "setTeacherMode"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 186,
+    "function": "getTeacherMode"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 190,
+    "function": "getDevBypassGates"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 194,
+    "function": "setDevBypassGates"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 219,
+    "function": "goToTile"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 255,
+    "function": "goToLesson"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 287,
+    "function": "goToUnit"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 325,
+    "function": "showUnits"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 338,
+    "function": "showLessons"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 350,
+    "function": "showTiles"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 361,
+    "function": "updateTeacherPanelUI"
+  },
+  {
+    "source": "src/core/ui-builders.js",
+    "line": 38,
+    "function": "buildUnitSelectorUI"
+  },
+  {
+    "source": "src/core/ui-builders.js",
+    "line": 100,
+    "function": "getUnitDisplayTopic"
+  },
+  {
+    "source": "src/core/ui-builders.js",
+    "line": 121,
+    "function": "buildLessonSelectorUI"
+  },
+  {
+    "source": "src/core/ui-builders.js",
+    "line": 191,
+    "function": "createButton"
+  },
+  {
+    "source": "src/core/uz-instructions.js",
+    "line": 44,
+    "function": "getInstructionForTile"
+  },
+  {
+    "source": "src/core/uz-instructions.js",
+    "line": 69,
+    "function": "getAllInstructions"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 36,
+    "function": "resetSessionScore"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 47,
+    "function": "awardPoints"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 65,
+    "function": "addMaxScore"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 75,
+    "function": "getSessionScore"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 83,
+    "function": "getMaxScore"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 91,
+    "function": "getScorePercentage"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 99,
+    "function": "getTileScores"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 110,
+    "function": "updateScoreDisplay"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 135,
+    "function": "showPointsAnimation"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 165,
+    "function": "saveScoreToHistory"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 202,
+    "function": "getScoreHistory"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 212,
+    "function": "getBestScore"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 226,
+    "function": "getAverageScore"
+  },
+  {
+    "source": "src/features/scoring.js",
+    "line": 239,
+    "function": "getImprovementTrend"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 39,
+    "function": "handleTouchStart"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 53,
+    "function": "handleTouchMove"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 72,
+    "function": "handleTouchEnd"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 97,
+    "function": "handleTouchCancel"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 110,
+    "function": "isScrollableElement"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 142,
+    "function": "isTouchActive"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 151,
+    "function": "getTouchDistance"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 163,
+    "function": "isValidTap"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 178,
+    "function": "initTouchHandler"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 197,
+    "function": "destroyTouchHandler"
+  },
+  {
+    "source": "src/features/touch-handler.js",
+    "line": 217,
+    "function": "setupTouchOptimizations"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 32,
+    "function": "restructureLayout"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 129,
+    "function": "buildSidebarNavigation"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 235,
+    "function": "getUnitIcon"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 244,
+    "function": "createProgressRing"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 261,
+    "function": "calculateUnitProgress"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 272,
+    "function": "createLessonDrawer"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 340,
+    "function": "getSelectorButtons"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 346,
+    "function": "isUnitUnlocked"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 359,
+    "function": "enhanceProgressBar"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 407,
+    "function": "enhanceTopBar"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 461,
+    "function": "getScoreFromDom"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 471,
+    "function": "wrapInstructionText"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 514,
+    "function": "enhanceButtons"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 591,
+    "function": "addContentTransitions"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 608,
+    "function": "addStepMetadata"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 650,
+    "function": "initUIRedesign"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 704,
+    "function": "wireBottomNav"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 735,
+    "function": "observeContentChanges"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 743,
+    "function": "runEnhancements"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 54,
+    "function": "renderVocabModal"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 150,
+    "function": "attemptAdvance"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 170,
+    "function": "markStageComplete"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 180,
+    "function": "showGateMessage"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 190,
+    "function": "renderStagedModalContent"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 255,
+    "function": "goToNextStage"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 261,
+    "function": "goToPrevStage"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 267,
+    "function": "renderCurrentStage"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 331,
+    "function": "renderStageContent"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 377,
+    "function": "replaceModalWithDialogueView"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 396,
+    "function": "closeVocabModal"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 425,
+    "function": "markVocabComplete"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 445,
+    "function": "completeAndCloseCard"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 479,
+    "function": "renderMicroReview"
+  },
+  {
+    "source": "src/features/vocab-card-renderer.js",
+    "line": 535,
+    "function": "startSessionForLine"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 29,
+    "function": "loadProgress"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 44,
+    "function": "saveProgress"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 56,
+    "function": "markCompleted"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 73,
+    "function": "resetSessionCount"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 83,
+    "function": "isCompleted"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 92,
+    "function": "getCompletedCount"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 107,
+    "function": "isLessonComplete"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 117,
+    "function": "getCompletedCards"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 130,
+    "function": "findCard"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 172,
+    "function": "setSlideIndex"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 175,
+    "function": "setCurrentCard"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 178,
+    "function": "setExerciseCompleted"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 189,
+    "function": "triggerBubbleUnlock"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 218,
+    "function": "getUnlockedBubbles"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 232,
+    "function": "isBubbleUnlocked"
+  },
+  {
+    "source": "src/features/vocab-exercises.js",
+    "line": 31,
+    "function": "renderScratchSentence"
+  },
+  {
+    "source": "src/features/vocab-exercises.js",
+    "line": 55,
+    "function": "renderTrapExercise"
+  },
+  {
+    "source": "src/features/vocab-exercises.js",
+    "line": 105,
+    "function": "renderScratchExercise"
+  },
+  {
+    "source": "src/features/vocab-slide-adapters.js",
+    "line": 45,
+    "function": "adapt4ActFormat"
+  },
+  {
+    "source": "src/features/vocab-stages/discovery.js",
+    "line": 10,
+    "function": "renderDiscoveryStage"
+  },
+  {
+    "source": "src/features/vocab-stages/discovery.js",
+    "line": 103,
+    "function": "renderGrammarDiscovery"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 11,
+    "function": "renderPracticeStage"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 54,
+    "function": "renderDrillItem"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 78,
+    "function": "renderDrillWordBank"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 136,
+    "function": "updateAnswerSlots"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 183,
+    "function": "renderDrillMCQ"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 265,
+    "function": "advanceAfterDelay"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 287,
+    "function": "renderAnchorReference"
+  },
+  {
+    "source": "src/features/vocab-stages/drill.js",
+    "line": 307,
+    "function": "pickDistractorWords"
+  },
+  {
+    "source": "src/features/vocab-stages/exercise.js",
+    "line": 12,
+    "function": "renderExerciseStage"
+  },
+  {
+    "source": "src/features/vocab-stages/exercise.js",
+    "line": 56,
+    "function": "renderFunctionSortExercise"
+  },
+  {
+    "source": "src/features/vocab-stages/exercise.js",
+    "line": 126,
+    "function": "renderChunkJumbleExercise"
+  },
+  {
+    "source": "src/features/vocab-stages/exercise.js",
+    "line": 176,
+    "function": "updateJumbleAnswer"
+  },
+  {
+    "source": "src/features/vocab-stages/personalization.js",
+    "line": 11,
+    "function": "renderPersonalizationStage"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 11,
+    "function": "renderPresentationStage"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 64,
+    "function": "renderGrammarTable"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 124,
+    "function": "renderDialogueViewer"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 170,
+    "function": "getDialogueForCard"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 182,
+    "function": "highlightTargetWord"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 189,
+    "function": "renderDialogueTakeoverView"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 236,
+    "function": "renderAudioButton"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 274,
+    "function": "renderHybridAnswer"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 278,
+    "function": "renderSyntaxScaffold"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 309,
+    "function": "animatePolarityQuestion"
+  },
+  {
+    "source": "src/features/vocab-stages/presentation.js",
+    "line": 325,
+    "function": "type"
+  },
+  {
+    "source": "src/features/vocab-stages/production.js",
+    "line": 14,
+    "function": "renderProductionStage"
+  },
+  {
+    "source": "src/features/vocab-stages/production.js",
+    "line": 109,
+    "function": "updateDropzone"
+  },
+  {
+    "source": "src/features/vocab-stages/production.js",
+    "line": 200,
+    "function": "showTrapMCQ"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 61,
+    "function": "mapPosToCategory"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 100,
+    "function": "heuristicCategory"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 145,
+    "function": "buildPosLookupFromLesson"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 171,
+    "function": "getCategoryForWord"
+  },
+  {
+    "source": "src/games/pos-speed-game.js",
+    "line": 632,
+    "function": "openPOSSpeedGameModal"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 67,
+    "function": "getLocale"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 75,
+    "function": "getAvailableLocales"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 86,
+    "function": "getDirection"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 97,
+    "function": "getLocaleCoverage"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 118,
+    "function": "interpolate"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 139,
+    "function": "t"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 163,
+    "function": "uz"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 173,
+    "function": "en"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 189,
+    "function": "uzEl"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 204,
+    "function": "uzify"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 218,
+    "function": "uzBtn"
+  },
+  {
+    "source": "src/i18n/index.js",
+    "line": 247,
+    "function": "randomPraise"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 138,
+    "function": "subscribe"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 149,
+    "function": "notify"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 167,
+    "function": "setTile"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 182,
+    "function": "setLesson"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 204,
+    "function": "setUnit"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 215,
+    "function": "resetIntegrationState"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 226,
+    "function": "getIntegrationState"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 234,
+    "function": "setIntegrationState"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 249,
+    "function": "setGate"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 263,
+    "function": "getGate"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 271,
+    "function": "completeVocab"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 281,
+    "function": "isVocabComplete"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 289,
+    "function": "markPOSGameShown"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 299,
+    "function": "isPOSGameShown"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 307,
+    "function": "completeLesson"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 321,
+    "function": "completeUnit"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 332,
+    "function": "awardPoints"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 350,
+    "function": "addMaxScore"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 359,
+    "function": "resetSessionScore"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 372,
+    "function": "toggleTeacherMode"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 388,
+    "function": "toggleDevBypass"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 408,
+    "function": "setLanguageDisplay"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 426,
+    "function": "getLanguageDisplay"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 434,
+    "function": "toggleActivityCards"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 444,
+    "function": "shouldShowActivityCards"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 465,
+    "function": "awardXP"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 508,
+    "function": "getXPProgress"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 526,
+    "function": "updateStreak"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 559,
+    "function": "awardBadge"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 575,
+    "function": "hasBadge"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 583,
+    "function": "setCurriculum"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 599,
+    "function": "cacheVocabData"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 608,
+    "function": "getCachedVocab"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 620,
+    "function": "persistState"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 658,
+    "function": "hydrateState"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 699,
+    "function": "resetState"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 742,
+    "function": "getNavigation"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 750,
+    "function": "getSession"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 758,
+    "function": "getCurrentTile"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 766,
+    "function": "getCurrentLessonId"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 774,
+    "function": "getCurrentUnitId"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 782,
+    "function": "getAvailableUnits"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 790,
+    "function": "setAvailableUnits"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 800,
+    "function": "isTeacherMode"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 808,
+    "function": "getScorePercentage"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 822,
+    "function": "addMistake"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 834,
+    "function": "getMistakes"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 842,
+    "function": "getStreak"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 850,
+    "function": "getXP"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 858,
+    "function": "getLevel"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 866,
+    "function": "getCurriculum"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 874,
+    "function": "getCompletedLessons"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 882,
+    "function": "getCompletedVocab"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 902,
+    "function": "isFeatureUnlocked"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 913,
+    "function": "unlockFeature"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 927,
+    "function": "getUnlockedFeatures"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 938,
+    "function": "checkFeatureUnlocks"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 971,
+    "function": "recordPracticeDay"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 990,
+    "function": "getPracticeDaysThisWeek"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 1005,
+    "function": "incrementStagesCompleted"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 1015,
+    "function": "getStagesCompleted"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 1024,
+    "function": "getSessionPercentage"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 15,
+    "function": "mount"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 37,
+    "function": "unmount"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 45,
+    "function": "render"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 89,
+    "function": "renderIntro"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 117,
+    "function": "renderRecall"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 200,
+    "function": "renderChallenge"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 285,
+    "function": "renderAnchor"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 322,
+    "function": "renderDone"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 24,
+    "function": "render"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 33,
+    "function": "getCurrentUnitId"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 40,
+    "function": "getDialogueAudioPlayer"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 47,
+    "function": "translateToNaturalUzbek"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 62,
+    "function": "highlightGrammarTokens"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 97,
+    "function": "renderDialogueTile"
+  },
+  {
+    "source": "src/tiles/dialogue-practice-tile.js",
+    "line": 241,
+    "function": "renderDialogueUzbekTile"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 51,
+    "function": "getMasteryState"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 57,
+    "function": "setLineMastered"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 64,
+    "function": "isLineMastered"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 75,
+    "function": "getVanishMode"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 79,
+    "function": "setVanishMode"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 87,
+    "function": "injectDialogueCSS"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 101,
+    "function": "applyGrammarFlood"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 148,
+    "function": "renderContrastiveTurns"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 195,
+    "function": "showDiscoveryPopup"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 214,
+    "function": "setActiveStep"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 231,
+    "function": "renderStep1"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 276,
+    "function": "renderStep2"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 380,
+    "function": "renderStep3"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 422,
+    "function": "finishPopup"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 482,
+    "function": "renderHighlightText"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 510,
+    "function": "renderLessonDialogueTile"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 660,
+    "function": "updateDialogueMode"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 679,
+    "function": "playDialogueAudio"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 719,
+    "function": "updateLanguageDisplay"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1235,
+    "function": "getOrCreateChunkTooltip"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1647,
+    "function": "pickG2FocusWord"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1692,
+    "function": "buildG2GapSentence"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1702,
+    "function": "pickG2Distractors"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1750,
+    "function": "injectG2CSS"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1756,
+    "function": "startThinkingPressure"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1987,
+    "function": "computeFuzzySimilarity"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2012,
+    "function": "injectG4CSS"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2028,
+    "function": "injectRepracticeCSS"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2047,
+    "function": "renderDialogueRepractice"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2071,
+    "function": "renderStage"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2351,
+    "function": "_autoGenerateComprehensionCheck"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 49,
+    "function": "renderDoneTile"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 559,
+    "function": "completeReview"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 580,
+    "function": "showWrongFeedback"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 754,
+    "function": "_pickReviewItem"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 811,
+    "function": "renderBonusChallenge"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 897,
+    "function": "_renderNavigationButtons"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 962,
+    "function": "_renderRetryFlow"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 983,
+    "function": "updateProgress"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 989,
+    "function": "showNextRetry"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 81,
+    "function": "mount"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 101,
+    "function": "unmount"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 112,
+    "function": "render"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 167,
+    "function": "buildStepIndicator"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 193,
+    "function": "showExitConfirmation"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 219,
+    "function": "renderIntro"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 268,
+    "function": "renderExamples"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 306,
+    "function": "highlightTarget"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 321,
+    "function": "renderMCQ"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 420,
+    "function": "renderBubbleArrange"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 576,
+    "function": "renderFreeType"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 685,
+    "function": "renderDone"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 721,
+    "function": "getTimelineVisual"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 794,
+    "function": "shuffleWithDistance"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 807,
+    "function": "playFeedbackSound"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 35,
+    "function": "tOrNull"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 43,
+    "function": "svgRing"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 61,
+    "function": "getLocalStreak"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 65,
+    "function": "getLocalXP"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 69,
+    "function": "getLocalLevel"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 73,
+    "function": "getMasteryPercent"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 82,
+    "function": "getLocalCompletedLessons"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 86,
+    "function": "getLocalUnitId"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 90,
+    "function": "getLocalLessonId"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 96,
+    "function": "getLocalCurriculum"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 100,
+    "function": "getUnitLessons"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 108,
+    "function": "isLessonUnlocked"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 135,
+    "function": "getUnitMeta"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 143,
+    "function": "getLessonLabel"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 156,
+    "function": "startLesson"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 180,
+    "function": "renderCanDoChecklist"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 204,
+    "function": "renderHomeDashboard"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 335,
+    "function": "unmountHomeDashboard"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 353,
+    "function": "renderPathwayNodes"
+  },
+  {
+    "source": "src/tiles/intro-tile.js",
+    "line": 31,
+    "function": "getWarmUpItems"
+  },
+  {
+    "source": "src/tiles/intro-tile.js",
+    "line": 101,
+    "function": "renderIntroTile"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 38,
+    "function": "getRecallItems"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 97,
+    "function": "_routeFromQuickRecall"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 121,
+    "function": "renderQuickRecallTile"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 195,
+    "function": "evaluate"
+  },
+  {
+    "source": "src/tiles/tile-registry.js",
+    "line": 37,
+    "function": "registerTile"
+  },
+  {
+    "source": "src/tiles/tile-registry.js",
+    "line": 50,
+    "function": "registerSimpleTile"
+  },
+  {
+    "source": "src/tiles/tile-registry.js",
+    "line": 70,
+    "function": "mountTile"
+  },
+  {
+    "source": "src/tiles/tile-registry.js",
+    "line": 103,
+    "function": "unmountActive"
+  },
+  {
+    "source": "src/tiles/tile-registry.js",
+    "line": 118,
+    "function": "getActiveTile"
+  },
+  {
+    "source": "src/tiles/tile-registry.js",
+    "line": 127,
+    "function": "hasTile"
+  },
+  {
+    "source": "src/tiles/tile-registry.js",
+    "line": 135,
+    "function": "getRegisteredTiles"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 41,
+    "function": "getTileContainer"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 48,
+    "function": "clearTileContainer"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 59,
+    "function": "createTileTitle"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 71,
+    "function": "appendChildren"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 87,
+    "function": "resolveUIData"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 96,
+    "function": "mergeMissingKeys"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 108,
+    "function": "getCurrentLessonId"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 122,
+    "function": "createButton"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 141,
+    "function": "getVocabForLesson"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 165,
+    "function": "awardPoints"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 174,
+    "function": "awardXP"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 184,
+    "function": "addMaxScore"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 199,
+    "function": "getStates"
+  },
+  {
+    "source": "src/tiles/tile-utils.js",
+    "line": 214,
+    "function": "getCurrentUnitId"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 52,
+    "function": "getActualLessonVocabIds"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 85,
+    "function": "findDuplicates"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 96,
+    "function": "compareIdSets"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 104,
+    "function": "auditVocabTileSources"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 148,
+    "function": "renderVocabTile"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 307,
+    "function": "cleanupModals"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 329,
+    "function": "createSectionHeader"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 349,
+    "function": "highlightTargetInBubble"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 356,
+    "function": "createDialogueBubble"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 412,
+    "function": "createCompletedChip"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 430,
+    "function": "createVocabCard"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 511,
+    "function": "setupCardInteraction"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 583,
+    "function": "addSRSBadge"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 615,
+    "function": "createVocabNextButton"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 665,
+    "function": "handleIncompleteVocab"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 706,
+    "function": "setupRefreshHook"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 742,
+    "function": "getUnlockedBubblesSet"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 762,
+    "function": "getCardsForLineByText"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 792,
+    "function": "getCardsForLine"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 807,
+    "function": "renderSandwichDialogueTile"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 1011,
+    "function": "renderDialogueFirstSection"
+  },
+  {
+    "source": "src/utils/array.js",
+    "line": 21,
+    "function": "shuffleArray"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 37,
+    "function": "getAudioContext"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 63,
+    "function": "playSound"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 94,
+    "function": "playCorrectSound"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 101,
+    "function": "playWrongSound"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 108,
+    "function": "playCompleteSound"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 115,
+    "function": "playClickSound"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 122,
+    "function": "playStreak3Sound"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 129,
+    "function": "playStreak6Sound"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 137,
+    "function": "initAudio"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 150,
+    "function": "isSpeechAvailable"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 164,
+    "function": "speak"
+  },
+  {
+    "source": "src/utils/audio.js",
+    "line": 189,
+    "function": "stopSpeech"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 16,
+    "function": "getElementById"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 27,
+    "function": "createElement"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 64,
+    "function": "createFragment"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 78,
+    "function": "clearElement"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 90,
+    "function": "addClass"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 100,
+    "function": "removeClass"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 112,
+    "function": "toggleClass"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 123,
+    "function": "hasClass"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 133,
+    "function": "showElement"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 142,
+    "function": "hideElement"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 153,
+    "function": "$"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 163,
+    "function": "$$"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 172,
+    "function": "setStyles"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 185,
+    "function": "getStyle"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 195,
+    "function": "scrollIntoView"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 205,
+    "function": "isInViewport"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 224,
+    "function": "on"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 239,
+    "function": "delegate"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 257,
+    "function": "ready"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 277,
+    "function": "escapeHtml"
+  },
+  {
+    "source": "src/utils/dom.js",
+    "line": 289,
+    "function": "escapeRegex"
+  },
+  {
+    "source": "src/utils/fuzzy.js",
+    "line": 65,
+    "function": "expandContractions"
+  },
+  {
+    "source": "src/utils/fuzzy.js",
+    "line": 86,
+    "function": "fuzzyMatch"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 25,
+    "function": "getMasteredKeys"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 38,
+    "function": "markAsMastered"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 56,
+    "function": "isMastered"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 76,
+    "function": "getChunkDisplayMode"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 98,
+    "function": "getDisplayClasses"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 119,
+    "function": "renderChunk"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 227,
+    "function": "injectLanguageDisplayCSS"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 33,
+    "function": "getCurrentLanguage"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 41,
+    "function": "hasLanguageSelection"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 49,
+    "function": "setLanguage"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 63,
+    "function": "applyLanguageDirection"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 84,
+    "function": "getText"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 126,
+    "function": "getTranslation"
+  },
+  {
+    "source": "src/utils/mirror-toggle.js",
+    "line": 57,
+    "function": "buildMirrorHtml"
+  },
+  {
+    "source": "src/utils/mirror-toggle.js",
+    "line": 120,
+    "function": "createTextLayers"
+  },
+  {
+    "source": "src/utils/mirror-toggle.js",
+    "line": 159,
+    "function": "createLineMirrorToggle"
+  },
+  {
+    "source": "src/utils/mirror-toggle.js",
+    "line": 202,
+    "function": "setLayerVisibility"
+  },
+  {
+    "source": "src/utils/mirror-toggle.js",
+    "line": 224,
+    "function": "createGlobalMirrorToggle"
+  },
+  {
+    "source": "src/utils/schema-validator.js",
+    "line": 44,
+    "function": "validateUnitData"
+  },
+  {
+    "source": "src/utils/schema-validator.js",
+    "line": 149,
+    "function": "validateSlides"
+  },
+  {
+    "source": "src/utils/schema-validator.js",
+    "line": 221,
+    "function": "finish"
+  },
+  {
+    "source": "src/utils/schema-validator.js",
+    "line": 251,
+    "function": "shouldValidate"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 21,
+    "function": "isLocalStorageAvailable"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 36,
+    "function": "isSessionStorageAvailable"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 57,
+    "function": "getLocal"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 74,
+    "function": "setLocal"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 89,
+    "function": "removeLocal"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 109,
+    "function": "getSession"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 126,
+    "function": "setSession"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 141,
+    "function": "removeSession"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 159,
+    "function": "loadCompletedLessons"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 169,
+    "function": "saveCompletedLessons"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 177,
+    "function": "loadCompletedUnits"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 187,
+    "function": "saveCompletedUnits"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 195,
+    "function": "loadUsageTracker"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 204,
+    "function": "saveUsageTracker"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 213,
+    "function": "loadScoreHistory"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 224,
+    "function": "saveScoreHistory"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 236,
+    "function": "addScoreToHistory"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 253,
+    "function": "isPOSGameShown"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 263,
+    "function": "setPOSGameShown"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 272,
+    "function": "loadVocabCompletion"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 281,
+    "function": "saveVocabCompletion"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 290,
+    "function": "markVocabCompleted"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 301,
+    "function": "isVocabCompleted"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 310,
+    "function": "clearVocabCompletion"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 322,
+    "function": "loadUnlockedFeatures"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 332,
+    "function": "saveUnlockedFeatures"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 344,
+    "function": "loadPracticeDays"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 354,
+    "function": "savePracticeDays"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 366,
+    "function": "loadGameState"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 375,
+    "function": "saveGameState"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 383,
+    "function": "clearAllGameData"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 17,
+    "function": "debounce"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 35,
+    "function": "throttle"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 61,
+    "function": "sleep"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 69,
+    "function": "nextFrame"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 78,
+    "function": "whenIdle"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 97,
+    "function": "retry"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 123,
+    "function": "withTimeout"
+  },
+  {
+    "source": "src/utils/timing.js",
+    "line": 138,
+    "function": "createInterval"
+  }
+]

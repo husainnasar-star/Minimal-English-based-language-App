@@ -1,0 +1,824 @@
+kind,entityId,detail,source
+missing_optional_bridge,U00,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u00_4act.js
+missing_optional_grammar_tool,U00,No authored grammar tool; skip until authored.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+empty_dialogue_targets,U00_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u00_4act.js
+legacy_renderer_mismatch,V_U00_L01_hello:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u00_4act.js
+empty_drill,V_U00_L01_hello:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u00_4act.js
+legacy_renderer_mismatch,V_U00_L01_good_morning:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u00_4act.js
+empty_drill,V_U00_L01_good_morning:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u00_4act.js
+legacy_renderer_mismatch,V_U00_L01_yes:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u00_4act.js
+empty_drill,V_U00_L01_yes:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u00_4act.js
+legacy_renderer_mismatch,V_U00_L01_no:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u00_4act.js
+empty_drill,V_U00_L01_no:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u00_4act.js
+legacy_renderer_mismatch,V_U00_L01_goodbye:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u00_4act.js
+empty_drill,V_U00_L01_goodbye:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u00_4act.js
+legacy_renderer_mismatch,V_U00_L01_good_evening:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u00_4act.js
+empty_drill,V_U00_L01_good_evening:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u00_4act.js
+unresolved_mission_pressure_id,U00,U00_L01_D01_1,src/data/vocab_cards_u00_4act.js
+unresolved_mission_pressure_id,U00,U00_L01_D01_1,src/data/vocab_cards_u00_4act.js
+unresolved_mission_pressure_id,U00,U00_L01_D01_1,src/data/vocab_cards_u00_4act.js
+unresolved_mastery_dialogue,U00,U00_L01_D01_1,src/data/vocab_cards_u00_4act.js
+missing_optional_bridge,U01,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u01_4act.js
+missing_optional_grammar_tool,U01,No authored grammar tool; skip until authored.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+empty_dialogue_targets,U01_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L01_my_name_is:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L01_my_name_is:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L01_i_am:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L01_i_am:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L01_a_student:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L01_a_student:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L01_i_am_a_student:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L01_i_am_a_student:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L02_nice_to_meet_you:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L02_nice_to_meet_you:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L02_you_are:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L02_you_are:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L02_a_teacher:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L02_a_teacher:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L02_he_is:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L02_he_is:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L02_she_is:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L02_she_is:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L02_your:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L02_your:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L03_we_are:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L03_we_are:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L03_they_are:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L03_they_are:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L03_his_father:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L03_his_father:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L03_her_mother:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L03_her_mother:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L03_my_brother:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L03_my_brother:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+legacy_renderer_mismatch,V_U01_L03_my_sister:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_4act.js
+empty_drill,V_U01_L03_my_sister:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_4act.js
+unresolved_mission_pressure_id,U01,U01_L01_D01_1,src/data/vocab_cards_u01_4act.js
+unresolved_mission_pressure_id,U01,U01_L01_D01_1,src/data/vocab_cards_u01_4act.js
+unresolved_mission_pressure_id,U01,U01_L01_D01_1,src/data/vocab_cards_u01_4act.js
+unresolved_mastery_dialogue,U01,U01_L01_D01_1,src/data/vocab_cards_u01_4act.js
+missing_optional_bridge,U01_PLUS,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u01_plus_4act.js
+missing_optional_grammar_tool,U01_PLUS,No authored grammar tool; skip until authored.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+empty_dialogue_targets,U01_PLUS_L03_D01:line:8,Review generation cannot rely on this target array.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L01_i_have:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L01_i_have:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L01_he_has:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L01_he_has:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L01_a_book:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L01_a_book:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L01_a_bag:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L01_a_bag:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L01_a_car:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L01_a_car:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L01_a_house:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L01_a_house:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L02_i_don_t_have:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L02_i_don_t_have:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L02_he_doesn_t_have:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L02_he_doesn_t_have:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L02_a_pen:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L02_a_pen:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L02_a_phone:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L02_a_phone:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L02_a_computer:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L02_a_computer:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L02_a_dog:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L02_a_dog:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L03_do_you_have:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L03_do_you_have:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L03_does_she_have:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L03_does_she_have:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L03_yes_i_do:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L03_yes_i_do:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L03_no_i_don_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L03_no_i_don_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L03_a_cat:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L03_a_cat:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+legacy_renderer_mismatch,V_U01_PLUS_L03_a_pet:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u01_plus_4act.js
+empty_drill,V_U01_PLUS_L03_a_pet:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u01_plus_4act.js
+unresolved_mission_pressure_id,U01_PLUS,U01_PLUS_L01_D01_1,src/data/vocab_cards_u01_plus_4act.js
+unresolved_mission_pressure_id,U01_PLUS,U01_PLUS_L01_D01_1,src/data/vocab_cards_u01_plus_4act.js
+unresolved_mission_pressure_id,U01_PLUS,U01_PLUS_L01_D01_1,src/data/vocab_cards_u01_plus_4act.js
+unresolved_mastery_dialogue,U01_PLUS,U01_PLUS_L01_D01_1,src/data/vocab_cards_u01_plus_4act.js
+missing_optional_bridge,U02,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u02_4act.js
+missing_optional_grammar_tool,U02,No authored grammar tool; skip until authored.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+empty_dialogue_targets,U02_L04_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L01_i_wake_up:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L01_i_wake_up:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L01_i_get_dressed:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L01_i_get_dressed:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L01_i_have_breakfast:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L01_i_have_breakfast:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L01_i_leave_the_house:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L01_i_leave_the_house:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L01_in_the_morning:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L01_in_the_morning:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L01_at_seven:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L01_at_seven:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L02_i_am_working:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L02_i_am_working:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L02_i_am_studying:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L02_i_am_studying:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L02_i_am_watching_tv:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L02_i_am_watching_tv:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L02_i_am_reading:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L02_i_am_reading:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L02_now:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L02_now:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L02_at_school:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L02_at_school:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L03_always:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L03_always:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L03_usually:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L03_usually:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L03_sometimes:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L03_sometimes:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L03_never:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L03_never:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L03_play_sports:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L03_play_sports:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L03_every_day:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L03_every_day:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L04_i_don_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L04_i_don_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L04_he_doesn_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L04_he_doesn_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L04_do_you:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L04_do_you:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L04_does_she:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L04_does_she:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L04_go_to_sleep:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L04_go_to_sleep:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+legacy_renderer_mismatch,V_U02_L04_early:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u02_4act.js
+empty_drill,V_U02_L04_early:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u02_4act.js
+unresolved_mission_pressure_id,U02,U02_L01_D01_1,src/data/vocab_cards_u02_4act.js
+unresolved_mission_pressure_id,U02,U02_L01_D01_1,src/data/vocab_cards_u02_4act.js
+unresolved_mission_pressure_id,U02,U02_L01_D01_1,src/data/vocab_cards_u02_4act.js
+unresolved_mastery_dialogue,U02,U02_L01_D01_1,src/data/vocab_cards_u02_4act.js
+missing_optional_bridge,U03,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u03_4act.js
+missing_optional_grammar_tool,U03,No authored grammar tool; skip until authored.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+empty_dialogue_targets,U03_L04_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L01_i_like_pizza:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L01_i_like_pizza:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L01_i_love_chocolate:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L01_i_love_chocolate:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L01_i_hate:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L01_i_hate:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L01_pizza:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L01_pizza:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L01_chocolate:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L01_chocolate:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L01_delicious:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L01_delicious:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L02_i_like_reading:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L02_i_like_reading:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L02_playing:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L02_playing:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L02_watching:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L02_watching:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L02_swimming:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L02_swimming:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L02_studying:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L02_studying:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L02_cooking:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L02_cooking:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L03_do_you_like:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L03_do_you_like:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L03_what_do_you_like:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L03_what_do_you_like:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L03_does_she_like:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L03_does_she_like:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L03_what_does_he_like:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L03_what_does_he_like:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L03_yes_i_do:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L03_yes_i_do:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L03_no_i_don_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L03_no_i_don_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L04_friendly_people:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L04_friendly_people:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L04_kind_teachers:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L04_kind_teachers:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L04_funny_movies:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L04_funny_movies:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L04_smart_students:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L04_smart_students:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L04_quiet_places:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L04_quiet_places:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+legacy_renderer_mismatch,V_U03_L04_helpful_friends:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u03_4act.js
+empty_drill,V_U03_L04_helpful_friends:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u03_4act.js
+unresolved_mission_pressure_id,U03,U03_L01_D01_1,src/data/vocab_cards_u03_4act.js
+unresolved_mission_pressure_id,U03,U03_L01_D01_1,src/data/vocab_cards_u03_4act.js
+unresolved_mission_pressure_id,U03,U03_L01_D01_1,src/data/vocab_cards_u03_4act.js
+unresolved_mastery_dialogue,U03,U03_L01_D01_1,src/data/vocab_cards_u03_4act.js
+missing_optional_bridge,U04,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u04_4act.js
+missing_optional_grammar_tool,U04,No authored grammar tool; skip until authored.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L04_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+empty_dialogue_targets,U04_L05_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L01_i_was_happy:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L01_i_was_happy:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L01_she_was_tired:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L01_she_was_tired:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L01_we_were_excited:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L01_we_were_excited:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L01_he_wasn_t_nervous:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L01_he_wasn_t_nervous:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L01_they_weren_t_sad:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L01_they_weren_t_sad:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L01_yesterday:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L01_yesterday:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L02_i_was_at_the_museum:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L02_i_was_at_the_museum:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L02_she_was_at_the_party:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L02_she_was_at_the_party:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L02_we_were_at_the_beach:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L02_we_were_at_the_beach:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L02_they_were_at_the_park:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L02_they_were_at_the_park:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L02_yesterday_evening:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L02_yesterday_evening:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L02_last_week:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L02_last_week:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L03_all_morning:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L03_all_morning:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L03_all_day:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L03_all_day:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L03_all_evening:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L03_all_evening:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L03_last_night:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L03_last_night:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L03_last_week:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L03_last_week:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L03_yesterday_afternoon:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L03_yesterday_afternoon:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L04_wasn_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L04_wasn_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L04_weren_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L04_weren_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L04_was_he:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L04_was_he:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L04_were_you:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L04_were_you:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L04_yes_i_was:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L04_yes_i_was:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L04_no_i_wasn_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L04_no_i_wasn_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L05_i_was_angry:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L05_i_was_angry:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L05_i_was_upset:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L05_i_was_upset:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L05_i_was_worried:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L05_i_was_worried:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L05_i_was_surprised:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L05_i_was_surprised:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L05_because:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L05_because:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+legacy_renderer_mismatch,V_U04_L05_and:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u04_4act.js
+empty_drill,V_U04_L05_and:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u04_4act.js
+unresolved_mission_pressure_id,U04,U04_L01_D01_1,src/data/vocab_cards_u04_4act.js
+unresolved_mission_pressure_id,U04,U04_L01_D01_1,src/data/vocab_cards_u04_4act.js
+unresolved_mission_pressure_id,U04,U04_L01_D01_1,src/data/vocab_cards_u04_4act.js
+unresolved_mastery_dialogue,U04,U04_L01_D01_1,src/data/vocab_cards_u04_4act.js
+missing_optional_bridge,U05,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u05_4act.js
+missing_optional_grammar_tool,U05,No authored grammar tool; skip until authored.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+empty_dialogue_targets,U05_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L01_i_played_football:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L01_i_played_football:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L01_i_watched_tv:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L01_i_watched_tv:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L01_i_visited_the_museum:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L01_i_visited_the_museum:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L01_i_walked_home:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L01_i_walked_home:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L01_i_talked_to_my_friends:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L01_i_talked_to_my_friends:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L01_i_cleaned_my_room:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L01_i_cleaned_my_room:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L02_i_didn_t_play:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L02_i_didn_t_play:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L02_she_didn_t_visit:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L02_she_didn_t_visit:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L02_did_you_work:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L02_did_you_work:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L02_did_they_watch:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L02_did_they_watch:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L02_yes_i_did:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L02_yes_i_did:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+legacy_renderer_mismatch,V_U05_L02_no_i_didn_t:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u05_4act.js
+empty_drill,V_U05_L02_no_i_didn_t:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u05_4act.js
+unresolved_mission_pressure_id,U05,U05_L01_D01_1,src/data/vocab_cards_u05_4act.js
+unresolved_mission_pressure_id,U05,U05_L01_D01_1,src/data/vocab_cards_u05_4act.js
+unresolved_mission_pressure_id,U05,U05_L01_D01_1,src/data/vocab_cards_u05_4act.js
+unresolved_mastery_dialogue,U05,U05_L01_D01_1,src/data/vocab_cards_u05_4act.js
+missing_optional_bridge,U06,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u06_4act.js
+missing_optional_grammar_tool,U06,No authored grammar tool; skip until authored.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:8,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L01_D01:line:9,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+empty_dialogue_targets,U06_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L01_i_went:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L01_i_went:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L01_i_ate:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L01_i_ate:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L01_i_saw:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L01_i_saw:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L01_i_bought:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L01_i_bought:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L01_i_made:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L01_i_made:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L01_because:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L01_because:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L02_i_didn_t_go:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L02_i_didn_t_go:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L02_she_didn_t_eat:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L02_she_didn_t_eat:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L02_did_you_see:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L02_did_you_see:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L02_did_they_buy:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L02_did_they_buy:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L02_what_did_you_make:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L02_what_did_you_make:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+legacy_renderer_mismatch,V_U06_L02_where_did_he_go:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u06_4act.js
+empty_drill,V_U06_L02_where_did_he_go:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u06_4act.js
+unresolved_mission_pressure_id,U06,U06_L01_D01_1,src/data/vocab_cards_u06_4act.js
+unresolved_mission_pressure_id,U06,U06_L01_D01_1,src/data/vocab_cards_u06_4act.js
+unresolved_mission_pressure_id,U06,U06_L01_D01_1,src/data/vocab_cards_u06_4act.js
+unresolved_mastery_dialogue,U06,U06_L01_D01_1,src/data/vocab_cards_u06_4act.js
+missing_optional_bridge,U07,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u07_4act.js
+missing_optional_grammar_tool,U07,No authored grammar tool; skip until authored.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+empty_dialogue_targets,U07_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L01_i_went_to_the_beach:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L01_i_went_to_the_beach:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L01_i_took_photos:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L01_i_took_photos:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L01_i_bought_presents:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L01_i_bought_presents:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L01_we_did_water_sports:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L01_we_did_water_sports:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L01_we_rode_a_bike:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L01_we_rode_a_bike:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L01_we_stayed_at_a_hotel:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L01_we_stayed_at_a_hotel:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L02_two_days_ago:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L02_two_days_ago:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L02_a_week_ago:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L02_a_week_ago:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L02_last_summer:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L02_last_summer:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L02_i_came:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L02_i_came:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L02_i_lay:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L02_i_lay:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+legacy_renderer_mismatch,V_U07_L02_i_saw:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u07_4act.js
+empty_drill,V_U07_L02_i_saw:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u07_4act.js
+unresolved_mission_pressure_id,U07,U07_L01_D01_1,src/data/vocab_cards_u07_4act.js
+unresolved_mission_pressure_id,U07,U07_L01_D01_1,src/data/vocab_cards_u07_4act.js
+unresolved_mission_pressure_id,U07,U07_L01_D01_1,src/data/vocab_cards_u07_4act.js
+unresolved_mastery_dialogue,U07,U07_L01_D01_1,src/data/vocab_cards_u07_4act.js
+missing_optional_bridge,U08,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u08_4act.js
+missing_optional_grammar_tool,U08,No authored grammar tool; skip until authored.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+empty_dialogue_targets,U08_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L01_there_is_a_bed:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L01_there_is_a_bed:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L01_there_are_chairs:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L01_there_are_chairs:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L01_a_desk:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L01_a_desk:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L01_a_wardrobe:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L01_a_wardrobe:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L01_a_mirror:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L01_a_mirror:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L01_my_bedroom:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L01_my_bedroom:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L02_like_to_draw_pictures:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L02_like_to_draw_pictures:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L02_listen_to_music:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L02_listen_to_music:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L02_play_computer_games:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L02_play_computer_games:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L02_play_the_guitar:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L02_play_the_guitar:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L02_write_a_diary:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L02_write_a_diary:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L02_read_a_blog:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L02_read_a_blog:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L03_everyone_is_here:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L03_everyone_is_here:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L03_everything_is_tidy:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L03_everything_is_tidy:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L03_someone_is_at_the_door:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L03_someone_is_at_the_door:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L03_there_is_nothing_to_do:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L03_there_is_nothing_to_do:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L03_there_isn_t_anyone_here:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L03_there_isn_t_anyone_here:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+legacy_renderer_mismatch,V_U08_L03_i_don_t_have_anything:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u08_4act.js
+empty_drill,V_U08_L03_i_don_t_have_anything:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u08_4act.js
+unresolved_mission_pressure_id,U08,U08_L01_D01_1,src/data/vocab_cards_u08_4act.js
+unresolved_mission_pressure_id,U08,U08_L01_D01_1,src/data/vocab_cards_u08_4act.js
+unresolved_mission_pressure_id,U08,U08_L01_D01_1,src/data/vocab_cards_u08_4act.js
+unresolved_mastery_dialogue,U08,U08_L01_D01_1,src/data/vocab_cards_u08_4act.js
+missing_optional_bridge,U09,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u09_4act.js
+missing_optional_grammar_tool,U09,No authored grammar tool; skip until authored.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+empty_dialogue_targets,U09_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L01_this_is_my_shirt:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L01_this_is_my_shirt:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L01_these_are_his_shoes:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L01_these_are_his_shoes:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L01_your_jacket:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L01_your_jacket:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L01_her_scarf:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L01_her_scarf:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L01_our_socks:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L01_our_socks:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L01_their_pants:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L01_their_pants:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L02_the_boots_are_leather:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L02_the_boots_are_leather:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L02_my_shirt_is_cotton:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L02_my_shirt_is_cotton:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L02_the_jumper_is_wool:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L02_the_jumper_is_wool:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L02_this_is_mine:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L02_this_is_mine:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L02_these_are_yours:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L02_these_are_yours:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L02_that_is_hers:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L02_that_is_hers:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L03_whose_scarf_is_this:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L03_whose_scarf_is_this:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L03_it_is_mine:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L03_it_is_mine:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L03_is_this_yours:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L03_is_this_yours:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L03_it_is_hers:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L03_it_is_hers:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L03_these_are_ours:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L03_these_are_ours:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+legacy_renderer_mismatch,V_U09_L03_those_are_theirs:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u09_4act.js
+empty_drill,V_U09_L03_those_are_theirs:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u09_4act.js
+unresolved_mission_pressure_id,U09,U09_L01_D01_1,src/data/vocab_cards_u09_4act.js
+unresolved_mission_pressure_id,U09,U09_L01_D01_1,src/data/vocab_cards_u09_4act.js
+unresolved_mission_pressure_id,U09,U09_L01_D01_1,src/data/vocab_cards_u09_4act.js
+unresolved_mastery_dialogue,U09,U09_L01_D01_1,src/data/vocab_cards_u09_4act.js
+missing_optional_bridge,U10,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u10_4act.js
+missing_optional_grammar_tool,U10,No authored grammar tool; skip until authored.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L02_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+empty_dialogue_targets,U10_L03_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L01_bought_for_the_party:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L01_bought_for_the_party:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L01_biscuits_for_breakfast:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L01_biscuits_for_breakfast:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L01_earrings_for_my_mother:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L01_earrings_for_my_mother:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L01_to_wear_at_the_party:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L01_to_wear_at_the_party:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L01_to_buy_some_cheese:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L01_to_buy_some_cheese:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L01_because_of_the_sale:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L01_because_of_the_sale:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L02_a_few_coins:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L02_a_few_coins:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L02_a_few_biscuits:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L02_a_few_biscuits:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L02_a_bit_of_money:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L02_a_bit_of_money:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L02_a_bit_of_cheese:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L02_a_bit_of_cheese:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L02_a_lot_of_jewellery:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L02_a_lot_of_jewellery:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L02_some_make_up:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L02_some_make_up:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L03_sold_for:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L03_sold_for:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L03_finished_for_monday:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L03_finished_for_monday:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L03_famous_for_food:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L03_famous_for_food:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L03_word_for:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L03_word_for:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L03_how_much_is_this:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L03_how_much_is_this:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+legacy_renderer_mismatch,V_U10_L03_can_i_have_the_bill:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u10_4act.js
+empty_drill,V_U10_L03_can_i_have_the_bill:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u10_4act.js
+unresolved_mission_pressure_id,U10,U10_L01_D01_1,src/data/vocab_cards_u10_4act.js
+unresolved_mission_pressure_id,U10,U10_L01_D01_1,src/data/vocab_cards_u10_4act.js
+unresolved_mission_pressure_id,U10,U10_L01_D01_1,src/data/vocab_cards_u10_4act.js
+unresolved_mastery_dialogue,U10,U10_L01_D01_1,src/data/vocab_cards_u10_4act.js
+missing_optional_bridge,U11,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u11_4act.js
+missing_optional_grammar_tool,U11,No authored grammar tool; skip until authored.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+empty_dialogue_targets,U11_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u11_4act.js
+legacy_renderer_mismatch,V_U11_L01_i_have_visited:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u11_4act.js
+empty_drill,V_U11_L01_i_have_visited:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u11_4act.js
+legacy_renderer_mismatch,V_U11_L01_she_has_eaten:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u11_4act.js
+empty_drill,V_U11_L01_she_has_eaten:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u11_4act.js
+legacy_renderer_mismatch,V_U11_L01_we_have_seen:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u11_4act.js
+empty_drill,V_U11_L01_we_have_seen:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u11_4act.js
+legacy_renderer_mismatch,V_U11_L01_never:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u11_4act.js
+empty_drill,V_U11_L01_never:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u11_4act.js
+legacy_renderer_mismatch,V_U11_L01_before:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u11_4act.js
+empty_drill,V_U11_L01_before:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u11_4act.js
+legacy_renderer_mismatch,V_U11_L01_many_times:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u11_4act.js
+empty_drill,V_U11_L01_many_times:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u11_4act.js
+unresolved_mission_pressure_id,U11,U11_L01_D01_1,src/data/vocab_cards_u11_4act.js
+unresolved_mission_pressure_id,U11,U11_L01_D01_1,src/data/vocab_cards_u11_4act.js
+unresolved_mission_pressure_id,U11,U11_L01_D01_1,src/data/vocab_cards_u11_4act.js
+unresolved_mastery_dialogue,U11,U11_L01_D01_1,src/data/vocab_cards_u11_4act.js
+missing_optional_bridge,U12,No authored bridge card; do not fabricate it.,src/data/vocab_cards_u12_4act.js
+missing_optional_grammar_tool,U12,No authored grammar tool; skip until authored.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:0,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:1,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:2,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:3,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:4,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:5,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:6,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+empty_dialogue_targets,U12_L01_D01:line:7,Review generation cannot rely on this target array.,src/data/vocab_cards_u12_4act.js
+legacy_renderer_mismatch,V_U12_L01_i_m_going_to_study:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u12_4act.js
+empty_drill,V_U12_L01_i_m_going_to_study:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u12_4act.js
+legacy_renderer_mismatch,V_U12_L01_she_s_going_to_travel:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u12_4act.js
+empty_drill,V_U12_L01_she_s_going_to_travel:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u12_4act.js
+legacy_renderer_mismatch,V_U12_L01_we_re_going_to_eat:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u12_4act.js
+empty_drill,V_U12_L01_we_re_going_to_eat:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u12_4act.js
+legacy_renderer_mismatch,V_U12_L01_he_is_going_to_work:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u12_4act.js
+empty_drill,V_U12_L01_he_is_going_to_work:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u12_4act.js
+legacy_renderer_mismatch,V_U12_L01_tomorrow:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u12_4act.js
+empty_drill,V_U12_L01_tomorrow:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u12_4act.js
+legacy_renderer_mismatch,V_U12_L01_next_week:concept_check,Normalized mcq to choice and unwrapped exercise.data; original preserved.,src/data/vocab_cards_u12_4act.js
+empty_drill,V_U12_L01_next_week:drill,Only reference anchor(s); no scored drill until authored.,src/data/vocab_cards_u12_4act.js
+unresolved_mission_pressure_id,U12,U12_L01_D01_1,src/data/vocab_cards_u12_4act.js
+unresolved_mission_pressure_id,U12,U12_L01_D01_1,src/data/vocab_cards_u12_4act.js
+unresolved_mission_pressure_id,U12,U12_L01_D01_1,src/data/vocab_cards_u12_4act.js
+unresolved_mastery_dialogue,U12,U12_L01_D01_1,src/data/vocab_cards_u12_4act.js

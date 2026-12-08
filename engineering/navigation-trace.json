@@ -1,0 +1,222 @@
+[
+  {
+    "source": "src/app-main.js",
+    "line": 248,
+    "expression": "goToTile('DIALOGUE')           Jump to tile                   ║\");"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 150,
+    "expression": "setState(newState) {"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 177,
+    "expression": "transitionToTile(newState, options = {}) {"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 182,
+    "expression": "setState(newState);"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 202,
+    "expression": "setState(newState);"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 481,
+    "expression": "setState(STATES.HOME);"
+  },
+  {
+    "source": "src/core/navigation.js",
+    "line": 489,
+    "expression": "setState(stateOrder[idx - 1]);"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 99,
+    "expression": "goToTile(target.value);"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 219,
+    "expression": "goToTile(stateName) {"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 244,
+    "expression": "setState(targetState);"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 275,
+    "expression": "setState(STATES.INTRO);"
+  },
+  {
+    "source": "src/core/teacher-mode.js",
+    "line": 354,
+    "expression": "goToTile('state_name') to navigate\";"
+  },
+  {
+    "source": "src/core/ui-builders.js",
+    "line": 75,
+    "expression": "setState(STATES.INTRO); // setState already calls render()"
+  },
+  {
+    "source": "src/core/ui-builders.js",
+    "line": 156,
+    "expression": "setState(STATES.INTRO); // setState already calls render()"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 692,
+    "expression": "setState('home');"
+  },
+  {
+    "source": "src/features/ui-redesign.js",
+    "line": 721,
+    "expression": "setState('home');"
+  },
+  {
+    "source": "src/state/app-state.js",
+    "line": 699,
+    "expression": "setState() {"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 21,
+    "expression": "transitionToTile(STATES.GRAMMAR_TOOL);"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 23,
+    "expression": "transitionToTile(STATES.VOCAB);"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 85,
+    "expression": "transitionToTile(STATES.HOME);"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 346,
+    "expression": "transitionToTile(STATES.GRAMMAR_TOOL);"
+  },
+  {
+    "source": "src/tiles/bridge-card.js",
+    "line": 348,
+    "expression": "transitionToTile(STATES.VOCAB);"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 531,
+    "expression": "setState(STATES.DONE);"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 1615,
+    "expression": "transitionToTile(STATES.DONE));"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 2332,
+    "expression": "transitionToTile(STATES.DONE));"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 722,
+    "expression": "transitionToTile(STATES.INTRO);"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 740,
+    "expression": "transitionToTile(STATES.INTRO);"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 911,
+    "expression": "transitionToTile(STATES.INTRO);"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 943,
+    "expression": "transitionToTile(STATES.INTRO);"
+  },
+  {
+    "source": "src/tiles/done-tile.js",
+    "line": 1023,
+    "expression": "transitionToTile(STATES.INTRO);"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 13,
+    "expression": "transitionToTile(STATES.HOME)"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 86,
+    "expression": "transitionToTile(STATES.VOCAB);"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 160,
+    "expression": "transitionToTile(STATES.HOME);"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 213,
+    "expression": "transitionToTile(STATES.HOME);"
+  },
+  {
+    "source": "src/tiles/grammar-tool-card.js",
+    "line": 715,
+    "expression": "transitionToTile(STATES.VOCAB);"
+  },
+  {
+    "source": "src/tiles/home-dashboard.js",
+    "line": 159,
+    "expression": "setState('intro');"
+  },
+  {
+    "source": "src/tiles/intro-tile.js",
+    "line": 297,
+    "expression": "transitionToTile(STATES.QUICK_RECALL);"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 104,
+    "expression": "transitionToTile(STATES.BRIDGE_CARD);"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 106,
+    "expression": "transitionToTile(STATES.GRAMMAR_TOOL);"
+  },
+  {
+    "source": "src/tiles/quick-recall-tile.js",
+    "line": 108,
+    "expression": "transitionToTile(STATES.VOCAB);"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 264,
+    "expression": "transitionToTile(STATES.DIALOGUE));"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 266,
+    "expression": "transitionToTile(STATES.DONE));"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 643,
+    "expression": "transitionToTile(nextState);"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 980,
+    "expression": "transitionToTile(STATES.DIALOGUE));"
+  }
+]

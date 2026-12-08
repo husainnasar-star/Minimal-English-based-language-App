@@ -1,0 +1,100 @@
+{
+  "intro": {
+    "icon": "🏠",
+    "label": "Introduction",
+    "labelUz": {
+      "translationKey": "activityCard.intro.label",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "color": "var(--primary)",
+    "skills": [
+      "Overview"
+    ],
+    "estimatedMinutes": 1,
+    "descriptionEn": {
+      "translationKey": "activityCard.intro.desc",
+      "locale": "en",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "descriptionUz": {
+      "translationKey": "activityCard.intro.desc",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    }
+  },
+  "vocab": {
+    "icon": "📚",
+    "label": "Vocabulary",
+    "labelUz": {
+      "translationKey": "activityCard.vocab.label",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "color": "#3182ce",
+    "skills": [
+      "Reading",
+      "Listening",
+      "Grammar"
+    ],
+    "estimatedMinutes": 5,
+    "descriptionEn": {
+      "translationKey": "activityCard.vocab.desc",
+      "locale": "en",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "descriptionUz": {
+      "translationKey": "activityCard.vocab.desc",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    }
+  },
+  "dialogue": {
+    "icon": "💬",
+    "label": "Dialogue",
+    "labelUz": {
+      "translationKey": "activityCard.dialogue.label",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "color": "#38a169",
+    "skills": [
+      "Listening",
+      "Speaking",
+      "Grammar"
+    ],
+    "estimatedMinutes": 4,
+    "descriptionEn": {
+      "translationKey": "activityCard.dialogue.desc",
+      "locale": "en",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "descriptionUz": {
+      "translationKey": "activityCard.dialogue.desc",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    }
+  },
+  "done": {
+    "icon": "🎉",
+    "label": "Complete!",
+    "labelUz": {
+      "translationKey": "activityCard.done.label",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "color": "#38a169",
+    "skills": [],
+    "estimatedMinutes": 0,
+    "descriptionEn": {
+      "translationKey": "activityCard.done.desc",
+      "locale": "en",
+      "note": "Symbolic call preserved; not resolved"
+    },
+    "descriptionUz": {
+      "translationKey": "activityCard.done.desc",
+      "locale": "uz",
+      "note": "Symbolic call preserved; not resolved"
+    }
+  }
+}

@@ -1,0 +1,2417 @@
+{
+  "unit_id": "U07",
+  "unit_title": "Complex Past Narratives",
+  "scalability_level": 3,
+  "grammar_focus": "Past Simple — mixed irregular",
+  "recycling": {
+    "mandatory": {},
+    "ratio_target": {
+      "min": 0.2,
+      "max": 0.4
+    }
+  },
+  "mission": {
+    "mission_id": "U07_M01",
+    "flow_model": "sandwich",
+    "target_vocab": [
+      "I went to the beach",
+      "I took photos",
+      "I bought presents",
+      "We did water sports",
+      "We rode a bike",
+      "We stayed at a hotel",
+      "two days ago",
+      "a week ago",
+      "last summer",
+      "I came",
+      "I lay",
+      "I saw"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "form": "affirmative",
+        "target_vocab": [
+          "I went to the beach",
+          "I took photos",
+          "I bought presents",
+          "We did water sports",
+          "We rode a bike"
+        ],
+        "dialogue_id": "U07_L01_D01",
+        "pressure_id": "U07_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 2,
+        "form": "negative",
+        "target_vocab": [
+          "We rode a bike",
+          "We stayed at a hotel",
+          "two days ago",
+          "a week ago",
+          "last summer"
+        ],
+        "dialogue_id": "U07_L01_D01",
+        "pressure_id": "U07_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 3,
+        "form": "interrogative",
+        "target_vocab": [
+          "last summer",
+          "I came",
+          "I lay",
+          "I saw"
+        ],
+        "dialogue_id": "U07_L01_D01",
+        "pressure_id": "U07_L01_D01_1",
+        "mirror_mode": true
+      }
+    ],
+    "mastery_dialogue_id": "U07_L01_D01_1"
+  },
+  "contrastive_turns": [
+    {
+      "stage": 1,
+      "focus": "Regular Past (-ed) vs Irregular Past Form",
+      "dialogue_id": "U07_L01_D01",
+      "speaker_a": {
+        "text": "We \\<blue\\>stayed\\</blue\\> at a hotel.",
+        "speaker": "Adam"
+      },
+      "speaker_b": {
+        "text": "I \\<red\\>went\\</red\\> to London\\!",
+        "speaker": "Nora"
+      },
+      "highlights": []
+    },
+    {
+      "stage": 1,
+      "focus": "Mixed Regular (-ed) vs Irregular Past Verbs",
+      "dialogue_id": "U07_L02_D01",
+      "speaker_a": {
+        "text": "We \\<blue\\>played\\</blue\\> volleyball.",
+        "speaker": "Adam"
+      },
+      "speaker_b": {
+        "text": "I \\<red\\>came\\</red\\> home yesterday.",
+        "speaker": "Daniel"
+      },
+      "highlights": []
+    }
+  ],
+  "dialogues": {
+    "U07_L01_D01": {
+      "id": "U07_L01_D01",
+      "title": "Irregular Past Forms - Travel Context",
+      "setting": "School library.",
+      "characters": [
+        "Nora",
+        "Adam"
+      ],
+      "wsww": {
+        "who": "Nora and Adam",
+        "situation": "Talking about their summer vacations.",
+        "where": "School library.",
+        "when": "Monday afternoon."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Nora",
+          "line": "Hello, Adam. Where did you go last summer?",
+          "line_uz": "Salom, Adam. O'tgan yozda qayerga bordingiz?",
+          "mirror": "Hello, Adam. [O'tgan yozda qayerga bordingiz?]",
+          "target": [],
+          "mastery_key": "U07_L01_D01_0",
+          "audio_id": "U07_L01_D01_L0"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Hi, Nora. I went to the beach with my family.",
+          "line_uz": "Salom, Nora. Men oilam bilan sohilga bordim.",
+          "mirror": "Hi, Nora. I [bordim] to the beach with my family.",
+          "target": [],
+          "mastery_key": "U07_L01_D01_1",
+          "audio_id": "U07_L01_D01_L1"
+        },
+        {
+          "speaker": "Nora",
+          "line": "That is great\\! Did you swim every day?",
+          "line_uz": "Bu ajoyib\\! Siz har kuni cho'mildingizmi?",
+          "mirror": "That is great! [Siz har kuni cho'mildingizmi?]",
+          "target": [],
+          "mastery_key": "U07_L01_D01_2",
+          "audio_id": "U07_L01_D01_L2"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Yes, and we did water sports. We stayed at a hotel.",
+          "line_uz": "Ha, va biz suv sportini qildik. Biz mehmonxonada qoldik.",
+          "mirror": "Yes, and we [qildik] water sports. We [qoldik] at a hotel.",
+          "target": [],
+          "mastery_key": "U07_L01_D01_3",
+          "audio_id": "U07_L01_D01_L3"
+        },
+        {
+          "speaker": "Nora",
+          "line": "I didn't go to the beach. I went to London\\!",
+          "line_uz": "Men sohilga bormadim. Men Londonga bordim\\!",
+          "mirror": "I [bormadim] to the beach. I [bordim] to London!",
+          "target": [],
+          "mastery_key": "U07_L01_D01_4",
+          "audio_id": "U07_L01_D01_L4"
+        },
+        {
+          "speaker": "Adam",
+          "line": "London is beautiful. Did you take photos?",
+          "line_uz": "London go'zal. Siz fotosuratlar oldingizmi?",
+          "mirror": "London is beautiful. [Siz fotosuratlar oldingizmi?]",
+          "target": [],
+          "mastery_key": "U07_L01_D01_5",
+          "audio_id": "U07_L01_D01_L5"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Yes, I took photos, and I bought presents.",
+          "line_uz": "Ha, men fotosuratlar oldim, va men sovg'alar sotib oldim.",
+          "mirror": "Yes, I [oldim] photos, and I [sotib oldim] presents.",
+          "target": [],
+          "mastery_key": "U07_L01_D01_6",
+          "audio_id": "U07_L01_D01_L6"
+        },
+        {
+          "speaker": "Adam",
+          "line": "We rode a bike at the beach. It was a very fun vacation.",
+          "line_uz": "Biz sohilda velosiped haydadik. U juda qiziqarli ta'til edi.",
+          "mirror": "We [haydadik] a bike at the beach. It was a very fun vacation.",
+          "target": [],
+          "mastery_key": "U07_L01_D01_7",
+          "audio_id": "U07_L01_D01_L7"
+        }
+      ]
+    },
+    "U07_L02_D01": {
+      "id": "U07_L02_D01",
+      "title": "Complex Past Narratives",
+      "setting": "School hallway.",
+      "characters": [
+        "Daniel",
+        "Adam"
+      ],
+      "wsww": {
+        "who": "Daniel and Adam",
+        "situation": "Sharing stories about their recent trips and mixing different past actions.",
+        "where": "School hallway.",
+        "when": "Morning."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Daniel",
+          "line": "Hello, Adam. Where did you go two days ago?",
+          "line_uz": "Salom, Adam. Ikki kun oldin qayerga bordingiz?",
+          "mirror": "Hello, Adam. [Ikki kun oldin qayerga bordingiz?]",
+          "target": [],
+          "mastery_key": "U07_L02_D01_0",
+          "audio_id": "U07_L02_D01_L0"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Hi, Daniel. I went to the beach. I lay on the beach all day\\!",
+          "line_uz": "Salom, Daniel. Men sohilga bordim. Men butun kun sohilda yotdim\\!",
+          "mirror": "Hi, Daniel. I [bordim] to the beach. I [yotdim] on the beach all day!",
+          "target": [],
+          "mastery_key": "U07_L02_D01_1",
+          "audio_id": "U07_L02_D01_L1"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "That is great. Did you play volleyball?",
+          "line_uz": "Bu ajoyib. Voleybol o'ynadingizmi?",
+          "mirror": "That is great. [Voleybol o'ynadingizmi?]",
+          "target": [],
+          "mastery_key": "U07_L02_D01_2",
+          "audio_id": "U07_L02_D01_L2"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Yes, we played volleyball, and I ate delicious food.",
+          "line_uz": "Ha, biz voleybol o'ynadik va men mazali ovqat yedim.",
+          "mirror": "Yes, we [o'ynadik] volleyball, and I [yedim] delicious food.",
+          "target": [],
+          "mastery_key": "U07_L02_D01_3",
+          "audio_id": "U07_L02_D01_L3"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "I went to the mountains a week ago. I came home yesterday.",
+          "line_uz": "Men bir hafta oldin tog'larga bordim. Men kecha uyga keldim.",
+          "mirror": "I [bordim] to the mountains [bir hafta oldin]. I [keldim] home yesterday.",
+          "target": [],
+          "mastery_key": "U07_L02_D01_4",
+          "audio_id": "U07_L02_D01_L4"
+        },
+        {
+          "speaker": "Adam",
+          "line": "Did you take photos in the mountains?",
+          "line_uz": "Tog'larda fotosuratlar oldingizmi?",
+          "mirror": "[Tog'larda fotosuratlar oldingizmi?]",
+          "target": [],
+          "mastery_key": "U07_L02_D01_5",
+          "audio_id": "U07_L02_D01_L5"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Yes, I took photos, and I saw a beautiful river.",
+          "line_uz": "Ha, men fotosuratlar oldim, va men go'zal daryoni ko'rdim.",
+          "mirror": "Yes, I [oldim] photos, and I [ko'rdim] a beautiful river.",
+          "target": [],
+          "mastery_key": "U07_L02_D01_6",
+          "audio_id": "U07_L02_D01_L6"
+        },
+        {
+          "speaker": "Adam",
+          "line": "I love the mountains. I went there last summer\\!",
+          "line_uz": "Men tog'larni juda yaxshi ko'raman. Men o'tgan yozda u yerga bordim\\!",
+          "mirror": "I love the mountains. I [bordim] there last summer!",
+          "target": [],
+          "mastery_key": "U07_L02_D01_7",
+          "audio_id": "U07_L02_D01_L7"
+        }
+      ]
+    }
+  },
+  "lessons": {
+    "U07_L01": {
+      "lesson_id": "U07_L01",
+      "title": "Irregular Past Forms - Common Verbs",
+      "grammar_target": "Irregular Past Forms - Common Verbs",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U07_L01_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U07_L01_i_went_to_the_beach",
+          "headword": "I went to the beach",
+          "chunk": "I went to the beach",
+          "en": "I went to the beach",
+          "uz": "Men sohilga bordim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U07_L01",
+          "photo_desc": "A person walking happily along a sunny sandy beach.",
+          "mirror": "Men bordim ga sohil",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L01_D01",
+            "line_index": 1,
+            "speaker": "Adam",
+            "bubble_text": "Hi, Nora. I went to the beach with my family."
+          },
+          "trap_data": {
+            "prompt_uz": "Men sohilga bordim.",
+            "options": [
+              {
+                "text": "I went to the beach",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I goed to the beach",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L6"
+              },
+              {
+                "text": "I the beach went",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I go to the beach",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Strictly targets the L6 overgeneralization error alongside the SOV word order trap."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men sohilga bordim?",
+              "audio": "",
+              "uz_mirror_answer": "Men bordim ga sohil",
+              "hybrid_answer": "**I went to the beach**.",
+              "en_canonical": "I went to the beach.",
+              "syntax_scaffold": "Men bordim ga sohil"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men sohilga bordim.",
+                  "options": [
+                    {
+                      "label": "I went to the beach",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I goed to the beach",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I the beach went",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I go to the beach",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I went to the beach.",
+              "highlight_tokens": [
+                "I went to the beach"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I went to the beach",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Strictly targets the L6 overgeneralization error alongside the SOV word order trap.",
+              "mini_rule": "I went to the beach"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I went to the beach.",
+                  "uz": "Men sohilga bordim",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L01_D01",
+                  "source_line": 1,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men sohilga bordim",
+              "model_answer": "I went to the beach",
+              "accepted_answers": [
+                "I went to the beach",
+                "I went to the beach.",
+                "i went to the beach"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I goed to the beach",
+                "message": "Diqqat! To'g'ri javob: 'I went to the beach'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L01_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men sohilga bordim. Inglizcha yozing.",
+              "focus_pattern": "I went to the beach",
+              "accepted_patterns": [
+                "I went to the beach",
+                "i went to the beach"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I went to the beach' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L01_i_took_photos",
+          "headword": "I took photos",
+          "chunk": "I took photos",
+          "en": "I took photos",
+          "uz": "Men fotosuratlar oldim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U07_L01",
+          "photo_desc": "A tourist holding a camera up to their eye, taking a picture of scenery.",
+          "mirror": "Men oldim fotosuratlarni",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L01_D01",
+            "line_index": 6,
+            "speaker": "Nora",
+            "bubble_text": "Yes, I took photos, and I bought presents."
+          },
+          "trap_data": {
+            "prompt_uz": "Men fotosuratlar oldim.",
+            "options": [
+              {
+                "text": "I took photos",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I taked photos",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "I photos took",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I am take photos",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Dual diagnostic targeting both the irregular verb form and the English SVO word order requirement."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men fotosuratlar oldim?",
+              "audio": "",
+              "uz_mirror_answer": "Men oldim fotosuratlarni",
+              "hybrid_answer": "**I took photos**.",
+              "en_canonical": "I took photos.",
+              "syntax_scaffold": "Men oldim fotosuratlarni"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men fotosuratlar oldim.",
+                  "options": [
+                    {
+                      "label": "I took photos",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I taked photos",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I photos took",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am take photos",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I took photos.",
+              "highlight_tokens": [
+                "I took photos"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I took photos",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Dual diagnostic targeting both the irregular verb form and the English SVO word order requirement.",
+              "mini_rule": "I took photos"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I took photos.",
+                  "uz": "Men fotosuratlar oldim",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L01_D01",
+                  "source_line": 6,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men fotosuratlar oldim",
+              "model_answer": "I took photos",
+              "accepted_answers": [
+                "I took photos",
+                "I took photos.",
+                "i took photos"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I taked photos",
+                "message": "Diqqat! To'g'ri javob: 'I took photos'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L01_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men fotosuratlar oldim. Inglizcha yozing.",
+              "focus_pattern": "I took photos",
+              "accepted_patterns": [
+                "I took photos",
+                "i took photos"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I took photos' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L01_i_bought_presents",
+          "headword": "I bought presents",
+          "chunk": "I bought presents",
+          "en": "I bought presents",
+          "uz": "Men sovg'alar sotib oldim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U07_L01",
+          "photo_desc": "A person carrying brightly wrapped gift bags and smiling.",
+          "mirror": "Men sotib oldim sovg'alarni",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L01_D01",
+            "line_index": 6,
+            "speaker": "Nora",
+            "bubble_text": "Yes, I took photos, and I bought presents."
+          },
+          "trap_data": {
+            "prompt_uz": "Men sovg'alar sotib oldim.",
+            "options": [
+              {
+                "text": "I bought presents",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I buyed presents",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "I presents bought",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I boughts presents",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests a highly irregular phonetic change (buy -\\> bought) against the natural urge to just add '-ed' and place the object first."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men sovg'alar sotib oldim?",
+              "audio": "",
+              "uz_mirror_answer": "Men sotib oldim sovg'alarni",
+              "hybrid_answer": "**I bought presents**.",
+              "en_canonical": "I bought presents.",
+              "syntax_scaffold": "Men sotib oldim sovg'alarni"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men sovg'alar sotib oldim.",
+                  "options": [
+                    {
+                      "label": "I bought presents",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I buyed presents",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I presents bought",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I boughts presents",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I bought presents.",
+              "highlight_tokens": [
+                "I bought presents"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I bought presents",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests a highly irregular phonetic change (buy -\\> bought) against the natural urge to just add '-ed' and place the object first.",
+              "mini_rule": "I bought presents"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I bought presents.",
+                  "uz": "Men sovg'alar sotib oldim",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L01_D01",
+                  "source_line": 6,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men sovg'alar sotib oldim",
+              "model_answer": "I bought presents",
+              "accepted_answers": [
+                "I bought presents",
+                "I bought presents.",
+                "i bought presents"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I buyed presents",
+                "message": "Diqqat! To'g'ri javob: 'I bought presents'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L01_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men sovg'alar sotib oldim. Inglizcha yozing.",
+              "focus_pattern": "I bought presents",
+              "accepted_patterns": [
+                "I bought presents",
+                "i bought presents"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I bought presents' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L01_we_did_water_sports",
+          "headword": "We did water sports",
+          "chunk": "We did water sports",
+          "en": "We did water sports",
+          "uz": "Biz suv sportini qildik",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U07_L01",
+          "photo_desc": "People wearing life jackets, riding a jet ski on the ocean.",
+          "mirror": "Biz qildik suv sportini",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L01_D01",
+            "line_index": 3,
+            "speaker": "Adam",
+            "bubble_text": "Yes, and we did water sports. We stayed at a hotel."
+          },
+          "trap_data": {
+            "prompt_uz": "Biz suv sportini qildik.",
+            "options": [
+              {
+                "text": "We did water sports",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We doed water sports",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "We water sports did",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "We done water sports",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests the main verb usage of \"did\" as an irregular action verb, contrasting with its auxiliary function."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Biz suv sportini qildik?",
+              "audio": "",
+              "uz_mirror_answer": "Biz qildik suv sportini",
+              "hybrid_answer": "**We did water sports**.",
+              "en_canonical": "We did water sports.",
+              "syntax_scaffold": "Biz qildik suv sportini"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz suv sportini qildik.",
+                  "options": [
+                    {
+                      "label": "We did water sports",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We doed water sports",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We water sports did",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "We done water sports",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "We did water sports.",
+              "highlight_tokens": [
+                "We did water sports"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "We did water sports",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests the main verb usage of \"did\" as an irregular action verb, contrasting with its auxiliary function.",
+              "mini_rule": "We did water sports"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "We did water sports.",
+                  "uz": "Biz suv sportini qildik",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L01_D01",
+                  "source_line": 3,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Biz suv sportini qildik",
+              "model_answer": "We did water sports",
+              "accepted_answers": [
+                "We did water sports",
+                "We did water sports.",
+                "we did water sports"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We doed water sports",
+                "message": "Diqqat! To'g'ri javob: 'We did water sports'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L01_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Biz suv sportini qildik. Inglizcha yozing.",
+              "focus_pattern": "We did water sports",
+              "accepted_patterns": [
+                "We did water sports",
+                "we did water sports"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'We did water sports' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L01_we_rode_a_bike",
+          "headword": "We rode a bike",
+          "chunk": "We rode a bike",
+          "en": "We rode a bike",
+          "uz": "Biz velosiped haydadik",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U07_L01",
+          "photo_desc": "Two friends riding bicycles along a scenic coastal path.",
+          "mirror": "Biz haydadik velosipedni",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L01_D01",
+            "line_index": 7,
+            "speaker": "Adam",
+            "bubble_text": "We rode a bike at the beach. It was a very fun vacation."
+          },
+          "trap_data": {
+            "prompt_uz": "Biz velosiped haydadik.",
+            "options": [
+              {
+                "text": "We rode a bike",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We rided a bike",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "We a bike rode",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "We ride a bike",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces SVO structure and irregular vowel shift (ride -\\> rode)."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Biz velosiped haydadik?",
+              "audio": "",
+              "uz_mirror_answer": "Biz haydadik velosipedni",
+              "hybrid_answer": "**We rode a bike**.",
+              "en_canonical": "We rode a bike.",
+              "syntax_scaffold": "Biz haydadik velosipedni"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz velosiped haydadik.",
+                  "options": [
+                    {
+                      "label": "We rode a bike",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We rided a bike",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We a bike rode",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "We ride a bike",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "We rode a bike.",
+              "highlight_tokens": [
+                "We rode a bike"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "We rode a bike",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces SVO structure and irregular vowel shift (ride -\\> rode).",
+              "mini_rule": "We rode a bike"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "We rode a bike.",
+                  "uz": "Biz velosiped haydadik",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L01_D01",
+                  "source_line": 7,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Biz velosiped haydadik",
+              "model_answer": "We rode a bike",
+              "accepted_answers": [
+                "We rode a bike",
+                "We rode a bike.",
+                "we rode a bike"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We rided a bike",
+                "message": "Diqqat! To'g'ri javob: 'We rode a bike'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L01_D01",
+                "line_index": 7
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Biz velosiped haydadik. Inglizcha yozing.",
+              "focus_pattern": "We rode a bike",
+              "accepted_patterns": [
+                "We rode a bike",
+                "we rode a bike"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'We rode a bike' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L01_we_stayed_at_a_hotel",
+          "headword": "We stayed at a hotel",
+          "chunk": "We stayed at a hotel",
+          "en": "We stayed at a hotel",
+          "uz": "Biz mehmonxonada qoldik",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U07_L01",
+          "photo_desc": "A beautiful hotel facade with a pool out front.",
+          "mirror": "Biz qoldik da mehmonxona",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L01_D01",
+            "line_index": 3,
+            "speaker": "Adam",
+            "bubble_text": "Yes, and we did water sports. We stayed at a hotel."
+          },
+          "trap_data": {
+            "prompt_uz": "Biz mehmonxonada qoldik.",
+            "options": [
+              {
+                "text": "We stayed at a hotel",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We at a hotel stayed",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "We stay at a hotel",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "We was stay at a hotel",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Re-tests regular past application in the context of travel vocabulary to ensure students discriminate between regular and irregular verbs."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Biz mehmonxonada qoldik?",
+              "audio": "",
+              "uz_mirror_answer": "Biz qoldik da mehmonxona",
+              "hybrid_answer": "**We stayed at a hotel**.",
+              "en_canonical": "We stayed at a hotel.",
+              "syntax_scaffold": "Biz qoldik da mehmonxona"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz mehmonxonada qoldik.",
+                  "options": [
+                    {
+                      "label": "We stayed at a hotel",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We at a hotel stayed",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We stay at a hotel",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "We was stay at a hotel",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "We stayed at a hotel.",
+              "highlight_tokens": [
+                "We stayed at a hotel"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "We stayed at a hotel",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Re-tests regular past application in the context of travel vocabulary to ensure students discriminate between regular and irregular verbs.",
+              "mini_rule": "We stayed at a hotel"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "We stayed at a hotel.",
+                  "uz": "Biz mehmonxonada qoldik",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L01_D01",
+                  "source_line": 3,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Biz mehmonxonada qoldik",
+              "model_answer": "We stayed at a hotel",
+              "accepted_answers": [
+                "We stayed at a hotel",
+                "We stayed at a hotel.",
+                "we stayed at a hotel"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We at a hotel stayed",
+                "message": "Diqqat! To'g'ri javob: 'We stayed at a hotel'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L01_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Biz mehmonxonada qoldik. Inglizcha yozing.",
+              "focus_pattern": "We stayed at a hotel",
+              "accepted_patterns": [
+                "We stayed at a hotel",
+                "we stayed at a hotel"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'We stayed at a hotel' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    },
+    "U07_L02": {
+      "lesson_id": "U07_L02",
+      "title": "Complex Past Narratives",
+      "grammar_target": "Complex Past Narratives",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U07_L02_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U07_L02_two_days_ago",
+          "headword": "two days ago",
+          "chunk": "two days ago",
+          "en": "two days ago",
+          "uz": "ikki kun oldin",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U07_L02",
+          "photo_desc": "A calendar with a date circled and an arrow pointing back two spaces.",
+          "mirror": "ikki kun oldin",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L02_D01",
+            "line_index": 0,
+            "speaker": "Daniel",
+            "bubble_text": "Hello, Adam. Where did you go two days ago?"
+          },
+          "trap_data": {
+            "prompt_uz": "Men ikki kun oldin shaharga bordim.",
+            "options": [
+              {
+                "text": "I went to the city two days ago",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I went to the city before two days",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Two days ago went I to the city",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I go to the city two days ago",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests complex past time phrase placement while avoiding SOV verb-final interference."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: ikki kun oldin?",
+              "audio": "",
+              "uz_mirror_answer": "ikki kun oldin",
+              "hybrid_answer": "**two days ago**.",
+              "en_canonical": "two days ago.",
+              "syntax_scaffold": "ikki kun oldin"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men ikki kun oldin shaharga bordim.",
+                  "options": [
+                    {
+                      "label": "I went to the city two days ago",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I went to the city before two days",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Two days ago went I to the city",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I go to the city two days ago",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "two days ago.",
+              "highlight_tokens": [
+                "two days ago"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "two days ago",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests complex past time phrase placement while avoiding SOV verb-final interference.",
+              "mini_rule": "two days ago"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "two days ago.",
+                  "uz": "ikki kun oldin",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L02_D01",
+                  "source_line": 0,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: ikki kun oldin",
+              "model_answer": "two days ago",
+              "accepted_answers": [
+                "two days ago",
+                "two days ago.",
+                "two days ago"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Two days ago went I to the city",
+                "message": "Diqqat! To'g'ri javob: 'two days ago'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L02_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: ikki kun oldin. Inglizcha yozing.",
+              "focus_pattern": "two days ago",
+              "accepted_patterns": [
+                "two days ago",
+                "two days ago"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'two days ago' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L02_a_week_ago",
+          "headword": "a week ago",
+          "chunk": "a week ago",
+          "en": "a week ago",
+          "uz": "bir hafta oldin",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U07_L02",
+          "photo_desc": "A calendar showing the previous week highlighted.",
+          "mirror": "bir hafta oldin",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L02_D01",
+            "line_index": 4,
+            "speaker": "Daniel",
+            "bubble_text": "I went to the mountains a week ago. I came home yesterday."
+          },
+          "trap_data": {
+            "prompt_uz": "U bir hafta oldin keldi.",
+            "options": [
+              {
+                "text": "He came a week ago",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "He came before a week",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "A week ago he come",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "He a week ago came",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              }
+            ],
+            "trap_reason": "Continues enforcing SVO order with time expressions placed at the end."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: bir hafta oldin?",
+              "audio": "",
+              "uz_mirror_answer": "bir hafta oldin",
+              "hybrid_answer": "**a week ago**.",
+              "en_canonical": "a week ago.",
+              "syntax_scaffold": "bir hafta oldin"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U bir hafta oldin keldi.",
+                  "options": [
+                    {
+                      "label": "He came a week ago",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "He came before a week",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "A week ago he come",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "He a week ago came",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "a week ago.",
+              "highlight_tokens": [
+                "a week ago"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "a week ago",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Continues enforcing SVO order with time expressions placed at the end.",
+              "mini_rule": "a week ago"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "a week ago.",
+                  "uz": "bir hafta oldin",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L02_D01",
+                  "source_line": 4,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: bir hafta oldin",
+              "model_answer": "a week ago",
+              "accepted_answers": [
+                "a week ago",
+                "a week ago.",
+                "a week ago"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "He a week ago came",
+                "message": "Diqqat! To'g'ri javob: 'a week ago'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L02_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: bir hafta oldin. Inglizcha yozing.",
+              "focus_pattern": "a week ago",
+              "accepted_patterns": [
+                "a week ago",
+                "a week ago"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'a week ago' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L02_last_summer",
+          "headword": "last summer",
+          "chunk": "last summer",
+          "en": "last summer",
+          "uz": "o'tgan yozda",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U07_L02",
+          "photo_desc": "A sunny beach scene with a 'flashback' filter applied.",
+          "mirror": "o'tgan yozda",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L02_D01",
+            "line_index": 7,
+            "speaker": "Adam",
+            "bubble_text": "I love the mountains. I went there last summer\\!"
+          },
+          "trap_data": {
+            "prompt_uz": "Biz o'tgan yozda sayohat qildik.",
+            "options": [
+              {
+                "text": "We traveled last summer",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We traveled in last summer",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "We last summer traveled",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "We travel last summer",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests time marker collocation without the preposition 'in'."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: o'tgan yozda?",
+              "audio": "",
+              "uz_mirror_answer": "o'tgan yozda",
+              "hybrid_answer": "**last summer**.",
+              "en_canonical": "last summer.",
+              "syntax_scaffold": "o'tgan yozda"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz o'tgan yozda sayohat qildik.",
+                  "options": [
+                    {
+                      "label": "We traveled last summer",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We traveled in last summer",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We last summer traveled",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "We travel last summer",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "last summer.",
+              "highlight_tokens": [
+                "last summer"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "last summer",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests time marker collocation without the preposition 'in'.",
+              "mini_rule": "last summer"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "last summer.",
+                  "uz": "o'tgan yozda",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L02_D01",
+                  "source_line": 7,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: o'tgan yozda",
+              "model_answer": "last summer",
+              "accepted_answers": [
+                "last summer",
+                "last summer.",
+                "last summer"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We last summer traveled",
+                "message": "Diqqat! To'g'ri javob: 'last summer'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L02_D01",
+                "line_index": 7
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: o'tgan yozda. Inglizcha yozing.",
+              "focus_pattern": "last summer",
+              "accepted_patterns": [
+                "last summer",
+                "last summer"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'last summer' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L02_i_came",
+          "headword": "I came",
+          "chunk": "I came",
+          "en": "I came",
+          "uz": "Men keldim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U07_L02",
+          "photo_desc": "A person arriving at a front door with luggage.",
+          "mirror": "Men keldim",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L02_D01",
+            "line_index": 4,
+            "speaker": "Daniel",
+            "bubble_text": "I went to the mountains a week ago. I came home yesterday."
+          },
+          "trap_data": {
+            "prompt_uz": "Men uyga keldim.",
+            "options": [
+              {
+                "text": "I came home",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I comed home",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L6"
+              },
+              {
+                "text": "I home came",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I come home",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Strictly targets the L6 overgeneralization error."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men keldim?",
+              "audio": "",
+              "uz_mirror_answer": "Men keldim",
+              "hybrid_answer": "**I came**.",
+              "en_canonical": "I came.",
+              "syntax_scaffold": "Men keldim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men uyga keldim.",
+                  "options": [
+                    {
+                      "label": "I came home",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I comed home",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I home came",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I come home",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I came.",
+              "highlight_tokens": [
+                "I came"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I came",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Strictly targets the L6 overgeneralization error.",
+              "mini_rule": "I came"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I came.",
+                  "uz": "Men keldim",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L02_D01",
+                  "source_line": 4,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men keldim",
+              "model_answer": "I came",
+              "accepted_answers": [
+                "I came",
+                "I came.",
+                "i came"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I comed home",
+                "message": "Diqqat! To'g'ri javob: 'I came'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L02_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men keldim. Inglizcha yozing.",
+              "focus_pattern": "I came",
+              "accepted_patterns": [
+                "I came",
+                "i came"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I came' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L02_i_lay",
+          "headword": "I lay",
+          "chunk": "I lay",
+          "en": "I lay",
+          "uz": "Men yotdim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U07_L02",
+          "photo_desc": "A person relaxing horizontally on a beach towel.",
+          "mirror": "Men yotdim",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L02_D01",
+            "line_index": 1,
+            "speaker": "Adam",
+            "bubble_text": "Hi, Daniel. I went to the beach. I lay on the beach all day\\!"
+          },
+          "trap_data": {
+            "prompt_uz": "Men sohilda yotdim.",
+            "options": [
+              {
+                "text": "I lay on the beach",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I lied on the beach",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L6"
+              },
+              {
+                "text": "I layed on the beach",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L6"
+              },
+              {
+                "text": "I lay in the beach",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests a difficult irregular verb against the L6 overgeneralization trap."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men yotdim?",
+              "audio": "",
+              "uz_mirror_answer": "Men yotdim",
+              "hybrid_answer": "**I lay**.",
+              "en_canonical": "I lay.",
+              "syntax_scaffold": "Men yotdim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men sohilda yotdim.",
+                  "options": [
+                    {
+                      "label": "I lay on the beach",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I lied on the beach",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I layed on the beach",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I lay in the beach",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I lay.",
+              "highlight_tokens": [
+                "I lay"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I lay",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests a difficult irregular verb against the L6 overgeneralization trap.",
+              "mini_rule": "I lay"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I lay.",
+                  "uz": "Men yotdim",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L02_D01",
+                  "source_line": 1,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men yotdim",
+              "model_answer": "I lay",
+              "accepted_answers": [
+                "I lay",
+                "I lay.",
+                "i lay"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I lied on the beach",
+                "message": "Diqqat! To'g'ri javob: 'I lay'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L02_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men yotdim. Inglizcha yozing.",
+              "focus_pattern": "I lay",
+              "accepted_patterns": [
+                "I lay",
+                "i lay"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I lay' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U07_L02_i_saw",
+          "headword": "I saw",
+          "chunk": "I saw",
+          "en": "I saw",
+          "uz": "Men ko'rdim",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U07_L02",
+          "photo_desc": "A person looking at a beautiful mountain view, pointing.",
+          "mirror": "Men ko'rdim",
+          "dialogue_ref": {
+            "dialogue_id": "U07_L02_D01",
+            "line_index": 6,
+            "speaker": "Daniel",
+            "bubble_text": "Yes, I took photos, and I saw a beautiful river."
+          },
+          "trap_data": {
+            "prompt_uz": "Men go'zal daryoni ko'rdim.",
+            "options": [
+              {
+                "text": "I saw a beautiful river",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I seed a beautiful river",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L6"
+              },
+              {
+                "text": "I a beautiful river saw",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I see a beautiful river",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces irregular past forms mixed into complex narratives."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Men ko'rdim?",
+              "audio": "",
+              "uz_mirror_answer": "Men ko'rdim",
+              "hybrid_answer": "**I saw**.",
+              "en_canonical": "I saw.",
+              "syntax_scaffold": "Men ko'rdim"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men go'zal daryoni ko'rdim.",
+                  "options": [
+                    {
+                      "label": "I saw a beautiful river",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I seed a beautiful river",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I a beautiful river saw",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I see a beautiful river",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I saw.",
+              "highlight_tokens": [
+                "I saw"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I saw",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces irregular past forms mixed into complex narratives.",
+              "mini_rule": "I saw"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I saw.",
+                  "uz": "Men ko'rdim",
+                  "is_anchor": true,
+                  "source_dialogue": "U07_L02_D01",
+                  "source_line": 6,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Men ko'rdim",
+              "model_answer": "I saw",
+              "accepted_answers": [
+                "I saw",
+                "I saw.",
+                "i saw"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I seed a beautiful river",
+                "message": "Diqqat! To'g'ri javob: 'I saw'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U07_L02_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Men ko'rdim. Inglizcha yozing.",
+              "focus_pattern": "I saw",
+              "accepted_patterns": [
+                "I saw",
+                "i saw"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I saw' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

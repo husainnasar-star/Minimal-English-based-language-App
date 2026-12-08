@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "U00",
+    "title": {
+      "en": "Greetings & Basics"
+    },
+    "grammarFocus": "Fixed Phrases",
+    "scalabilityLevel": 0,
+    "lessonIds": [
+      "U00_L01"
+    ],
+    "dialogueIds": [
+      "U00_L01_D01"
+    ],
+    "mission": {
+      "mission_id": "U00_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "Hello",
+        "Good morning",
+        "Yes",
+        "No",
+        "Goodbye",
+        "Good evening"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "Hello",
+            "Good morning",
+            "Yes"
+          ],
+          "dialogue_id": "U00_L01_D01",
+          "pressure_id": "U00_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "Yes",
+            "No",
+            "Goodbye"
+          ],
+          "dialogue_id": "U00_L01_D01",
+          "pressure_id": "U00_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Goodbye",
+            "Good evening"
+          ],
+          "dialogue_id": "U00_L01_D01",
+          "pressure_id": "U00_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U00_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Affirmation vs Negation Baseline",
+        "dialogue_id": "U00_L01_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>Yes\\</blue\\>, good morning.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "\\<red\\>No\\</red\\>. Good morning.",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u00_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U01",
+    "title": {
+      "en": "Identity & Introductions"
+    },
+    "grammarFocus": "to be — 1st/2nd/3rd person",
+    "scalabilityLevel": 1,
+    "lessonIds": [
+      "U01_L01",
+      "U01_L02",
+      "U01_L03"
+    ],
+    "dialogueIds": [
+      "U01_L01_D01",
+      "U01_L02_D01",
+      "U01_L03_D01"
+    ],
+    "mission": {
+      "mission_id": "U01_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "My name is",
+        "I am",
+        "a student",
+        "I am a student",
+        "nice to meet you",
+        "you are",
+        "a teacher",
+        "he is",
+        "she is",
+        "your",
+        "we are",
+        "they are",
+        "his father",
+        "her mother",
+        "my brother",
+        "my sister"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "My name is",
+            "I am",
+            "a student",
+            "I am a student",
+            "nice to meet you",
+            "you are"
+          ],
+          "dialogue_id": "U01_L01_D01",
+          "pressure_id": "U01_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "you are",
+            "a teacher",
+            "he is",
+            "she is",
+            "your",
+            "we are"
+          ],
+          "dialogue_id": "U01_L01_D01",
+          "pressure_id": "U01_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "we are",
+            "they are",
+            "his father",
+            "her mother",
+            "my brother",
+            "my sister"
+          ],
+          "dialogue_id": "U01_L01_D01",
+          "pressure_id": "U01_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U01_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Expressing Identity (Subject/Verb Shift)",
+        "dialogue_id": "U01_L01_D01",
+        "speaker_a": {
+          "text": "My name \\<blue\\>is\\</blue\\> Adam.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>am\\</red\\> Sara.",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "3rd Person Gender Pronouns (The 'U' Split)",
+        "dialogue_id": "U01_L02_D01",
+        "speaker_a": {
+          "text": "Excuse me, is \\<blue\\>he\\</blue\\> a student?",
+          "speaker": "Nora"
+        },
+        "speaker_b": {
+          "text": "No, \\<red\\>he\\</red\\> is not. \\<red\\>He\\</red\\> is a teacher.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Possessive Gender Pronouns (The 'uning' split)",
+        "dialogue_id": "U01_L03_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>His\\</blue\\> father is a teacher.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "\\<red\\>Her\\</red\\> mother is a teacher.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u01_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U01_PLUS",
+    "title": {
+      "en": "Possession with HAVE/HAS"
+    },
+    "grammarFocus": "have/has — affirmative, negative, interrogative",
+    "scalabilityLevel": 1,
+    "lessonIds": [
+      "U01_PLUS_L01",
+      "U01_PLUS_L02",
+      "U01_PLUS_L03"
+    ],
+    "dialogueIds": [
+      "U01_PLUS_L01_D01",
+      "U01_PLUS_L02_D01",
+      "U01_PLUS_L03_D01"
+    ],
+    "mission": {
+      "mission_id": "U01_PLUS_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I have",
+        "he has",
+        "a book",
+        "a bag",
+        "a car",
+        "a house",
+        "I don't have",
+        "he doesn't have",
+        "a pen",
+        "a phone",
+        "a computer",
+        "a dog",
+        "Do you have",
+        "Does she have",
+        "Yes, I do",
+        "No, I don't",
+        "a cat",
+        "a pet"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I have",
+            "he has",
+            "a book",
+            "a bag",
+            "a car",
+            "a house",
+            "I don't have"
+          ],
+          "dialogue_id": "U01_PLUS_L01_D01",
+          "pressure_id": "U01_PLUS_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "I don't have",
+            "he doesn't have",
+            "a pen",
+            "a phone",
+            "a computer",
+            "a dog",
+            "Do you have"
+          ],
+          "dialogue_id": "U01_PLUS_L01_D01",
+          "pressure_id": "U01_PLUS_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Do you have",
+            "Does she have",
+            "Yes, I do",
+            "No, I don't",
+            "a cat",
+            "a pet"
+          ],
+          "dialogue_id": "U01_PLUS_L01_D01",
+          "pressure_id": "U01_PLUS_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U01_PLUS_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "1st Person vs 3rd Person Possession Forms",
+        "dialogue_id": "U01_PLUS_L01_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>I have\\</blue\\> a bag too.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "\\<red\\>He has\\</red\\> a car.",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Affirmative vs Negative Possession",
+        "dialogue_id": "U01_PLUS_L02_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>I have\\</blue\\> a computer.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "\\<red\\>I don't have\\</red\\> a pen.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "2nd Person vs 3rd Person Auxiliary Question Forms",
+        "dialogue_id": "U01_PLUS_L03_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>Do you\\</blue\\> have a pet?",
+          "speaker": "Nora"
+        },
+        "speaker_b": {
+          "text": "\\<red\\>Does Sara\\</red\\> have a pet?",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u01_plus_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U02",
+    "title": {
+      "en": "Daily Routines"
+    },
+    "grammarFocus": "Present Simple",
+    "scalabilityLevel": 2,
+    "lessonIds": [
+      "U02_L01",
+      "U02_L02",
+      "U02_L03",
+      "U02_L04"
+    ],
+    "dialogueIds": [
+      "U02_L01_D01",
+      "U02_L02_D01",
+      "U02_L03_D01",
+      "U02_L04_D01"
+    ],
+    "mission": {
+      "mission_id": "U02_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I wake up",
+        "I get dressed",
+        "I have breakfast",
+        "I leave the house",
+        "in the morning",
+        "at seven",
+        "I am working",
+        "I am studying",
+        "I am watching TV",
+        "I am reading",
+        "now",
+        "at school",
+        "always",
+        "usually",
+        "sometimes",
+        "never",
+        "play sports",
+        "every day",
+        "I don't",
+        "He doesn't",
+        "Do you",
+        "Does she",
+        "go to sleep",
+        "early"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I wake up",
+            "I get dressed",
+            "I have breakfast",
+            "I leave the house",
+            "in the morning",
+            "at seven",
+            "I am working",
+            "I am studying",
+            "I am watching TV"
+          ],
+          "dialogue_id": "U02_L01_D01",
+          "pressure_id": "U02_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "I am watching TV",
+            "I am reading",
+            "now",
+            "at school",
+            "always",
+            "usually",
+            "sometimes",
+            "never",
+            "play sports"
+          ],
+          "dialogue_id": "U02_L01_D01",
+          "pressure_id": "U02_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "play sports",
+            "every day",
+            "I don't",
+            "He doesn't",
+            "Do you",
+            "Does she",
+            "go to sleep",
+            "early"
+          ],
+          "dialogue_id": "U02_L01_D01",
+          "pressure_id": "U02_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U02_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "3rd Person Singular '-s' (Pattern L5)",
+        "dialogue_id": "U02_L01_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>wake up\\</blue\\> at seven.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "My father \\<red\\>wakes up\\</red\\> at seven too.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Routine (Present Simple) vs Current Action (Present Continuous)",
+        "dialogue_id": "U02_L02_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>read\\</blue\\> in the morning.",
+          "speaker": "Sara"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>am watching\\</red\\> TV now!",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Frequency Adverb Opposites",
+        "dialogue_id": "U02_L03_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>sometimes\\</blue\\> play tennis.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>never\\</red\\> play sports.",
+          "speaker": "Nora"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Dropped 3rd Person '-s' with Auxiliary (Double-Conjugation Trap)",
+        "dialogue_id": "U02_L04_D01",
+        "speaker_a": {
+          "text": "He always wake\\<blue\\>s\\</blue\\> up at ten. *(Note: Used synonymous verb 'wakes' vs 'goes' to highlight morphological shift clearly across the dialogue spine).*",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "He doesn't \\<red\\>wake\\</red\\> up early\\!",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u02_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U03",
+    "title": {
+      "en": "Likes & Preferences"
+    },
+    "grammarFocus": "like/love/hate + noun/verb-ing",
+    "scalabilityLevel": 2,
+    "lessonIds": [
+      "U03_L01",
+      "U03_L02",
+      "U03_L03",
+      "U03_L04"
+    ],
+    "dialogueIds": [
+      "U03_L01_D01",
+      "U03_L02_D01",
+      "U03_L03_D01",
+      "U03_L04_D01"
+    ],
+    "mission": {
+      "mission_id": "U03_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I like pizza",
+        "I love chocolate",
+        "I hate",
+        "pizza",
+        "chocolate",
+        "is delicious",
+        "I like reading",
+        "playing",
+        "watching",
+        "swimming",
+        "studying",
+        "cooking",
+        "Do you like",
+        "What do you like",
+        "Does she like",
+        "What does he like",
+        "Yes, I do",
+        "No, I don't",
+        "friendly people",
+        "kind teachers",
+        "funny movies",
+        "smart students",
+        "quiet places",
+        "helpful friends"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I like pizza",
+            "I love chocolate",
+            "I hate",
+            "pizza",
+            "chocolate",
+            "is delicious",
+            "I like reading",
+            "playing",
+            "watching"
+          ],
+          "dialogue_id": "U03_L01_D01",
+          "pressure_id": "U03_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "watching",
+            "swimming",
+            "studying",
+            "cooking",
+            "Do you like",
+            "What do you like",
+            "Does she like",
+            "What does he like",
+            "Yes, I do"
+          ],
+          "dialogue_id": "U03_L01_D01",
+          "pressure_id": "U03_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Yes, I do",
+            "No, I don't",
+            "friendly people",
+            "kind teachers",
+            "funny movies",
+            "smart students",
+            "quiet places",
+            "helpful friends"
+          ],
+          "dialogue_id": "U03_L01_D01",
+          "pressure_id": "U03_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U03_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Degrees of Preference",
+        "dialogue_id": "U03_L01_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>like\\</blue\\> pizza.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>love\\</red\\> pizza.",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Affirmative vs Negative Preference (Gerunds)",
+        "dialogue_id": "U03_L02_D01",
+        "speaker_a": {
+          "text": "She \\<blue\\>likes reading\\</blue\\> too.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "But she \\<red\\>doesn't like swimming\\</red\\>.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "1st/2nd Person vs 3rd Person Auxiliary (do/does)",
+        "dialogue_id": "U03_L03_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>Do you\\</blue\\> like the food here?",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "\\<red\\>Does Nora\\</red\\> like pizza?",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Adjective Placement (Predicate Adjective vs. Noun Phrase)",
+        "dialogue_id": "U03_L04_D01",
+        "speaker_a": {
+          "text": "The students here \\<blue\\>are friendly\\</blue\\>.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "I like \\<red\\>friendly people\\</red\\>.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u03_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U04",
+    "title": {
+      "en": "Past States"
+    },
+    "grammarFocus": "was/were",
+    "scalabilityLevel": 3,
+    "lessonIds": [
+      "U04_L01",
+      "U04_L02",
+      "U04_L03",
+      "U04_L04",
+      "U04_L05"
+    ],
+    "dialogueIds": [
+      "U04_L01_D01",
+      "U04_L02_D01",
+      "U04_L03_D01",
+      "U04_L04_D01",
+      "U04_L05_D01"
+    ],
+    "mission": {
+      "mission_id": "U04_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I was happy",
+        "She was tired",
+        "We were excited",
+        "He wasn't nervous",
+        "They weren't sad",
+        "yesterday",
+        "I was at the museum",
+        "She was at the party",
+        "We were at the beach",
+        "They were at the park",
+        "yesterday evening",
+        "last week",
+        "all morning",
+        "all day",
+        "all evening",
+        "last night",
+        "last week",
+        "yesterday afternoon",
+        "wasn't",
+        "weren't",
+        "Was he",
+        "Were you",
+        "Yes, I was",
+        "No, I wasn't",
+        "I was angry",
+        "I was upset",
+        "I was worried",
+        "I was surprised",
+        "because",
+        "and"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I was happy",
+            "She was tired",
+            "We were excited",
+            "He wasn't nervous",
+            "They weren't sad",
+            "yesterday",
+            "I was at the museum",
+            "She was at the party",
+            "We were at the beach",
+            "They were at the park",
+            "yesterday evening"
+          ],
+          "dialogue_id": "U04_L01_D01",
+          "pressure_id": "U04_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "yesterday evening",
+            "last week",
+            "all morning",
+            "all day",
+            "all evening",
+            "last night",
+            "last week",
+            "yesterday afternoon",
+            "wasn't",
+            "weren't",
+            "Was he"
+          ],
+          "dialogue_id": "U04_L01_D01",
+          "pressure_id": "U04_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Was he",
+            "Were you",
+            "Yes, I was",
+            "No, I wasn't",
+            "I was angry",
+            "I was upset",
+            "I was worried",
+            "I was surprised",
+            "because",
+            "and"
+          ],
+          "dialogue_id": "U04_L01_D01",
+          "pressure_id": "U04_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U04_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Present State vs Past State (am vs was)",
+        "dialogue_id": "U04_L01_D01",
+        "speaker_a": {
+          "text": "Yes, I \\<blue\\>am\\</blue\\> tired today.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "But I \\<red\\>was\\</red\\> happy yesterday\\!",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Present Location vs Past Location (am vs was)",
+        "dialogue_id": "U04_L02_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>am\\</blue\\> at the library now.",
+          "speaker": "Sara"
+        },
+        "speaker_b": {
+          "text": "But I \\<red\\>was\\</red\\> at the museum yesterday evening.",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Present Habit vs Past Duration (are vs was)",
+        "dialogue_id": "U04_L03_D01",
+        "speaker_a": {
+          "text": "You \\<blue\\>are\\</blue\\> always at home.",
+          "speaker": "Nora"
+        },
+        "speaker_b": {
+          "text": "But I \\<red\\>was\\</red\\> busy all day.",
+          "speaker": "Nora"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Affirmative Past vs Negative Past",
+        "dialogue_id": "U04_L04_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>was\\</blue\\> at home too.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>wasn't\\</red\\> excited about the party.",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Simple Statement vs Compound Reason (Use of connector)",
+        "dialogue_id": "U04_L05_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>was\\</blue\\> worried.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "I was worried \\<red\\>because\\</red\\> the exam was difficult.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u04_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U05",
+    "title": {
+      "en": "Regular Past Actions"
+    },
+    "grammarFocus": "Past Simple — regular verbs",
+    "scalabilityLevel": 3,
+    "lessonIds": [
+      "U05_L01",
+      "U05_L02"
+    ],
+    "dialogueIds": [
+      "U05_L01_D01",
+      "U05_L02_D01"
+    ],
+    "mission": {
+      "mission_id": "U05_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I played football",
+        "I watched TV",
+        "I visited the museum",
+        "I walked home",
+        "I talked to my friends",
+        "I cleaned my room",
+        "I didn't play",
+        "She didn't visit",
+        "Did you work",
+        "Did they watch",
+        "Yes, I did",
+        "No, I didn't"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I played football",
+            "I watched TV",
+            "I visited the museum",
+            "I walked home",
+            "I talked to my friends"
+          ],
+          "dialogue_id": "U05_L01_D01",
+          "pressure_id": "U05_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "I talked to my friends",
+            "I cleaned my room",
+            "I didn't play",
+            "She didn't visit",
+            "Did you work"
+          ],
+          "dialogue_id": "U05_L01_D01",
+          "pressure_id": "U05_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Did you work",
+            "Did they watch",
+            "Yes, I did",
+            "No, I didn't"
+          ],
+          "dialogue_id": "U05_L01_D01",
+          "pressure_id": "U05_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U05_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Present Habit vs Past Completed Action (Regular -ed)",
+        "dialogue_id": "U05_L01_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>play\\</blue\\> football on Sundays.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "Yesterday, I \\<red\\>played\\</red\\> football with my friends.",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Regular Past Affirmative vs Past Negative (Base Verb Return)",
+        "dialogue_id": "U05_L02_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>visited\\</blue\\> the museum.",
+          "speaker": "Sara"
+        },
+        "speaker_b": {
+          "text": "Adam \\<red\\>didn't visit\\</red\\> the museum.",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u05_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U06",
+    "title": {
+      "en": "Irregular Past Forms"
+    },
+    "grammarFocus": "Past Simple — irregular verbs",
+    "scalabilityLevel": 3,
+    "lessonIds": [
+      "U06_L01",
+      "U06_L02"
+    ],
+    "dialogueIds": [
+      "U06_L01_D01",
+      "U06_L02_D01"
+    ],
+    "mission": {
+      "mission_id": "U06_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I went",
+        "I ate",
+        "I saw",
+        "I bought",
+        "I made",
+        "because",
+        "I didn't go",
+        "She didn't eat",
+        "Did you see",
+        "Did they buy",
+        "What did you make",
+        "Where did he go"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I went",
+            "I ate",
+            "I saw",
+            "I bought",
+            "I made"
+          ],
+          "dialogue_id": "U06_L01_D01",
+          "pressure_id": "U06_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "I made",
+            "because",
+            "I didn't go",
+            "She didn't eat",
+            "Did you see"
+          ],
+          "dialogue_id": "U06_L01_D01",
+          "pressure_id": "U06_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Did you see",
+            "Did they buy",
+            "What did you make",
+            "Where did he go"
+          ],
+          "dialogue_id": "U06_L01_D01",
+          "pressure_id": "U06_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U06_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Regular Past Form vs Irregular Past Form",
+        "dialogue_id": "U06_L01_D01",
+        "speaker_a": {
+          "text": "You \\<blue\\>played\\</blue\\> football last week, right?",
+          "speaker": "Mr. Joseph"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>went\\</red\\> to the city with my family.",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Affirmative Irregular vs Negative Irregular (Base Verb Return)",
+        "dialogue_id": "U06_L02_D01",
+        "speaker_a": {
+          "text": "He \\<blue\\>went\\</blue\\> to the park.",
+          "speaker": "Sara"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>didn't go\\</red\\> to the city.",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u06_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U07",
+    "title": {
+      "en": "Complex Past Narratives"
+    },
+    "grammarFocus": "Past Simple — mixed irregular",
+    "scalabilityLevel": 3,
+    "lessonIds": [
+      "U07_L01",
+      "U07_L02"
+    ],
+    "dialogueIds": [
+      "U07_L01_D01",
+      "U07_L02_D01"
+    ],
+    "mission": {
+      "mission_id": "U07_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I went to the beach",
+        "I took photos",
+        "I bought presents",
+        "We did water sports",
+        "We rode a bike",
+        "We stayed at a hotel",
+        "two days ago",
+        "a week ago",
+        "last summer",
+        "I came",
+        "I lay",
+        "I saw"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I went to the beach",
+            "I took photos",
+            "I bought presents",
+            "We did water sports",
+            "We rode a bike"
+          ],
+          "dialogue_id": "U07_L01_D01",
+          "pressure_id": "U07_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "We rode a bike",
+            "We stayed at a hotel",
+            "two days ago",
+            "a week ago",
+            "last summer"
+          ],
+          "dialogue_id": "U07_L01_D01",
+          "pressure_id": "U07_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "last summer",
+            "I came",
+            "I lay",
+            "I saw"
+          ],
+          "dialogue_id": "U07_L01_D01",
+          "pressure_id": "U07_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U07_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Regular Past (-ed) vs Irregular Past Form",
+        "dialogue_id": "U07_L01_D01",
+        "speaker_a": {
+          "text": "We \\<blue\\>stayed\\</blue\\> at a hotel.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>went\\</red\\> to London\\!",
+          "speaker": "Nora"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Mixed Regular (-ed) vs Irregular Past Verbs",
+        "dialogue_id": "U07_L02_D01",
+        "speaker_a": {
+          "text": "We \\<blue\\>played\\</blue\\> volleyball.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>came\\</red\\> home yesterday.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u07_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U08",
+    "title": {
+      "en": "Rooms & Locations"
+    },
+    "grammarFocus": "there is / there are",
+    "scalabilityLevel": 4,
+    "lessonIds": [
+      "U08_L01",
+      "U08_L02",
+      "U08_L03"
+    ],
+    "dialogueIds": [
+      "U08_L01_D01",
+      "U08_L02_D01",
+      "U08_L03_D01"
+    ],
+    "mission": {
+      "mission_id": "U08_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "There is a bed",
+        "There are chairs",
+        "a desk",
+        "a wardrobe",
+        "a mirror",
+        "my bedroom",
+        "like to draw pictures",
+        "listen to music",
+        "play computer games",
+        "play the guitar",
+        "write a diary",
+        "read a blog",
+        "Everyone is here",
+        "Everything is tidy",
+        "Someone is at the door",
+        "There is nothing to do",
+        "There isn't anyone here",
+        "I don't have anything"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "There is a bed",
+            "There are chairs",
+            "a desk",
+            "a wardrobe",
+            "a mirror",
+            "my bedroom",
+            "like to draw pictures"
+          ],
+          "dialogue_id": "U08_L01_D01",
+          "pressure_id": "U08_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "like to draw pictures",
+            "listen to music",
+            "play computer games",
+            "play the guitar",
+            "write a diary",
+            "read a blog",
+            "Everyone is here"
+          ],
+          "dialogue_id": "U08_L01_D01",
+          "pressure_id": "U08_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Everyone is here",
+            "Everything is tidy",
+            "Someone is at the door",
+            "There is nothing to do",
+            "There isn't anyone here",
+            "I don't have anything"
+          ],
+          "dialogue_id": "U08_L01_D01",
+          "pressure_id": "U08_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U08_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Singular vs Plural Existence (There is / There are)",
+        "dialogue_id": "U08_L01_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>There is\\</blue\\> a big bed.",
+          "speaker": "Sara"
+        },
+        "speaker_b": {
+          "text": "\\<red\\>There are\\</red\\> chairs near the window.",
+          "speaker": "Nora"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Present Simple Action vs Preference + Infinitive",
+        "dialogue_id": "U08_L02_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>listen to music\\</blue\\> too.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "But I \\<red\\>like to listen to music\\</red\\>.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Negative Verb + Any vs Positive Verb + No",
+        "dialogue_id": "U08_L03_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>There isn't anyone\\</blue\\> here.",
+          "speaker": "Nora"
+        },
+        "speaker_b": {
+          "text": "But \\<red\\>there is nothing\\</red\\> there.",
+          "speaker": "Nora"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u08_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U09",
+    "title": {
+      "en": "Clothing & Possession"
+    },
+    "grammarFocus": "Possessive determiners & pronouns",
+    "scalabilityLevel": 4,
+    "lessonIds": [
+      "U09_L01",
+      "U09_L02",
+      "U09_L03"
+    ],
+    "dialogueIds": [
+      "U09_L01_D01",
+      "U09_L02_D01",
+      "U09_L03_D01"
+    ],
+    "mission": {
+      "mission_id": "U09_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "This is my shirt",
+        "These are his shoes",
+        "your jacket",
+        "her scarf",
+        "our socks",
+        "their pants",
+        "The boots are leather",
+        "My shirt is cotton",
+        "The jumper is wool",
+        "This is mine",
+        "These are yours",
+        "That is hers",
+        "Whose scarf is this?",
+        "It is mine",
+        "Is this yours?",
+        "It is hers",
+        "These are ours",
+        "Those are theirs"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "This is my shirt",
+            "These are his shoes",
+            "your jacket",
+            "her scarf",
+            "our socks",
+            "their pants",
+            "The boots are leather"
+          ],
+          "dialogue_id": "U09_L01_D01",
+          "pressure_id": "U09_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "The boots are leather",
+            "My shirt is cotton",
+            "The jumper is wool",
+            "This is mine",
+            "These are yours",
+            "That is hers",
+            "Whose scarf is this?"
+          ],
+          "dialogue_id": "U09_L01_D01",
+          "pressure_id": "U09_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "Whose scarf is this?",
+            "It is mine",
+            "Is this yours?",
+            "It is hers",
+            "These are ours",
+            "Those are theirs"
+          ],
+          "dialogue_id": "U09_L01_D01",
+          "pressure_id": "U09_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U09_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Singular vs Plural Demonstratives with Possession",
+        "dialogue_id": "U09_L01_D01",
+        "speaker_a": {
+          "text": "Is \\<blue\\>this\\</blue\\> your jacket?",
+          "speaker": "Nora"
+        },
+        "speaker_b": {
+          "text": "Are \\<red\\>these\\</red\\> your shoes?",
+          "speaker": "Nora"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Possessive Determiner vs Standalone Possessive Pronoun",
+        "dialogue_id": "U09_L02_D01",
+        "speaker_a": {
+          "text": "Is this shirt \\<blue\\>your shirt\\</blue\\>? (Implicit comparison to L01)",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "Is this shirt \\<red\\>yours\\</red\\>?",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Question Type (Whose vs. Yes/No)",
+        "dialogue_id": "U09_L03_D01",
+        "speaker_a": {
+          "text": "\\<blue\\>Whose\\</blue\\> scarf is this?",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "Is this jacket \\<red\\>yours\\</red\\>?",
+          "speaker": "Adam"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u09_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U10",
+    "title": {
+      "en": "Shopping & Quantities"
+    },
+    "grammarFocus": "Past Simple — shopping context",
+    "scalabilityLevel": 4,
+    "lessonIds": [
+      "U10_L01",
+      "U10_L02",
+      "U10_L03"
+    ],
+    "dialogueIds": [
+      "U10_L01_D01",
+      "U10_L02_D01",
+      "U10_L03_D01"
+    ],
+    "mission": {
+      "mission_id": "U10_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "bought for the party",
+        "biscuits for breakfast",
+        "earrings for my mother",
+        "to wear at the party",
+        "to buy some cheese",
+        "because of the sale",
+        "a few coins",
+        "a few biscuits",
+        "a bit of money",
+        "a bit of cheese",
+        "a lot of jewellery",
+        "some make-up",
+        "sold for",
+        "finished for Monday",
+        "famous for food",
+        "word for",
+        "How much is this?",
+        "Can I have the bill?"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "bought for the party",
+            "biscuits for breakfast",
+            "earrings for my mother",
+            "to wear at the party",
+            "to buy some cheese",
+            "because of the sale",
+            "a few coins"
+          ],
+          "dialogue_id": "U10_L01_D01",
+          "pressure_id": "U10_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "a few coins",
+            "a few biscuits",
+            "a bit of money",
+            "a bit of cheese",
+            "a lot of jewellery",
+            "some make-up",
+            "sold for"
+          ],
+          "dialogue_id": "U10_L01_D01",
+          "pressure_id": "U10_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "sold for",
+            "finished for Monday",
+            "famous for food",
+            "word for",
+            "How much is this?",
+            "Can I have the bill?"
+          ],
+          "dialogue_id": "U10_L01_D01",
+          "pressure_id": "U10_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U10_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Purpose: For (Noun) vs. To (Verb)",
+        "dialogue_id": "U10_L01_D01",
+        "speaker_a": {
+          "text": "I bought it \\<blue\\>for the party\\</blue\\>.",
+          "speaker": "Nora"
+        },
+        "speaker_b": {
+          "text": "She needs them \\<red\\>to wear\\</red\\> at the party.",
+          "speaker": "Sara"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Countable vs Uncountable Quantifiers",
+        "dialogue_id": "U10_L02_D01",
+        "speaker_a": {
+          "text": "I bought \\<blue\\>a few biscuits\\</blue\\>.",
+          "speaker": "Daniel"
+        },
+        "speaker_b": {
+          "text": "I bought \\<red\\>a bit of cheese\\</red\\>.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      },
+      {
+        "stage": 1,
+        "focus": "Functions of FOR (Price vs. Purpose/Definition)",
+        "dialogue_id": "U10_L03_D01",
+        "speaker_a": {
+          "text": "It was sold \\<blue\\>for one thousand dollars\\</blue\\>.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "'System' is the word \\<red\\>for 'tizim'\\</red\\>.",
+          "speaker": "Mr. Joseph"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u10_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U11",
+    "title": {
+      "en": "Life Experiences"
+    },
+    "grammarFocus": "Present Perfect",
+    "scalabilityLevel": 5,
+    "lessonIds": [
+      "U11_L01"
+    ],
+    "dialogueIds": [
+      "U11_L01_D01"
+    ],
+    "mission": {
+      "mission_id": "U11_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I have visited",
+        "She has eaten",
+        "We have seen",
+        "never",
+        "before",
+        "many times"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I have visited",
+            "She has eaten",
+            "We have seen"
+          ],
+          "dialogue_id": "U11_L01_D01",
+          "pressure_id": "U11_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "We have seen",
+            "never",
+            "before"
+          ],
+          "dialogue_id": "U11_L01_D01",
+          "pressure_id": "U11_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "before",
+            "many times"
+          ],
+          "dialogue_id": "U11_L01_D01",
+          "pressure_id": "U11_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U11_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Past Simple vs Present Perfect",
+        "dialogue_id": "U11_L01_D01",
+        "speaker_a": {
+          "text": "She \\<blue\\>liked\\</blue\\> it.",
+          "speaker": "Adam"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>have visited\\</red\\> London many times.",
+          "speaker": "Daniel"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u11_4act.js",
+    "contentStatus": "imported-needs-review"
+  },
+  {
+    "id": "U12",
+    "title": {
+      "en": "Going-to Future"
+    },
+    "grammarFocus": "going to — affirmative, negative, questions",
+    "scalabilityLevel": 5,
+    "lessonIds": [
+      "U12_L01"
+    ],
+    "dialogueIds": [
+      "U12_L01_D01"
+    ],
+    "mission": {
+      "mission_id": "U12_M01",
+      "flow_model": "sandwich",
+      "target_vocab": [
+        "I'm going to study",
+        "She's going to travel",
+        "We're going to eat",
+        "He is going to work",
+        "tomorrow",
+        "next week"
+      ],
+      "stages": [
+        {
+          "stage": 1,
+          "form": "affirmative",
+          "target_vocab": [
+            "I'm going to study",
+            "She's going to travel",
+            "We're going to eat"
+          ],
+          "dialogue_id": "U12_L01_D01",
+          "pressure_id": "U12_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 2,
+          "form": "negative",
+          "target_vocab": [
+            "We're going to eat",
+            "He is going to work",
+            "tomorrow"
+          ],
+          "dialogue_id": "U12_L01_D01",
+          "pressure_id": "U12_L01_D01_1",
+          "mirror_mode": true
+        },
+        {
+          "stage": 3,
+          "form": "interrogative",
+          "target_vocab": [
+            "tomorrow",
+            "next week"
+          ],
+          "dialogue_id": "U12_L01_D01",
+          "pressure_id": "U12_L01_D01_1",
+          "mirror_mode": true
+        }
+      ],
+      "mastery_dialogue_id": "U12_L01_D01_1"
+    },
+    "contrastiveTurns": [
+      {
+        "stage": 1,
+        "focus": "Continuous (Now) vs. Going-to (Plan)",
+        "dialogue_id": "U12_L01_D01",
+        "speaker_a": {
+          "text": "I \\<blue\\>am reading\\</blue\\> a great book now.",
+          "speaker": "Nora"
+        },
+        "speaker_b": {
+          "text": "I \\<red\\>am going to study\\</red\\> tomorrow.",
+          "speaker": "Nora"
+        },
+        "highlights": []
+      }
+    ],
+    "recycling": {
+      "mandatory": {},
+      "ratio_target": {
+        "min": 0.2,
+        "max": 0.4
+      }
+    },
+    "source": "src/data/vocab_cards_u12_4act.js",
+    "contentStatus": "imported-needs-review"
+  }
+]

@@ -1,0 +1,363 @@
+/* ==========================================================================
+   FEEDBACK STATES + 3D BUTTONS + MASCOT + MIC
+   Hook Model engagement patterns with dopamine-optimized feedback
+   
+   Research basis:
+   - Verb Green for CTA → action ↔ completion mapping (memory retention)
+   - 3D tactile shadows → physical press feel (engagement)
+   - Amber glow → dopamine trigger (variable reward)
+   - Soft error → avoids cognitive block from harsh red
+   ========================================================================== */
+
+/* ═══ Primary CTA Buttons ═══ */
+.btn-primary {
+    background: var(--gradient-brand);
+    color: var(--on-primary);
+    min-height: 44px;
+    border: none;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.15s;
+    box-shadow: var(--shadow-float);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 12px 24px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-card);
+}
+
+.btn-primary:active {
+    transform: scale(0.95) translateY(2px);
+    box-shadow: var(--shadow-subtle);
+}
+
+/* ═══ Disabled → Active Check Button ═══ */
+.btn-check-disabled {
+    background: var(--modal-surface-raised);
+    color: var(--modal-text-muted);
+    cursor: not-allowed;
+    min-height: 44px;
+    border: none;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 12px 24px;
+    box-shadow: none;
+    transition: all 0.3s var(--ease-smooth);
+}
+
+.btn-check-active {
+    background: var(--gradient-brand);
+    color: var(--on-primary);
+    box-shadow: var(--shadow-float);
+    cursor: pointer;
+}
+
+/* ═══ POS-Colored Word Chips (Jumble Exercise) ═══ */
+.word-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    color: white;
+    cursor: pointer;
+    transition: all 0.15s;
+    user-select: none;
+    border: none;
+}
+
+.word-chip:hover {
+    transform: translateY(-2px);
+}
+
+.word-chip:active {
+    transform: scale(0.95) translateY(4px);
+    box-shadow: none;
+}
+
+.word-chip[data-pos="noun"] {
+    background: var(--fk-noun);
+    box-shadow: var(--shadow-3d-orange);
+}
+
+.word-chip[data-pos="verb"] {
+    background: var(--fk-verb);
+    box-shadow: var(--shadow-3d-green);
+}
+
+.word-chip[data-pos="adj"],
+.word-chip[data-pos="adv"] {
+    background: var(--fk-adj);
+    box-shadow: var(--shadow-3d-blue);
+}
+
+/* Generic chip (no POS specified) */
+.word-chip:not([data-pos]) {
+    background: var(--primary);
+    box-shadow: 0 4px 0 0 rgba(74, 64, 224, 0.5);
+}
+
+/* ═══ Answer Slots (Jumble Drop Zone) ═══ */
+.answer-slot {
+    display: inline-block;
+    min-width: 60px;
+    height: 48px;
+    border: 2px dashed rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    background: transparent;
+    margin: 4px;
+}
+
+.answer-slot.filled {
+    border-style: solid;
+    border-color: var(--primary);
+    background: rgba(74, 64, 224, 0.08);
+}
+
+/* ═══ Bottom-Sheet Word Bank ═══ */
+.word-bank-sheet {
+    background: var(--modal-surface);
+    border-radius: 24px 24px 0 0;
+    padding: 24px;
+    padding-bottom: 32px;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ═══ Success State + Kitobcha Mascot ═══ */
+.is-correct,
+.answer-correct {
+    background: var(--verb-green) !important;
+    color: #fff !important;
+    border-color: var(--verb-green) !important;
+    animation: successPop 0.4s var(--ease-bounce);
+}
+
+@keyframes successPop {
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.feedback-mascot--success {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.feedback-mascot--success .mascot {
+    animation: mascotCelebrate 0.8s ease-out;
+}
+
+/* ═══ Error State + Kitobjon Mascot ═══ */
+.is-wrong,
+.answer-incorrect {
+    border: 2px solid #FF6B6B !important;
+    background: rgba(255, 107, 107, 0.08) !important;
+    animation: gentleShake 0.4s ease;
+}
+
+@keyframes gentleShake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-6px);
+    }
+
+    40% {
+        transform: translateX(6px);
+    }
+
+    60% {
+        transform: translateX(-4px);
+    }
+
+    80% {
+        transform: translateX(4px);
+    }
+}
+
+.feedback-mascot--error {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.feedback-mascot--error .mascot-speech {
+    background: #fff3cd;
+    padding: 8px 14px;
+    border-radius: 12px;
+    border-bottom-left-radius: 0;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+/* ═══ Mascot Component ═══ */
+.mascot {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.mascot--sm {
+    width: 40px;
+    height: 40px;
+}
+
+.mascot--lg {
+    width: 96px;
+    height: 96px;
+}
+
+.mascot--xl {
+    width: 128px;
+    height: 128px;
+}
+
+.mascot--bounce {
+    animation: mascotBounce 0.6s var(--ease-bounce);
+}
+
+.mascot--celebrate {
+    animation: mascotCelebrate 0.8s ease-out;
+}
+
+.mascot--peek {
+    animation: mascotPeek 0.5s ease-out forwards;
+}
+
+@keyframes mascotBounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes mascotCelebrate {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(1.15) rotate(-5deg);
+    }
+
+    50% {
+        transform: scale(1.15) rotate(5deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes mascotPeek {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ═══ Mic Button (Speaking exercises) ═══ */
+.mic-btn {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--verb-green);
+    box-shadow: var(--glow-green);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mic-btn:hover {
+    transform: scale(1.05);
+}
+
+.mic-btn:active {
+    transform: scale(0.95);
+}
+
+.mic-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: micPing 2s ease-out infinite;
+    pointer-events: none;
+}
+
+@keyframes micPing {
+    0% {
+        transform: scale(1);
+        opacity: 0.75;
+    }
+
+    100% {
+        transform: scale(1.6);
+        opacity: 0;
+    }
+}
+
+/* ═══ Streak / Reward ═══ */
+.streak-counter,
+.reward-badge {
+    background: var(--primary);
+    color: var(--on-primary);
+    font-weight: 700;
+    border-radius: 20px;
+    padding: 6px 14px;
+    box-shadow: var(--glow-primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* ═══ Progress Glow ═══ */
+.progress-glow-teal {
+    box-shadow: var(--glow-teal);
+}
+
+.progress-glow-amber {
+    box-shadow: var(--glow-amber);
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "source": "src/app-main.js",
+    "line": 264,
+    "expression": "localStorage.clear();"
+  },
+  {
+    "source": "src/app-main.js",
+    "line": 265,
+    "expression": "sessionStorage.clear();"
+  },
+  {
+    "source": "src/components/feature-coach-mark.js",
+    "line": 22,
+    "expression": "sessionStorage.getItem(SEEN_KEY_PREFIX + featureId) === '1';"
+  },
+  {
+    "source": "src/components/feature-coach-mark.js",
+    "line": 32,
+    "expression": "sessionStorage.setItem(SEEN_KEY_PREFIX + featureId, '1');"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 147,
+    "expression": "localStorage.getItem(STORAGE_KEY) || '{}');"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 154,
+    "expression": "localStorage.getItem(STORAGE_KEY) || '{}');"
+  },
+  {
+    "source": "src/components/instruction-banner.js",
+    "line": 156,
+    "expression": "localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 50,
+    "expression": "localStorage.getItem('classroom_state');"
+  },
+  {
+    "source": "src/core/classroom-mode.js",
+    "line": 69,
+    "expression": "localStorage.setItem('classroom_state', JSON.stringify(classroomState));"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 31,
+    "expression": "localStorage.getItem(STORAGE_KEY);"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 46,
+    "expression": "localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(completedCards)));"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 203,
+    "expression": "localStorage.getItem(unlockKey) || '[]');"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 207,
+    "expression": "localStorage.setItem(unlockKey, JSON.stringify(existing));"
+  },
+  {
+    "source": "src/features/vocab-card-state.js",
+    "line": 220,
+    "expression": "localStorage.getItem('unlockedBubbles') || '[]');"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 53,
+    "expression": "localStorage.getItem(MASTERY_STORAGE_KEY) || '{}');"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 61,
+    "expression": "localStorage.setItem(MASTERY_STORAGE_KEY, JSON.stringify(state));"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 76,
+    "expression": "localStorage.getItem(VANISH_STORAGE_KEY) || 'full';"
+  },
+  {
+    "source": "src/tiles/dialogue-tile.js",
+    "line": 80,
+    "expression": "localStorage.setItem(VANISH_STORAGE_KEY, mode);"
+  },
+  {
+    "source": "src/tiles/vocab-tile.js",
+    "line": 744,
+    "expression": "localStorage.getItem('unlockedBubbles') || '[]';"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 28,
+    "expression": "localStorage.getItem('masteredKeys');"
+  },
+  {
+    "source": "src/utils/language-display.js",
+    "line": 43,
+    "expression": "localStorage.setItem('masteredKeys', JSON.stringify([...masteredKeys]));"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 34,
+    "expression": "localStorage.getItem(STORAGE_KEY) || LANGUAGES.UZ;"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 42,
+    "expression": "localStorage.getItem(STORAGE_KEY) !== null;"
+  },
+  {
+    "source": "src/utils/language.js",
+    "line": 54,
+    "expression": "localStorage.setItem(STORAGE_KEY, langCode);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 24,
+    "expression": "localStorage.setItem(test, test);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 25,
+    "expression": "localStorage.removeItem(test);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 39,
+    "expression": "sessionStorage.setItem(test, test);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 40,
+    "expression": "sessionStorage.removeItem(test);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 59,
+    "expression": "localStorage.getItem(key);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 76,
+    "expression": "localStorage.setItem(key, JSON.stringify(value));"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 91,
+    "expression": "localStorage.removeItem(key);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 111,
+    "expression": "sessionStorage.getItem(key);"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 128,
+    "expression": "sessionStorage.setItem(key, JSON.stringify(value));"
+  },
+  {
+    "source": "src/utils/storage.js",
+    "line": 143,
+    "expression": "sessionStorage.removeItem(key);"
+  }
+]

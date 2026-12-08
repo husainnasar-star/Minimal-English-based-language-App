@@ -1,0 +1,177 @@
+{
+  "U01": {
+    "targetChunks": [],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC"
+    ],
+    "grammarFocus": [
+      "be_verbs",
+      "subject_pronouns",
+      "possessives"
+    ]
+  },
+  "U02": {
+    "targetChunks": [
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "PLACE_ABSOLUTE",
+      "ADVERB_MANNER"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "TIME_FREQUENCY",
+      "ADVERB_FREQUENCY",
+      "PLACE_ABSOLUTE",
+      "ADVERB_MANNER"
+    ],
+    "grammarFocus": [
+      "present_simple",
+      "third_person_s",
+      "adverbs_frequency"
+    ]
+  },
+  "U03": {
+    "targetChunks": [
+      "WH_QUESTION",
+      "NOUN_PHRASE_BASIC"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "TIME_FREQUENCY",
+      "ADVERB_FREQUENCY",
+      "PLACE_ABSOLUTE",
+      "ADVERB_MANNER",
+      "WH_QUESTION",
+      "ADJECTIVE_PHRASE"
+    ],
+    "grammarFocus": [
+      "like_love_hate",
+      "object_pronouns",
+      "wh_questions"
+    ]
+  },
+  "U04": {
+    "targetChunks": [
+      "ADJECTIVE_PHRASE"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "TIME_FREQUENCY",
+      "PLACE_ABSOLUTE",
+      "WH_QUESTION",
+      "ADJECTIVE_PHRASE"
+    ],
+    "grammarFocus": [
+      "was_were",
+      "past_adjectives"
+    ]
+  },
+  "U05": {
+    "targetChunks": [
+      "TIME_PAST"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "TIME_FREQUENCY",
+      "PLACE_ABSOLUTE",
+      "WH_QUESTION",
+      "ADJECTIVE_PHRASE"
+    ],
+    "grammarFocus": [
+      "past_simple_regular",
+      "time_markers_past"
+    ]
+  },
+  "U06": {
+    "targetChunks": [
+      "QUANTIFIER_PHRASE"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "TIME_FREQUENCY",
+      "PLACE_ABSOLUTE",
+      "WH_QUESTION",
+      "ADJECTIVE_PHRASE",
+      "QUANTIFIER_PHRASE"
+    ],
+    "grammarFocus": [
+      "past_simple_irregular",
+      "negative_didnt"
+    ]
+  },
+  "U07": {
+    "targetChunks": [
+      "QUANTIFIER_PHRASE"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "TIME_FREQUENCY",
+      "PLACE_ABSOLUTE",
+      "WH_QUESTION",
+      "ADJECTIVE_PHRASE",
+      "QUANTIFIER_PHRASE"
+    ],
+    "grammarFocus": [
+      "future_will",
+      "future_going_to"
+    ]
+  },
+  "U08": {
+    "targetChunks": [
+      "QUANTIFIER_PHRASE"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "QUANTIFIER_PHRASE"
+    ],
+    "grammarFocus": []
+  },
+  "U09": {
+    "targetChunks": [
+      "QUANTIFIER_PHRASE"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "QUANTIFIER_PHRASE"
+    ],
+    "grammarFocus": []
+  },
+  "U10": {
+    "targetChunks": [
+      "QUANTIFIER_PHRASE"
+    ],
+    "availableChunks": [
+      "SUBJECT_BE",
+      "NOUN_PHRASE_BASIC",
+      "TIME_ABSOLUTE",
+      "TIME_PERIOD",
+      "QUANTIFIER_PHRASE"
+    ],
+    "grammarFocus": []
+  }
+}

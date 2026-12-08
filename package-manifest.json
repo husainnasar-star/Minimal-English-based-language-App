@@ -1,0 +1,1127 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 4931,
+    "sha256": "0c32654cb16b86388f3aa11698095099565d49767eb473edac9b415c3713b216"
+  },
+  {
+    "path": "content/curriculum-handbook.md",
+    "bytes": 773715,
+    "sha256": "4dbb5b115a594cc5c68dab7f16432d749396d333e036227675aa262e2835dcf9"
+  },
+  {
+    "path": "content/lexicon.csv",
+    "bytes": 16252,
+    "sha256": "5d4e8684214d952f3ceb09d82d3ba43c27467279a67b0ce2e8cb3526f15da01d"
+  },
+  {
+    "path": "content/normalized/activities.json",
+    "bytes": 1602051,
+    "sha256": "5ac6edb4f5ead3a5c9c76c6e3b7580c22827836e0f0bf27032add46583d04127"
+  },
+  {
+    "path": "content/normalized/cards.json",
+    "bytes": 1323467,
+    "sha256": "691eb09b687c709eacf2416cb777cf2c517aea1612ee392209933a14dade84f6"
+  },
+  {
+    "path": "content/normalized/dialogue-lines.json",
+    "bytes": 233544,
+    "sha256": "02f546d53260f3a5454adc9f24d50ed15f34ef181cc5b7ade931a2a2a50cc464"
+  },
+  {
+    "path": "content/normalized/dialogues.json",
+    "bytes": 25556,
+    "sha256": "540c95cda645389c8f9372e1bf8d324862958d5a989298a4ab99ad3cfbc9ac54"
+  },
+  {
+    "path": "content/normalized/lessons.json",
+    "bytes": 36519,
+    "sha256": "49b9c4106cf0a92e4c4ebdf853f7a0de578c4230bfcb07f2679920647d14be58"
+  },
+  {
+    "path": "content/normalized/units.json",
+    "bytes": 48133,
+    "sha256": "80e7d93bd46a2c7a0db94620dedc9c4e0aca155b70de2bdb66ce085d12e5f9e0"
+  },
+  {
+    "path": "content/raw-units/U00.json",
+    "bytes": 37631,
+    "sha256": "78f44b50cdd0ffbecbdc00041a431c10ef0fcaefd0c2ead236721d5f1c876508"
+  },
+  {
+    "path": "content/raw-units/U01.json",
+    "bytes": 104850,
+    "sha256": "2506769f8c0cd2306c083b03a3edfdb43b78d536678ffe0beac647f1dc0c2f0d"
+  },
+  {
+    "path": "content/raw-units/U01_PLUS.json",
+    "bytes": 116836,
+    "sha256": "ddc6d1e48e18c81bcd82f73a75bfe9d38d66aa5d8b7179a699ce7f5e75708fb5"
+  },
+  {
+    "path": "content/raw-units/U02.json",
+    "bytes": 156657,
+    "sha256": "0b303ad5801e948b76ee8746bfd85f1944534d285625f27ed602bd446648f4bc"
+  },
+  {
+    "path": "content/raw-units/U03.json",
+    "bytes": 161751,
+    "sha256": "471c07a14dc153ceb0747d5dcd09f144b9b1f7ca6ca822b14e254acdb1850476"
+  },
+  {
+    "path": "content/raw-units/U04.json",
+    "bytes": 200207,
+    "sha256": "a3f9a8a4c6aae49db4a0fc624fa0afc26a69a2f2eb27737b106869ddcf596d95"
+  },
+  {
+    "path": "content/raw-units/U05.json",
+    "bytes": 83337,
+    "sha256": "6934acd2341e0b479b0dee597c493b9711d892055849700f4c16cf6a7f77b7b1"
+  },
+  {
+    "path": "content/raw-units/U06.json",
+    "bytes": 81586,
+    "sha256": "f28969d1fbf18b577661f8085899ce4ce9a0d7b4b6d0df1a6683d290ca899236"
+  },
+  {
+    "path": "content/raw-units/U07.json",
+    "bytes": 81972,
+    "sha256": "91a7e87890b2da052b27b38553b98b7d5bcd7394092e9811cef997ccab7639cd"
+  },
+  {
+    "path": "content/raw-units/U08.json",
+    "bytes": 122624,
+    "sha256": "4cc9a9b87e75e921f3775c93c20693031b07b7fbf32a29146000bfcf50927a97"
+  },
+  {
+    "path": "content/raw-units/U09.json",
+    "bytes": 121146,
+    "sha256": "9768a7d1e4d9823632fd58f35cd1d938e301d7ff5c5156c849f1df382ec260f9"
+  },
+  {
+    "path": "content/raw-units/U10.json",
+    "bytes": 125288,
+    "sha256": "e73ad78e73c62e5e80a90874531a1c3864b0b4d24eec6ce34bb7b36648dab037"
+  },
+  {
+    "path": "content/raw-units/U11.json",
+    "bytes": 40855,
+    "sha256": "d2eb5c84a40320bbff4e61f65933761428a466c8c8cf2f57a72ff3571815da1e"
+  },
+  {
+    "path": "content/raw-units/U12.json",
+    "bytes": 42007,
+    "sha256": "4f260a41595f0a832cbe965f66cc1bf5c532a8aa7cfa2163f383654c6c1ea0aa"
+  },
+  {
+    "path": "design/04-design-and-interaction.md",
+    "bytes": 7889,
+    "sha256": "0e9e075e9b0bf8b3ea386d0918c6fc3122d844f13e028ef73229535ebb37b8f7"
+  },
+  {
+    "path": "design/content-media-register.json",
+    "bytes": 82493,
+    "sha256": "b7e9ea1bbd122c82a9c8fbad582566efa62e3cc6684562b064410df6fee5fcfa"
+  },
+  {
+    "path": "design/css-token-blocks.json",
+    "bytes": 14705,
+    "sha256": "604cd685ca228c1385a10e5b7b624e21ba24ebb33aca89f78559bdd1f120dd3f"
+  },
+  {
+    "path": "design/resolved-token-reference.json",
+    "bytes": 12323,
+    "sha256": "64c3fe25b0b07dad63a08e427401bc86c145e296b95b4d91a6f4e38811518671"
+  },
+  {
+    "path": "engineering/05-architecture-and-contracts.md",
+    "bytes": 7286,
+    "sha256": "46e7c66852a7a55aa317bd5bae94b34feaa2a1c8b9e85ae6d0d1935565eea7ad"
+  },
+  {
+    "path": "engineering/asset-reference-trace.json",
+    "bytes": 1368,
+    "sha256": "a6f27e573180b48bb0675d0a7a47827d8873f63fdb5ca2c868d526fac81cb186"
+  },
+  {
+    "path": "engineering/content-contracts.ts",
+    "bytes": 5487,
+    "sha256": "b3b778f8828bef6b44210c2027e54a7057f35038477aaf425dcab85917b4bc5e"
+  },
+  {
+    "path": "engineering/event-trace.json",
+    "bytes": 23782,
+    "sha256": "90926061e4ec09e4182c4dafb2cf5a91651afc5149f36f8c238bcd99d1c1a7d1"
+  },
+  {
+    "path": "engineering/flow-model.json",
+    "bytes": 925,
+    "sha256": "34e4b5949b15d0549fc8ebe2f9ba623069e4d3806c3ed1ade84c0fa0b2af9d83"
+  },
+  {
+    "path": "engineering/function-trace.json",
+    "bytes": 64123,
+    "sha256": "73b5e390df6b5e77a6216834734080aefe2a760368d7a068336bc9e4b6f8dc06"
+  },
+  {
+    "path": "engineering/navigation-trace.json",
+    "bytes": 5296,
+    "sha256": "9769e5057b0305851fb02aa4f562f55aba79cafc86b31d44ea61ebba0b46f517"
+  },
+  {
+    "path": "engineering/storage-trace.json",
+    "bytes": 4589,
+    "sha256": "793ec30c080cf9c460b44f3dc8da7fbc41bc5fba88dedceab01d1a444a63726f"
+  },
+  {
+    "path": "locales/ar.json",
+    "bytes": 43965,
+    "sha256": "0f6eae561caed67c9a3b186d1d097295c0c3b75af84837efd210ee64a3992f8e"
+  },
+  {
+    "path": "locales/en.json",
+    "bytes": 50675,
+    "sha256": "0c75c63f9a619e1426583bfcc4454d7382a6623867d6832b4ee43635a36b88b2"
+  },
+  {
+    "path": "locales/id.json",
+    "bytes": 3,
+    "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  },
+  {
+    "path": "locales/ru.json",
+    "bytes": 3,
+    "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  },
+  {
+    "path": "locales/uz.json",
+    "bytes": 53580,
+    "sha256": "2e0e1a4124c5a508ff151aa8a9b94bd02b849838084d48496c09b9514930c036"
+  },
+  {
+    "path": "locales/zh.json",
+    "bytes": 3,
+    "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  },
+  {
+    "path": "pedagogy/02-learning-and-assessment.md",
+    "bytes": 10031,
+    "sha256": "0657cd7d479126d87884624ecc0e1a0e126ffb2af77ba764823a1841b277685d"
+  },
+  {
+    "path": "pedagogy/extracted/ACTIVITY_METADATA.json",
+    "bytes": 2550,
+    "sha256": "a18ae675de9f7274a209057e9da739702b1b7334191f0c0cf2c81e9829c3c2c8"
+  },
+  {
+    "path": "pedagogy/extracted/ALL_CATEGORIES.json",
+    "bytes": 52,
+    "sha256": "008fe6eb119c0ed4f26f71dd94a4f72ac12b905af2f4c90b0015081edc7daa2a"
+  },
+  {
+    "path": "pedagogy/extracted/ANIMACY_RULES.json",
+    "bytes": 1619,
+    "sha256": "3dcd276694b66ea0bf0b0d6f88e4c1888557f29a8afec48226d15da176c3ae94"
+  },
+  {
+    "path": "pedagogy/extracted/BADGE_CATALOG.json",
+    "bytes": 6362,
+    "sha256": "508bb1d762fa4cb85a5b5a80940426dbc656fd88fea7df5ab138b1a9fff489c4"
+  },
+  {
+    "path": "pedagogy/extracted/CATEGORY_TO_KEY.json",
+    "bytes": 101,
+    "sha256": "22db188189aa785ffb1916eab2428a9676a575561afecd2251057dec05cb9fa9"
+  },
+  {
+    "path": "pedagogy/extracted/CHUNK_TYPES.json",
+    "bytes": 12297,
+    "sha256": "72326dbe179464ab6ffeb1215d864e595fdad1e311d2494ec9261f88f060246e"
+  },
+  {
+    "path": "pedagogy/extracted/CONTRACTION_MAP.json",
+    "bytes": 1631,
+    "sha256": "70794ab2002bae45e48596af54ef716690d3bba63f064deaede5f1bc696e9317"
+  },
+  {
+    "path": "pedagogy/extracted/DEFAULT_STRINGS.json",
+    "bytes": 1312,
+    "sha256": "2b1f1071b060781502ace0e70865dc1d5bfce254f6fd6404e7222d9a96df4409"
+  },
+  {
+    "path": "pedagogy/extracted/ExampleVariationEngine.json",
+    "bytes": 9562,
+    "sha256": "a63031f6d2d892b71b471170687eb9c50f5eba2712b14d0b9f4402ad3e3a8683"
+  },
+  {
+    "path": "pedagogy/extracted/PACE_MULTIPLIERS.json",
+    "bytes": 48,
+    "sha256": "defa611e6206746004e7ac1167edf1271a7dd4faa7633a0dd0d43a4619f14acc"
+  },
+  {
+    "path": "pedagogy/extracted/POSITION_RULES.json",
+    "bytes": 570,
+    "sha256": "2a10798165647b874a7c09ba2634b307b29a70e4643d23b38cd2f30fa76669f3"
+  },
+  {
+    "path": "pedagogy/extracted/SEMANTIC_CATEGORIES.json",
+    "bytes": 25532,
+    "sha256": "2b96eaf2b14cbf97ef1ad4d506d57714b518c71e6176d10bd3397e6661485d58"
+  },
+  {
+    "path": "pedagogy/extracted/SEMANTIC_COMPATIBILITY.json",
+    "bytes": 9074,
+    "sha256": "fc8c70e1382a845525a1d71ad77e1621277ac5564e0534b83d442455256babd3"
+  },
+  {
+    "path": "pedagogy/extracted/SEMANTIC_SWAP_GROUPS.json",
+    "bytes": 2415,
+    "sha256": "c7c4125c731cc5b169d6f62e09b35314989bc5f22a02a025e908b7bdc9448113"
+  },
+  {
+    "path": "pedagogy/extracted/SUBJECT_LIBRARY.json",
+    "bytes": 1884,
+    "sha256": "eb81de26283f195c35e2dc736f281c826778edeb4464cc097c54c1ff76129802"
+  },
+  {
+    "path": "pedagogy/extracted/TILE_ORDER.json",
+    "bytes": 49,
+    "sha256": "be2f0919fdd345b0260ca6f7be6c1159b8c78c90a146603c50641c6e5e9039eb"
+  },
+  {
+    "path": "pedagogy/extracted/TRANSITIVITY_RULES.json",
+    "bytes": 1562,
+    "sha256": "9119d2a02963d6dd184010a080a9c2072ade3f4514f0b7fb4a6a39eaee6122b9"
+  },
+  {
+    "path": "pedagogy/extracted/UNIT_CHUNK_PROGRESSION.json",
+    "bytes": 3359,
+    "sha256": "491235cbc25d5030236fea530ffee19021118cc63baa953c6c9b1b998282b0f7"
+  },
+  {
+    "path": "pedagogy/extracted/UNIT_SEMANTIC_POOLS.json",
+    "bytes": 2378,
+    "sha256": "a3724740ea97bb85171ee693bd98eea0f4a167eb4e2bde955c656a826d4b3225"
+  },
+  {
+    "path": "pedagogy/extracted/VERB_CONJUGATION.json",
+    "bytes": 1331,
+    "sha256": "bdde47c825df67ef7eb425ecc0e28153bdf33a60e5e916224dc543b3bbc36a51"
+  },
+  {
+    "path": "pedagogy/extracted/XP_LEVELS.json",
+    "bytes": 84,
+    "sha256": "35309f313f30e4fabad9372c6ab71fc5a5b6d5b67d430bdf68eb0a8f8c098356"
+  },
+  {
+    "path": "pedagogy/extracted/classroomState.json",
+    "bytes": 148,
+    "sha256": "e8b9fe43078c1d4b28af0f173c6f14bb0c280db40ed7c1634d3be842678c2b42"
+  },
+  {
+    "path": "pedagogy/rule-ledger.json",
+    "bytes": 1251,
+    "sha256": "ae00377cea2a60afc420f2ddc23b8e72c9e40f815ce1e4344cdcca4743550d93"
+  },
+  {
+    "path": "reference/initial-audit.md",
+    "bytes": 32104,
+    "sha256": "355ed1ddb8f25d21c53351b281d1f27351e17c931d676478388cde0aa681d136"
+  },
+  {
+    "path": "reference/source/app-main.js",
+    "bytes": 9369,
+    "sha256": "add944f3d86121807823e9cb6c75bc649361144f30108eeb8d18b3a2432be68b"
+  },
+  {
+    "path": "reference/source/components/activity-context-card.js",
+    "bytes": 10408,
+    "sha256": "a92ee2531ac456ab32706680e3d17afb2dbd00be3e06f2dce41614979b536770"
+  },
+  {
+    "path": "reference/source/components/button.js",
+    "bytes": 10032,
+    "sha256": "69c04e635523e71002eec35672d4005f1fdb9a00ee39dd6436c97d5a0cf356e7"
+  },
+  {
+    "path": "reference/source/components/class-profile.js",
+    "bytes": 50187,
+    "sha256": "8d84d8d66f2dc9ee313430cd67e49729268bbdcc9943fa99a5d9df2861553c57"
+  },
+  {
+    "path": "reference/source/components/dialogue-settings-panel.js",
+    "bytes": 6281,
+    "sha256": "81feb0daddff59d802b6cc5d8260566a37246d231683d12c67736b3399240a18"
+  },
+  {
+    "path": "reference/source/components/feature-coach-mark.js",
+    "bytes": 5266,
+    "sha256": "a2ae573c3d30a2de12a89fb4c38d3e122ef2daaddb2bacad0c5a352b767787de"
+  },
+  {
+    "path": "reference/source/components/index.js",
+    "bytes": 359,
+    "sha256": "b02d515924e7b647abc714ceb3ca8dfb07d575244512eb9e38cf680fb1b462ba"
+  },
+  {
+    "path": "reference/source/components/instruction-banner.js",
+    "bytes": 8410,
+    "sha256": "da350aff060a3cdc1a2a493afa8e18724a12da36151b4153cc5658f1396e93f3"
+  },
+  {
+    "path": "reference/source/components/language-selector.js",
+    "bytes": 2060,
+    "sha256": "e9ab20d7e3f9ca40a77c732b1e59dc6c03370bbaea3800393fcbed60a5adcead"
+  },
+  {
+    "path": "reference/source/components/loading-spinner.js",
+    "bytes": 1632,
+    "sha256": "1051ffa96c611a22cce075c1a38f1882e9db4faa93193b676308aa415ca7989c"
+  },
+  {
+    "path": "reference/source/components/mission-briefing.js",
+    "bytes": 13351,
+    "sha256": "e4814fc82e8e5788ff00910c3655de8eeb32c848cbae2d265ff0c6b1ac223398"
+  },
+  {
+    "path": "reference/source/components/xp-display.js",
+    "bytes": 15179,
+    "sha256": "2a477542ed985e6151a4975bc2294cc1e3e4e70eed58936d95676d7c05b86675"
+  },
+  {
+    "path": "reference/source/core/badge-catalog.js",
+    "bytes": 11454,
+    "sha256": "4b779911952b22a59184a6de767af72c4d773821272ddfc176037ae3ad8ef499"
+  },
+  {
+    "path": "reference/source/core/chunk-system.js",
+    "bytes": 23361,
+    "sha256": "b16988fa40b834762a10ab9ee2de1b01cfb14773ff8134f42f8338ec3a65c297"
+  },
+  {
+    "path": "reference/source/core/classroom-mode.js",
+    "bytes": 10364,
+    "sha256": "89445c1a7f3c0e28e153346ca2b31e6b48f6b9da8a87e997b1ae9e6652b0bb57"
+  },
+  {
+    "path": "reference/source/core/curriculum-loader.js",
+    "bytes": 26570,
+    "sha256": "ec668440a34c5797b41b60021697ade2c9ab21469eaac25b808490ee28ba4b4b"
+  },
+  {
+    "path": "reference/source/core/example-variation-engine.js",
+    "bytes": 13988,
+    "sha256": "576207f0c560308a5bbf714d58d6cb5bc0d2004bbdfac5469d76a6a0b71006bd"
+  },
+  {
+    "path": "reference/source/core/helpers.js",
+    "bytes": 9639,
+    "sha256": "b7440bd52fa31a716a02ceee2608a4ab1edd225973b7329641f0174945716c9f"
+  },
+  {
+    "path": "reference/source/core/i18n.js",
+    "bytes": 770,
+    "sha256": "2789e125eabca7156a71f00bfc3b1b9eedbc29c513c8ba793c3cd19ea2779ab1"
+  },
+  {
+    "path": "reference/source/core/index.js",
+    "bytes": 2966,
+    "sha256": "88f34026ff8586bfe5f6e223e27fad8f3b5600c8c8b37ba97aeeba13c67aa7b6"
+  },
+  {
+    "path": "reference/source/core/navigation.js",
+    "bytes": 22024,
+    "sha256": "18484abfe2bfbd6ee410e04506695a938d8d795d88a571ae6d5de2f27d54f2bb"
+  },
+  {
+    "path": "reference/source/core/semantic-tags.js",
+    "bytes": 77102,
+    "sha256": "bbaa2ea4d1c6884a43b01e6f7e55e767e0bd84362b32b28e5e10a6294e8a742c"
+  },
+  {
+    "path": "reference/source/core/teacher-mode.js",
+    "bytes": 15017,
+    "sha256": "934d6192f2b11f72c56adf07275a563560e0cbd58de1bf827915ca16889c5a87"
+  },
+  {
+    "path": "reference/source/core/ui-builders.js",
+    "bytes": 6002,
+    "sha256": "a7ebb181f900a8ade3e2270db4e9fd2612c709bdbc8f3b751086ddf43f64b2f6"
+  },
+  {
+    "path": "reference/source/core/uz-instructions.js",
+    "bytes": 2265,
+    "sha256": "e191aeef745bb6d23c7955d26671cd9a2e691b585c22e9033f34166d3715b746"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u00_4act.js",
+    "bytes": 39009,
+    "sha256": "20f85edde7332b1b019d6e108940f0bb5d8d3875e85870eb68f65ab0c5e67878"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u01_4act.js",
+    "bytes": 108094,
+    "sha256": "f83415e0f92017c18731c535aae2f494e0615e9d10a8bb11ea9adad42545c69a"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u01_plus_4act.js",
+    "bytes": 120434,
+    "sha256": "fa598371045ec46ef135443a1643f6e4a7e3ecdaed96773d751143efde666aa0"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u02_4act.js",
+    "bytes": 161560,
+    "sha256": "a7f8c60ecd50f4e54c8415adb97aa769b7d3d66f2bc4d6c04a817f99bbfec964"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u03_4act.js",
+    "bytes": 166519,
+    "sha256": "04857be2c68fd714fd55773f2878d90e12e374099e458531d1171227b2ced183"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u04_4act.js",
+    "bytes": 206267,
+    "sha256": "d5a095f167603177bd9681456fb6b3740feaef0b4c35516a8c24cd6873d663b9"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u05_4act.js",
+    "bytes": 85898,
+    "sha256": "46a5eafca607b466d71dff557e457f18e8f7b0f418e817893400acacf63be88e"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u06_4act.js",
+    "bytes": 84165,
+    "sha256": "df9232aecb63ae84c74ff5e7c254224c008248fa6558fa41dffb022180386fff"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u07_4act.js",
+    "bytes": 84543,
+    "sha256": "797cdf01cbe733ef569106c5fbd0c0ecf274f5af34bde496d84b0ae0891e7120"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u08_4act.js",
+    "bytes": 126353,
+    "sha256": "40250a5d14fa09fad725fff7214e7b1220176baf705d38146a4d82a9397a9f2e"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u09_4act.js",
+    "bytes": 124737,
+    "sha256": "c586171927f2731c243afe6bd00c4818a20f37d3fe787af15bff3a04de4ca09d"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u10_4act.js",
+    "bytes": 128882,
+    "sha256": "f415b7f69c942029e741a2ea56e59e30b1d5e5b92874c88ff4ea821d8f26b226"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u11_4act.js",
+    "bytes": 42095,
+    "sha256": "3358ab57286e072ff66962eade740e714289536d6cffaa9d685b6f4f48cd076d"
+  },
+  {
+    "path": "reference/source/data/vocab_cards_u12_4act.js",
+    "bytes": 43386,
+    "sha256": "6c82892800fd2029e886e80f61cdbc510b0a318665aada6955438d75fa06156d"
+  },
+  {
+    "path": "reference/source/features/index.js",
+    "bytes": 825,
+    "sha256": "03c04a0c516c4989ad154ea1388c1685db13f45f9b4a1657f8503b2320c24ae7"
+  },
+  {
+    "path": "reference/source/features/scoring.js",
+    "bytes": 7727,
+    "sha256": "d65fd3e8aea78d5a92032f7624c4ec8316552b07a6390d7e124d1e56f96ffbbd"
+  },
+  {
+    "path": "reference/source/features/touch-handler.js",
+    "bytes": 7716,
+    "sha256": "a306b17a505837c687298507ffce1e45a4114020c5c2da12a74ee9934d6afd50"
+  },
+  {
+    "path": "reference/source/features/ui-redesign.js",
+    "bytes": 30556,
+    "sha256": "60c78fafcd1d355c29e2a586d90ae78b396c2ed80378ece0cac50fe08fce5ef4"
+  },
+  {
+    "path": "reference/source/features/vocab-card-renderer.js",
+    "bytes": 29435,
+    "sha256": "f47f5d0163b2ff802e173fa486ff42ccbfd90bba3e17d6b9684591811c3572b5"
+  },
+  {
+    "path": "reference/source/features/vocab-card-state.js",
+    "bytes": 7970,
+    "sha256": "b241e72ed8a611d0bfee8c440fd105922e59a539c45e0fdeb47ead0122a1250a"
+  },
+  {
+    "path": "reference/source/features/vocab-exercises.js",
+    "bytes": 5351,
+    "sha256": "9439fc585d6a017ceff228335cabd4e8ae7845c4ee4fec9af0e5f5df1e370824"
+  },
+  {
+    "path": "reference/source/features/vocab-slide-adapters.js",
+    "bytes": 12290,
+    "sha256": "629e7d187b632ee7259b21a96339a2629d018370ac0fcf29df770bff814dbc14"
+  },
+  {
+    "path": "reference/source/features/vocab-stages/discovery.js",
+    "bytes": 6676,
+    "sha256": "58150e3a73900b59b6a74e1c18763f99dcf5ed5c57d0ab2edc03b965cebd2278"
+  },
+  {
+    "path": "reference/source/features/vocab-stages/drill.js",
+    "bytes": 14727,
+    "sha256": "67bcf5393352c897fe6ede8b0543a2f6a4bedf62b778c6683732bc717eb1a962"
+  },
+  {
+    "path": "reference/source/features/vocab-stages/exercise.js",
+    "bytes": 9160,
+    "sha256": "e24009cbc35acfae61624280e142cc747dc11d184e5d148522d2fab4f438267e"
+  },
+  {
+    "path": "reference/source/features/vocab-stages/personalization.js",
+    "bytes": 5782,
+    "sha256": "0ed74a15d62095e10121b7e7e8ec0a7ea2eb8b53091bcda4c8cf309bd512629e"
+  },
+  {
+    "path": "reference/source/features/vocab-stages/presentation.js",
+    "bytes": 14567,
+    "sha256": "ff4854bfb3824ae9d7e4894132b268e704681b1a293fc9477965af016e0ade95"
+  },
+  {
+    "path": "reference/source/features/vocab-stages/production.js",
+    "bytes": 14263,
+    "sha256": "d10f449dd7482232d2e563eebbe7c1ce279cc1b756503e20d8b9675916eb4453"
+  },
+  {
+    "path": "reference/source/games/index.js",
+    "bytes": 349,
+    "sha256": "84dffeacf0044ade8cc02480ac3ae50bd954368bcd09d378c170a618270b102b"
+  },
+  {
+    "path": "reference/source/games/pos-speed-game.js",
+    "bytes": 20683,
+    "sha256": "4c1bd37a399c4f941b50309e04324e6e443e170f3e66db1495cb51675f2c647f"
+  },
+  {
+    "path": "reference/source/i18n/index.js",
+    "bytes": 8114,
+    "sha256": "de098420136a203a45c46335cc2bb5c1941cac4e6afd8e63cef63572b60ab512"
+  },
+  {
+    "path": "reference/source/i18n/locales/ar.js",
+    "bytes": 49563,
+    "sha256": "2e2e1f6c8b6bd04c4d7484d8a5128e1dda54a0aac3d98f9cdfe7183e1d961b09"
+  },
+  {
+    "path": "reference/source/i18n/locales/en.js",
+    "bytes": 56659,
+    "sha256": "b83091dd37d793c6b92bfb860aa9fe07ef3eedcbb9e7b22e70b49cbc6f62c8b8"
+  },
+  {
+    "path": "reference/source/i18n/locales/id.js",
+    "bytes": 471,
+    "sha256": "745bc98bd94462de1a87eb1761818c240c2ada60998a5451f9c3cb301b4dc27e"
+  },
+  {
+    "path": "reference/source/i18n/locales/ru.js",
+    "bytes": 455,
+    "sha256": "3e8a1caa2639121c28a955ba7b20bfc80fdeb86505ba72e1289cfb82f43f0521"
+  },
+  {
+    "path": "reference/source/i18n/locales/uz.js",
+    "bytes": 60545,
+    "sha256": "f698a6990b80cc4e653e3288d21006a1fe981e678f03351937481dbf431b8efc"
+  },
+  {
+    "path": "reference/source/i18n/locales/zh.js",
+    "bytes": 443,
+    "sha256": "87404b7726f83700d1734f6898a2dbb5abd3c169711a32d287d4aef29e6e1428"
+  },
+  {
+    "path": "reference/source/state/app-state.js",
+    "bytes": 33109,
+    "sha256": "6fab96be8e167c0127791293b02324986cd0f4bf468680a4484d3783f72d7873"
+  },
+  {
+    "path": "reference/source/state/index.js",
+    "bytes": 165,
+    "sha256": "ba932964fe33e25609fe16f666ce878f3309b4bd40231a7a496bbc527f56d75b"
+  },
+  {
+    "path": "reference/source/styles/base.css",
+    "bytes": 3696,
+    "sha256": "63606a423b7e761509e5ecae0da5061503a8a875a423b0704762ca888e78716e"
+  },
+  {
+    "path": "reference/source/styles/components/bridge-card.css",
+    "bytes": 14469,
+    "sha256": "c4476801714a4626555c0b0dd85a7177fea7f0c72b1ff35abbd08f8fa9a019d8"
+  },
+  {
+    "path": "reference/source/styles/components/can-do-checklist.css",
+    "bytes": 1783,
+    "sha256": "58da14ca9ca0f733af68c3192c3f989f5a58f5f4cb4bc08cbaa0867abb520793"
+  },
+  {
+    "path": "reference/source/styles/components/class-profile.css",
+    "bytes": 21411,
+    "sha256": "2dd277cbb2ae7ddb67f19ccecfb2473757de217d0422a9b0c394d2589f719a58"
+  },
+  {
+    "path": "reference/source/styles/components/grammar-tool.css",
+    "bytes": 29113,
+    "sha256": "cbb3146c084d2cdd100d02db6126760c3496aaedb2c75fa76898ef5c7f5d2fd1"
+  },
+  {
+    "path": "reference/source/styles/components/mirror-toggle.css",
+    "bytes": 1052,
+    "sha256": "e04d9f4e3df8a0e202fa5e97b18987026642d38c3ecedc382e122b2af1b844e2"
+  },
+  {
+    "path": "reference/source/styles/components/mission-briefing.css",
+    "bytes": 7453,
+    "sha256": "5a7e233ec58fef277191bff00d8bde427185ce941f5244a0a36cd8e97f2a8b2f"
+  },
+  {
+    "path": "reference/source/styles/components/quick-recall.css",
+    "bytes": 2992,
+    "sha256": "5c06cc93c26cc2891d32accc261bd1b89453a9708c4918f815b70f60894718a6"
+  },
+  {
+    "path": "reference/source/styles/components/vocab-stages.css",
+    "bytes": 40818,
+    "sha256": "5022d01c95850565b9f26edf7ef6835936ab42126a1308279d76bdf519c0b71f"
+  },
+  {
+    "path": "reference/source/styles/dashboard.css",
+    "bytes": 10159,
+    "sha256": "cf94cf8b8eb179d43e6e7584a914171d6f82c34e6ba48664260e527f7e8a43d9"
+  },
+  {
+    "path": "reference/source/styles/dialogue.css",
+    "bytes": 28649,
+    "sha256": "d6f1515de41866d55fbdb65d6b2f197b74fc9ca9510a0e6fdb02b8627641d185"
+  },
+  {
+    "path": "reference/source/styles/done-tile.css",
+    "bytes": 4621,
+    "sha256": "455b8e9b5ba27074753a1a8047bcafd63469fa9c6116492dfb267f62d7ac8e5f"
+  },
+  {
+    "path": "reference/source/styles/enhancements.css",
+    "bytes": 22057,
+    "sha256": "2c783c157220696ce5458f57a8a36a864ba06ab84a71332f06ef60cbe78276ed"
+  },
+  {
+    "path": "reference/source/styles/redesign.css",
+    "bytes": 34986,
+    "sha256": "f2db281ac8ee810f8c52aed57246822f4ca9168a1ba5fa8e5d86ce97816691b7"
+  },
+  {
+    "path": "reference/source/styles/rtl-overrides.css",
+    "bytes": 2901,
+    "sha256": "aba76413c40746581751b5bf4281f75e8f5f3c24c1098c9c84ba7bef40cf9aed"
+  },
+  {
+    "path": "reference/source/styles/themes/unit-themes.css",
+    "bytes": 4820,
+    "sha256": "8c601cec05c6f14bf569b92fd8223cb51193be041a48fc53434ed64fab505d75"
+  },
+  {
+    "path": "reference/source/styles/tokens.css",
+    "bytes": 11042,
+    "sha256": "d3358eb986cd12612e24ce91f3fb8d55fb3c3b279a059fbee9c28140458680ca"
+  },
+  {
+    "path": "reference/source/styles/utilities.css",
+    "bytes": 6124,
+    "sha256": "738629794727ba5a374eb6bff88179ee40da55e6a7f25a9c15dd8b31f10b3ef1"
+  },
+  {
+    "path": "reference/source/styles/vocab-card.css",
+    "bytes": 23746,
+    "sha256": "844c848c3cf92266501862b4a5f33dae0eea924e1e6bdfa3eafc65ef70b6ac91"
+  },
+  {
+    "path": "reference/source/styles_backup/base.css",
+    "bytes": 3696,
+    "sha256": "63606a423b7e761509e5ecae0da5061503a8a875a423b0704762ca888e78716e"
+  },
+  {
+    "path": "reference/source/styles_backup/components/bridge-card.css",
+    "bytes": 15322,
+    "sha256": "9fcecf64475c1f40596d4676619457dd1fc81ba7dae8a707ea6c0a1aa81d89e1"
+  },
+  {
+    "path": "reference/source/styles_backup/components/class-profile.css",
+    "bytes": 21411,
+    "sha256": "2dd277cbb2ae7ddb67f19ccecfb2473757de217d0422a9b0c394d2589f719a58"
+  },
+  {
+    "path": "reference/source/styles_backup/components/grammar-tool.css",
+    "bytes": 30451,
+    "sha256": "c7e9f58b80ec8e2fa442f05463849ae2625f7059639af79dd8dd44ebff6ed65f"
+  },
+  {
+    "path": "reference/source/styles_backup/components/mirror-toggle.css",
+    "bytes": 1052,
+    "sha256": "e04d9f4e3df8a0e202fa5e97b18987026642d38c3ecedc382e122b2af1b844e2"
+  },
+  {
+    "path": "reference/source/styles_backup/components/mission-briefing.css",
+    "bytes": 7453,
+    "sha256": "5a7e233ec58fef277191bff00d8bde427185ce941f5244a0a36cd8e97f2a8b2f"
+  },
+  {
+    "path": "reference/source/styles_backup/components/vocab-stages.css",
+    "bytes": 47020,
+    "sha256": "fd35fcceca413c3be275c885f728da90cebd93d095d4afb4e84522ce3ec64b26"
+  },
+  {
+    "path": "reference/source/styles_backup/dashboard.css",
+    "bytes": 26526,
+    "sha256": "f1faf04cf6178016418f3b825ed5f6ed3881da80533eb5ac71034cdf517d3e48"
+  },
+  {
+    "path": "reference/source/styles_backup/dialogue-extracted.css",
+    "bytes": 12186,
+    "sha256": "0af1bdb7b49d1f5dba29dc5610768bad559cd5348c6ba523c3268f074371b3c1"
+  },
+  {
+    "path": "reference/source/styles_backup/dialogue.css",
+    "bytes": 22666,
+    "sha256": "d6c339f0f21f71d9910b8945ae9a44f4728e2a9a3c19e6f028c0d6de08bd82ea"
+  },
+  {
+    "path": "reference/source/styles_backup/done-tile.css",
+    "bytes": 5131,
+    "sha256": "6d11db56b45425fcfd5acb5b7764d39e45cf34ba9369e1031dfb5f632ac03a3e"
+  },
+  {
+    "path": "reference/source/styles_backup/enhancements.css",
+    "bytes": 30845,
+    "sha256": "8c039bb34f815d0f607e3141ae4ae6f075c9ecc4f2b9e3efb39e2ceef1ca35f2"
+  },
+  {
+    "path": "reference/source/styles_backup/feedback-states.css",
+    "bytes": 7635,
+    "sha256": "38c3ceaeced52e331500221fb29473c71781d1e255c7ad8de113ae317712de3c"
+  },
+  {
+    "path": "reference/source/styles_backup/main.css",
+    "bytes": 137858,
+    "sha256": "32d8781740fa55e15e43719ad4c0bfd8e528bb664a0e9e920a2de8e07ffce120"
+  },
+  {
+    "path": "reference/source/styles_backup/orphaned.css",
+    "bytes": 10091,
+    "sha256": "6551096da7c01db9a6d8ae012a98bb2f3902a5f50c9a515c966dfa8f249029d2"
+  },
+  {
+    "path": "reference/source/styles_backup/psycholinguistic.css",
+    "bytes": 3176,
+    "sha256": "990a8f5123c534ba518c12c440d1aa736865488492c5be8ccf762a96377386b4"
+  },
+  {
+    "path": "reference/source/styles_backup/redesign.css",
+    "bytes": 36273,
+    "sha256": "f3951dab3ab678fc3cd02b35d91a7ff4052c25db06c0d34b4c61a3580f694091"
+  },
+  {
+    "path": "reference/source/styles_backup/repractice.css",
+    "bytes": 2883,
+    "sha256": "8708d847a25eab08e18696ddb3789d6da94c47e244dada55162d8f0675fae32d"
+  },
+  {
+    "path": "reference/source/styles_backup/rtl-overrides.css",
+    "bytes": 2901,
+    "sha256": "aba76413c40746581751b5bf4281f75e8f5f3c24c1098c9c84ba7bef40cf9aed"
+  },
+  {
+    "path": "reference/source/styles_backup/themes/unit-themes.css",
+    "bytes": 4820,
+    "sha256": "8c601cec05c6f14bf569b92fd8223cb51193be041a48fc53434ed64fab505d75"
+  },
+  {
+    "path": "reference/source/styles_backup/tokens.css",
+    "bytes": 7903,
+    "sha256": "04cda853a06fd224f29aa2edeb37c909996656425a99f0315bfc6b29562585d0"
+  },
+  {
+    "path": "reference/source/styles_backup/utilities.css",
+    "bytes": 5908,
+    "sha256": "8a72235190cf705f4764ca6c5e20d89d30223221f88122d5ab699f6f3032ff5b"
+  },
+  {
+    "path": "reference/source/styles_backup/vocab-card.css",
+    "bytes": 46565,
+    "sha256": "6011edeb356a71022d43189f856f63c4b46df583c000f4a0c1bb71e9fce38e4a"
+  },
+  {
+    "path": "reference/source/styles_backup/vocab-gap.css",
+    "bytes": 2234,
+    "sha256": "cca4d0df627a5bf8e22d0e088c639ed576aee6299508baed257e5f186d171c27"
+  },
+  {
+    "path": "reference/source/test/app-state.test.js",
+    "bytes": 448,
+    "sha256": "d2165f1b06c72d3c0865b581e919f0c505e2d23e5b0b927c69b46c81702ba5f0"
+  },
+  {
+    "path": "reference/source/test/smoke.test.js",
+    "bytes": 2096,
+    "sha256": "3588773e27f3e0039cda3c9cec0474823cb9e072fc331de89835c04f0deef47d"
+  },
+  {
+    "path": "reference/source/tiles/bridge-card.js",
+    "bytes": 10873,
+    "sha256": "94bfdf835ec5e43d145ca2ded79621eb394261101b1544cd365479dfe33e57af"
+  },
+  {
+    "path": "reference/source/tiles/dialogue-practice-tile.js",
+    "bytes": 12153,
+    "sha256": "cbcc47eb84e6856e534a462ae320e73906eaf247ff15887c485cc98bda95d03b"
+  },
+  {
+    "path": "reference/source/tiles/dialogue-tile.js",
+    "bytes": 99967,
+    "sha256": "218e851d8ddeafab7a5cebb697c1fc3978a9a9483c39a9b70d3240d8e8597187"
+  },
+  {
+    "path": "reference/source/tiles/done-tile.js",
+    "bytes": 45248,
+    "sha256": "6bb64737913193d1d93572c05d43a7698dbe0ae775b400eafa419240854a0616"
+  },
+  {
+    "path": "reference/source/tiles/grammar-tool-card.js",
+    "bytes": 29101,
+    "sha256": "63f5f30ad7e8fc62951df505f35a174f49a7c5df0b8de8ca17b64396387860d4"
+  },
+  {
+    "path": "reference/source/tiles/home-dashboard.js",
+    "bytes": 15908,
+    "sha256": "09982e337ba5151d8e6cc53e6e1c158295c6161c74c71b7b0816e2fc31af7025"
+  },
+  {
+    "path": "reference/source/tiles/index.js",
+    "bytes": 959,
+    "sha256": "3621124e51770cfb05666abad48eea00d86c00970ecc352ed853684a3cc059d2"
+  },
+  {
+    "path": "reference/source/tiles/intro-tile.js",
+    "bytes": 11973,
+    "sha256": "ec150162d425a4e46690b8b42fb304f4b3233feb076ceef4ffd83f6d3cfda79b"
+  },
+  {
+    "path": "reference/source/tiles/quick-recall-tile.js",
+    "bytes": 9696,
+    "sha256": "06ae91c304ba4ce9a84ad1fc511444bebca1818175314d9d41171456b60ea503"
+  },
+  {
+    "path": "reference/source/tiles/tile-registrations.js",
+    "bytes": 2146,
+    "sha256": "20fb54f15ff9235525921791401e5ed04a716a90fb69fc147daba5b4f32ca39c"
+  },
+  {
+    "path": "reference/source/tiles/tile-registry.js",
+    "bytes": 4206,
+    "sha256": "f536d1f6a1270549b8fa1c12a43025110b4b7484604b185c070eb8790c75e76a"
+  },
+  {
+    "path": "reference/source/tiles/tile-utils.js",
+    "bytes": 5714,
+    "sha256": "ab52431780340a67f78ec3bdf896be047ef63ebe37c48de50b83733eedabe7d1"
+  },
+  {
+    "path": "reference/source/tiles/vocab-tile.js",
+    "bytes": 45275,
+    "sha256": "cd504b8084cf46b5a5b980dbd089da5bb6e2fe6ee3e51558bb1dc0fdf49b750a"
+  },
+  {
+    "path": "reference/source/types/chunk.d.ts",
+    "bytes": 7018,
+    "sha256": "1efeaf5d2b52bb944177fe251375f0a0d49c125415dd7dff42d37045eed1aa56"
+  },
+  {
+    "path": "reference/source/types/curriculum.d.ts",
+    "bytes": 2727,
+    "sha256": "ce5412aa54d4016fcac42e19fc9e3739e2293d46c8d8bd0a23bc0a40cd690512"
+  },
+  {
+    "path": "reference/source/types/global.d.ts",
+    "bytes": 15213,
+    "sha256": "2e841bf3347a2d83c3f8a93e7481d1f283ea36c11900e80360c70344b8c8c1bb"
+  },
+  {
+    "path": "reference/source/types/globals.d.ts",
+    "bytes": 226,
+    "sha256": "d639ea5ea5c4b4d22f914f80ef8fbf3a54b967da17dfddce39558a962119ddaf"
+  },
+  {
+    "path": "reference/source/types/index.d.ts",
+    "bytes": 1007,
+    "sha256": "8386dc6dbd566af8baeca2e042902ba33e6b9848236de44e124608cdccfde6f1"
+  },
+  {
+    "path": "reference/source/types/semantic-tags.d.ts",
+    "bytes": 8864,
+    "sha256": "cbeb32b19f97b3cb1208c42cae9f666318ce22b9c0ebc41ec6c106d0938fe357"
+  },
+  {
+    "path": "reference/source/types/state.d.ts",
+    "bytes": 5815,
+    "sha256": "4e53b0868af21e2d340a916cb0227f5508890faf978de3c9fcf03c15427edb86"
+  },
+  {
+    "path": "reference/source/types/vocab.d.ts",
+    "bytes": 10112,
+    "sha256": "336db253f2b0312142c28ff99542e18a3e1bbefc680e9ff411d206fb946b7772"
+  },
+  {
+    "path": "reference/source/types/vocab_slide.d.ts",
+    "bytes": 7672,
+    "sha256": "7c46adb37638e6a85b1e74d9a8ce0a7c37abadb2d24c1d42932038f25347bd15"
+  },
+  {
+    "path": "reference/source/utils/array.js",
+    "bytes": 680,
+    "sha256": "c07ea4da38593784eefc2723d3d4df9aad53443af7bcd49dfda1e7026d92f61d"
+  },
+  {
+    "path": "reference/source/utils/audio.js",
+    "bytes": 5451,
+    "sha256": "ccb75cfe29426037a37000a792a375e454887225366d944a24f61f007c4faf8e"
+  },
+  {
+    "path": "reference/source/utils/constants.js",
+    "bytes": 5712,
+    "sha256": "d43b7431bb5db505b7d01dad1c7982c201eb7d7fbe3040d69adb78ef0374309f"
+  },
+  {
+    "path": "reference/source/utils/dom.js",
+    "bytes": 8819,
+    "sha256": "bcf39ad9534308452d595b083198c2870b1dee27dbdc3124006b423cf7c17e80"
+  },
+  {
+    "path": "reference/source/utils/fuzzy.js",
+    "bytes": 3658,
+    "sha256": "4e5354c1d044dd85fc54330b6b215cfbb5282e9e300f3e10b95261febbcb5250"
+  },
+  {
+    "path": "reference/source/utils/index.js",
+    "bytes": 695,
+    "sha256": "c6a1791b9a66a3260c2d84516ea5117ebe1570be9f0e146200e77e6547415e28"
+  },
+  {
+    "path": "reference/source/utils/language-display.js",
+    "bytes": 7656,
+    "sha256": "1ac146af1c5d72ddc0c5c378b240c38867a6cd84b3da0f85545268af57701579"
+  },
+  {
+    "path": "reference/source/utils/language.js",
+    "bytes": 4040,
+    "sha256": "942702caed0589bc5a1acee7ccd07eeec60f6c54ca325cf1d5c10b9b75be5cad"
+  },
+  {
+    "path": "reference/source/utils/mirror-toggle.js",
+    "bytes": 10083,
+    "sha256": "d255b11ed5206d72afb5808740f9da4ef1e395666e1358b0b7e9df9d884bc52d"
+  },
+  {
+    "path": "reference/source/utils/schema-validator.js",
+    "bytes": 10776,
+    "sha256": "ec102d9106ee279bdf0b4cc1477ebbb9224ff2bc795d37b1915e9975113fbf96"
+  },
+  {
+    "path": "reference/source/utils/storage.js",
+    "bytes": 11276,
+    "sha256": "38f6c8c0540205daf5bb0f23043bb9dde73ff4bb798ec73cbb544beb83a46d32"
+  },
+  {
+    "path": "reference/source/utils/timing.js",
+    "bytes": 4682,
+    "sha256": "8a552fc0d7a2d1b1ec728a4243739dc723a59b16d17b17b9da98d1685530025b"
+  },
+  {
+    "path": "reference/source-function-index.md",
+    "bytes": 23020,
+    "sha256": "fd0f641e060f7a17aace02b718773b2cf0048418e701db4fda349c485b56ef3d"
+  },
+  {
+    "path": "reference/source-manifest.json",
+    "bytes": 21500,
+    "sha256": "cd77411673bacd564dcbb1e22ebd711b01c9a84017689454c57720ef40492fc3"
+  },
+  {
+    "path": "spec/01-product-and-screens.md",
+    "bytes": 11144,
+    "sha256": "436658455371b101c0db953d2b03f5626874e3268a7c7cb805600000aa5801d5"
+  },
+  {
+    "path": "spec/03-flows-and-state.md",
+    "bytes": 7338,
+    "sha256": "20d5e7c33a2b5c54c2682f274d4468bb6329d6dafb7846f72e19d9607b26d192"
+  },
+  {
+    "path": "spec/06-build-plan-and-acceptance.md",
+    "bytes": 8036,
+    "sha256": "0ce0abfea060781215cf964b8602035c6224db1a689747c717d7f13c5d9c7352"
+  },
+  {
+    "path": "spec/feature-requirements.csv",
+    "bytes": 6337,
+    "sha256": "76d3b4efa6d491d386c158d1293ac8ecc637e699ab20b680dfdb0ee6c411a6e5"
+  },
+  {
+    "path": "tools/build_registers.py",
+    "bytes": 5858,
+    "sha256": "e02c4843020baa67adec3440dc89816432c3144313c16484d0ed3a8b7c69e19c"
+  },
+  {
+    "path": "tools/extract_constants.cjs",
+    "bytes": 2611,
+    "sha256": "b769763f4dfd5da68698ab60c3948dc583572748130e2a5e96b539144c8f18dc"
+  },
+  {
+    "path": "tools/extract_rebuild.py",
+    "bytes": 10217,
+    "sha256": "452cedcfcc7f1ba9f049ef822ba6c5ff5586bc8dabf3887fa4979b57f4bab874"
+  },
+  {
+    "path": "tools/validate.py",
+    "bytes": 4045,
+    "sha256": "2bf0de6a12bd8d3294aacda2d0ae0c2043f2c40835758f5a42a0508950033afb"
+  },
+  {
+    "path": "validation/constant-extraction.json",
+    "bytes": 4387,
+    "sha256": "4af707c6a1ee1f66eae0639e6f938fae11f63fd94de80b718a001c5e23b4f276"
+  },
+  {
+    "path": "validation/content-issues.csv",
+    "bytes": 113301,
+    "sha256": "e24dcf4ced1786881bfd73f99cbb6c7f30c0028be983233f942df458986b901d"
+  },
+  {
+    "path": "validation/dialogue-reference-check.json",
+    "bytes": 27424,
+    "sha256": "6a6344ae34739d82a145f6f3979f938368987ba109273d1f007b3d0ccebed1e5"
+  },
+  {
+    "path": "validation/extraction-summary.json",
+    "bytes": 461,
+    "sha256": "d1d4baa828d3eea8905ae076ce7ad8148b7bd6ed9cf026c2253c2a7678a1eac5"
+  },
+  {
+    "path": "validation/locale-coverage.json",
+    "bytes": 98703,
+    "sha256": "ef60917bff14eeb3d34d032bf4fef77080af181dd2c2ad5a8fd28c8003fc007b"
+  },
+  {
+    "path": "validation/validation-report.json",
+    "bytes": 4477,
+    "sha256": "98e5ae89f9794affcad9a9f77877e59b749b2915ce04a200c10ff68feb385e4c"
+  }
+]

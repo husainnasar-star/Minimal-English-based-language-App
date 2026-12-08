@@ -1,0 +1,240 @@
+[
+  {
+    "id": "first_lesson",
+    "icon": "🌱",
+    "nameUz": "Birinchi qadam",
+    "nameEn": "First Step",
+    "descUz": "Birinchi darsni yakunladingiz!",
+    "descEn": "Completed your first lesson!",
+    "category": "milestone",
+    "tier": "bronze",
+    "check": {
+      "sourceCode": "(state) => (state.completedLessons?.size || 0) >= 1",
+      "executable": false
+    }
+  },
+  {
+    "id": "five_lessons",
+    "icon": "📖",
+    "nameUz": "O'quvchi",
+    "nameEn": "Student",
+    "descUz": "5 ta darsni yakunladingiz",
+    "descEn": "Completed 5 lessons",
+    "category": "milestone",
+    "tier": "bronze",
+    "check": {
+      "sourceCode": "(state) => (state.completedLessons?.size || 0) >= 5",
+      "executable": false
+    }
+  },
+  {
+    "id": "ten_lessons",
+    "icon": "🎓",
+    "nameUz": "Bilimdon",
+    "nameEn": "Scholar",
+    "descUz": "10 ta darsni yakunladingiz",
+    "descEn": "Completed 10 lessons",
+    "category": "milestone",
+    "tier": "silver",
+    "check": {
+      "sourceCode": "(state) => (state.completedLessons?.size || 0) >= 10",
+      "executable": false
+    }
+  },
+  {
+    "id": "twenty_lessons",
+    "icon": "🏅",
+    "nameUz": "O'zlashtiruvchi",
+    "nameEn": "Achiever",
+    "descUz": "20 ta darsni yakunladingiz",
+    "descEn": "Completed 20 lessons",
+    "category": "milestone",
+    "tier": "gold",
+    "check": {
+      "sourceCode": "(state) => (state.completedLessons?.size || 0) >= 20",
+      "executable": false
+    }
+  },
+  {
+    "id": "first_unit",
+    "icon": "🏁",
+    "nameUz": "Bo'lim g'olibi",
+    "nameEn": "Unit Champion",
+    "descUz": "Birinchi bo'limni yakunladingiz!",
+    "descEn": "Completed your first unit!",
+    "category": "milestone",
+    "tier": "silver",
+    "check": {
+      "sourceCode": "(state) => (state.completedUnits?.size || 0) >= 1",
+      "executable": false
+    }
+  },
+  {
+    "id": "three_units",
+    "icon": "🌟",
+    "nameUz": "Yulduz o'quvchi",
+    "nameEn": "Star Student",
+    "descUz": "3 ta bo'limni yakunladingiz",
+    "descEn": "Completed 3 units",
+    "category": "milestone",
+    "tier": "gold",
+    "check": {
+      "sourceCode": "(state) => (state.completedUnits?.size || 0) >= 3",
+      "executable": false
+    }
+  },
+  {
+    "id": "perfect_score",
+    "icon": "💯",
+    "nameUz": "Mukammal natija",
+    "nameEn": "Perfect Score",
+    "descUz": "Darsda 100% to'g'ri javob",
+    "descEn": "100% correct in a lesson",
+    "category": "performance",
+    "tier": "gold",
+    "check": {
+      "sourceCode": "(state) => state.lastScorePct >= 100",
+      "executable": false
+    }
+  },
+  {
+    "id": "high_scorer",
+    "icon": "⭐",
+    "nameUz": "Yuqori natija",
+    "nameEn": "High Scorer",
+    "descUz": "Darsda 90% dan yuqori natija",
+    "descEn": "Scored above 90% in a lesson",
+    "category": "performance",
+    "tier": "silver",
+    "check": {
+      "sourceCode": "(state) => state.lastScorePct >= 90",
+      "executable": false
+    }
+  },
+  {
+    "id": "consistent",
+    "icon": "📊",
+    "nameUz": "Barqaror",
+    "nameEn": "Consistent",
+    "descUz": "Ketma-ket 3 darsda 80% dan yuqori",
+    "descEn": "Above 80% in 3 consecutive lessons",
+    "category": "performance",
+    "tier": "silver",
+    "check": {
+      "sourceCode": "(state) => (state.consecutiveHighScores || 0) >= 3",
+      "executable": false
+    }
+  },
+  {
+    "id": "streak_3",
+    "icon": "🔥",
+    "nameUz": "3 kunlik ketma-ketlik",
+    "nameEn": "3-Day Streak",
+    "descUz": "3 kun ketma-ket o'rgandingiz",
+    "descEn": "Studied 3 days in a row",
+    "category": "streak",
+    "tier": "bronze",
+    "check": {
+      "sourceCode": "(state) => (state.streak || 0) >= 3",
+      "executable": false
+    }
+  },
+  {
+    "id": "streak_7",
+    "icon": "💪",
+    "nameUz": "Haftalik champion",
+    "nameEn": "Weekly Champion",
+    "descUz": "7 kun ketma-ket o'rgandingiz",
+    "descEn": "Studied 7 days in a row",
+    "category": "streak",
+    "tier": "silver",
+    "check": {
+      "sourceCode": "(state) => (state.streak || 0) >= 7",
+      "executable": false
+    }
+  },
+  {
+    "id": "streak_14",
+    "icon": "🏆",
+    "nameUz": "Ikki haftalik legendasi",
+    "nameEn": "Two-Week Legend",
+    "descUz": "14 kun ketma-ket o'rgandingiz",
+    "descEn": "Studied 14 days in a row",
+    "category": "streak",
+    "tier": "gold",
+    "check": {
+      "sourceCode": "(state) => (state.streak || 0) >= 14",
+      "executable": false
+    }
+  },
+  {
+    "id": "streak_30",
+    "icon": "💎",
+    "nameUz": "Oylik g'olib",
+    "nameEn": "Monthly Master",
+    "descUz": "30 kun ketma-ket o'rgandingiz",
+    "descEn": "Studied 30 days in a row",
+    "category": "streak",
+    "tier": "diamond",
+    "check": {
+      "sourceCode": "(state) => (state.streak || 0) >= 30",
+      "executable": false
+    }
+  },
+  {
+    "id": "vocab_master_10",
+    "icon": "📝",
+    "nameUz": "10 ta so'z o'zlashtirildi",
+    "nameEn": "10 Words Mastered",
+    "descUz": "10 ta lug'at so'zini o'zlashtirdingiz",
+    "descEn": "Mastered 10 vocabulary words",
+    "category": "mastery",
+    "tier": "bronze",
+    "check": {
+      "sourceCode": "(state) => Object.keys(state.vocabCompletion || {}).length >= 10",
+      "executable": false
+    }
+  },
+  {
+    "id": "vocab_master_50",
+    "icon": "📚",
+    "nameUz": "50 ta so'z o'zlashtirildi",
+    "nameEn": "50 Words Mastered",
+    "descUz": "50 ta lug'at so'zini o'zlashtirdingiz",
+    "descEn": "Mastered 50 vocabulary words",
+    "category": "mastery",
+    "tier": "silver",
+    "check": {
+      "sourceCode": "(state) => Object.keys(state.vocabCompletion || {}).length >= 50",
+      "executable": false
+    }
+  },
+  {
+    "id": "dialogue_master",
+    "icon": "🗣️",
+    "nameUz": "Suhbat ustasi",
+    "nameEn": "Dialogue Master",
+    "descUz": "5 ta suhbatni blind rejimda o'tkazdi",
+    "descEn": "Completed 5 dialogues in blind mode",
+    "category": "mastery",
+    "tier": "gold",
+    "check": {
+      "sourceCode": "(state) => (state.blindDialogues || 0) >= 5",
+      "executable": false
+    }
+  },
+  {
+    "id": "level_5",
+    "icon": "🎖️",
+    "nameUz": "5-darajaga yetdi",
+    "nameEn": "Reached Level 5",
+    "descUz": "XP daraja 5 ga yetdi",
+    "descEn": "Reached XP Level 5",
+    "category": "mastery",
+    "tier": "gold",
+    "check": {
+      "sourceCode": "(state) => (state.level || 1) >= 5",
+      "executable": false
+    }
+  }
+]

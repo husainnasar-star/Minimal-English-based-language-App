@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "U00_L01_D01",
+    "unitId": "U00",
+    "title": "Greetings & Basics",
+    "setting": "School entrance.",
+    "characters": [
+      "Adam",
+      "Sara"
+    ],
+    "context": {
+      "who": "Adam and Sara",
+      "situation": "Crossing paths briefly.",
+      "where": "School entrance.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U00_L01_D01:line:0",
+      "U00_L01_D01:line:1",
+      "U00_L01_D01:line:2",
+      "U00_L01_D01:line:3",
+      "U00_L01_D01:line:4",
+      "U00_L01_D01:line:5",
+      "U00_L01_D01:line:6",
+      "U00_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u00_4act.js"
+  },
+  {
+    "id": "U01_L01_D01",
+    "unitId": "U01",
+    "title": "Identity & Introductions",
+    "setting": "School hallway.",
+    "characters": [
+      "Adam",
+      "Sara"
+    ],
+    "context": {
+      "who": "Adam and Sara",
+      "situation": "Meeting for the first time and struggling slightly with the language.",
+      "where": "School hallway.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U01_L01_D01:line:0",
+      "U01_L01_D01:line:1",
+      "U01_L01_D01:line:2",
+      "U01_L01_D01:line:3",
+      "U01_L01_D01:line:4",
+      "U01_L01_D01:line:5",
+      "U01_L01_D01:line:6",
+      "U01_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u01_4act.js"
+  },
+  {
+    "id": "U01_L02_D01",
+    "unitId": "U01",
+    "title": "Interaction & Roles",
+    "setting": "Inside a classroom.",
+    "characters": [
+      "Daniel",
+      "Nora",
+      "and Mr. Joseph"
+    ],
+    "context": {
+      "who": "Daniel, Nora, and Mr. Joseph",
+      "situation": "Introductions on the first day of class involving the teacher.",
+      "where": "Inside a classroom.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U01_L02_D01:line:0",
+      "U01_L02_D01:line:1",
+      "U01_L02_D01:line:2",
+      "U01_L02_D01:line:3",
+      "U01_L02_D01:line:4",
+      "U01_L02_D01:line:5",
+      "U01_L02_D01:line:6",
+      "U01_L02_D01:line:7",
+      "U01_L02_D01:line:8"
+    ],
+    "source": "src/data/vocab_cards_u01_4act.js"
+  },
+  {
+    "id": "U01_L03_D01",
+    "unitId": "U01",
+    "title": "Family & Plurals",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Nora",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Nora and Daniel",
+      "situation": "Looking at family photos and identifying people.",
+      "where": "School cafeteria.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U01_L03_D01:line:0",
+      "U01_L03_D01:line:1",
+      "U01_L03_D01:line:2",
+      "U01_L03_D01:line:3",
+      "U01_L03_D01:line:4",
+      "U01_L03_D01:line:5",
+      "U01_L03_D01:line:6",
+      "U01_L03_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u01_4act.js"
+  },
+  {
+    "id": "U01_PLUS_L01_D01",
+    "unitId": "U01_PLUS",
+    "title": "Possession with HAVE/HAS",
+    "setting": "School hallway.",
+    "characters": [
+      "Adam",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Adam and Daniel",
+      "situation": "Comparing what they brought to school and observing the teacher.",
+      "where": "School hallway.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U01_PLUS_L01_D01:line:0",
+      "U01_PLUS_L01_D01:line:1",
+      "U01_PLUS_L01_D01:line:2",
+      "U01_PLUS_L01_D01:line:3",
+      "U01_PLUS_L01_D01:line:4",
+      "U01_PLUS_L01_D01:line:5",
+      "U01_PLUS_L01_D01:line:6",
+      "U01_PLUS_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u01_plus_4act.js"
+  },
+  {
+    "id": "U01_PLUS_L02_D01",
+    "unitId": "U01_PLUS",
+    "title": "Negative Possession",
+    "setting": "Inside the classroom.",
+    "characters": [
+      "Sara",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Sara and Daniel",
+      "situation": "Preparing for class and realizing they are missing supplies.",
+      "where": "Inside the classroom.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U01_PLUS_L02_D01:line:0",
+      "U01_PLUS_L02_D01:line:1",
+      "U01_PLUS_L02_D01:line:2",
+      "U01_PLUS_L02_D01:line:3",
+      "U01_PLUS_L02_D01:line:4",
+      "U01_PLUS_L02_D01:line:5",
+      "U01_PLUS_L02_D01:line:6",
+      "U01_PLUS_L02_D01:line:7",
+      "U01_PLUS_L02_D01:line:8"
+    ],
+    "source": "src/data/vocab_cards_u01_plus_4act.js"
+  },
+  {
+    "id": "U01_PLUS_L03_D01",
+    "unitId": "U01_PLUS",
+    "title": "Questions with HAVE",
+    "setting": "School hallway.",
+    "characters": [
+      "Nora",
+      "Adam"
+    ],
+    "context": {
+      "who": "Nora and Adam",
+      "situation": "Discussing animals during a break.",
+      "where": "School hallway.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U01_PLUS_L03_D01:line:0",
+      "U01_PLUS_L03_D01:line:1",
+      "U01_PLUS_L03_D01:line:2",
+      "U01_PLUS_L03_D01:line:3",
+      "U01_PLUS_L03_D01:line:4",
+      "U01_PLUS_L03_D01:line:5",
+      "U01_PLUS_L03_D01:line:6",
+      "U01_PLUS_L03_D01:line:7",
+      "U01_PLUS_L03_D01:line:8"
+    ],
+    "source": "src/data/vocab_cards_u01_plus_4act.js"
+  },
+  {
+    "id": "U02_L01_D01",
+    "unitId": "U02",
+    "title": "Morning Routine",
+    "setting": "School hallway.",
+    "characters": [
+      "Adam",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Adam and Daniel",
+      "situation": "Talking about their morning habits.",
+      "where": "School hallway.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U02_L01_D01:line:0",
+      "U02_L01_D01:line:1",
+      "U02_L01_D01:line:2",
+      "U02_L01_D01:line:3",
+      "U02_L01_D01:line:4",
+      "U02_L01_D01:line:5",
+      "U02_L01_D01:line:6",
+      "U02_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U02_L02_D01",
+    "unitId": "U02",
+    "title": "Actions Happening Now",
+    "setting": "Phone call.",
+    "characters": [
+      "Sara",
+      "Nora"
+    ],
+    "context": {
+      "who": "Sara and Nora",
+      "situation": "Sara is calling Nora.",
+      "where": "Phone call.",
+      "when": "Saturday morning."
+    },
+    "lineIds": [
+      "U02_L02_D01:line:0",
+      "U02_L02_D01:line:1",
+      "U02_L02_D01:line:2",
+      "U02_L02_D01:line:3",
+      "U02_L02_D01:line:4",
+      "U02_L02_D01:line:5",
+      "U02_L02_D01:line:6",
+      "U02_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U02_L03_D01",
+    "unitId": "U02",
+    "title": "Habits & Frequency",
+    "setting": "School gym.",
+    "characters": [
+      "Nora",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Nora and Daniel",
+      "situation": "Discussing daily physical activities and habits.",
+      "where": "School gym.",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U02_L03_D01:line:0",
+      "U02_L03_D01:line:1",
+      "U02_L03_D01:line:2",
+      "U02_L03_D01:line:3",
+      "U02_L03_D01:line:4",
+      "U02_L03_D01:line:5",
+      "U02_L03_D01:line:6",
+      "U02_L03_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U02_L04_D01",
+    "unitId": "U02",
+    "title": "Questions & Negatives",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Sara",
+      "Adam"
+    ],
+    "context": {
+      "who": "Sara and Adam",
+      "situation": "Discussing sleep habits because Adam looks exhausted.",
+      "where": "School cafeteria.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U02_L04_D01:line:0",
+      "U02_L04_D01:line:1",
+      "U02_L04_D01:line:2",
+      "U02_L04_D01:line:3",
+      "U02_L04_D01:line:4",
+      "U02_L04_D01:line:5",
+      "U02_L04_D01:line:6",
+      "U02_L04_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U03_L01_D01",
+    "unitId": "U03",
+    "title": "Preferences for Things",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Adam",
+      "Sara"
+    ],
+    "context": {
+      "who": "Adam and Sara",
+      "situation": "Eating lunch together and discussing food.",
+      "where": "School cafeteria.",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U03_L01_D01:line:0",
+      "U03_L01_D01:line:1",
+      "U03_L01_D01:line:2",
+      "U03_L01_D01:line:3",
+      "U03_L01_D01:line:4",
+      "U03_L01_D01:line:5",
+      "U03_L01_D01:line:6",
+      "U03_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U03_L02_D01",
+    "unitId": "U03",
+    "title": "Preferences for Activities",
+    "setting": "A park.",
+    "characters": [
+      "Daniel",
+      "Nora"
+    ],
+    "context": {
+      "who": "Daniel and Nora",
+      "situation": "Discussing their weekend hobbies and activities.",
+      "where": "A park.",
+      "when": "Saturday morning."
+    },
+    "lineIds": [
+      "U03_L02_D01:line:0",
+      "U03_L02_D01:line:1",
+      "U03_L02_D01:line:2",
+      "U03_L02_D01:line:3",
+      "U03_L02_D01:line:4",
+      "U03_L02_D01:line:5",
+      "U03_L02_D01:line:6",
+      "U03_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U03_L03_D01",
+    "unitId": "U03",
+    "title": "Preferences with WH-Questions",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Adam",
+      "Sara"
+    ],
+    "context": {
+      "who": "Adam and Sara",
+      "situation": "Discussing lunch options and their friends' food preferences.",
+      "where": "School cafeteria.",
+      "when": "Lunchtime."
+    },
+    "lineIds": [
+      "U03_L03_D01:line:0",
+      "U03_L03_D01:line:1",
+      "U03_L03_D01:line:2",
+      "U03_L03_D01:line:3",
+      "U03_L03_D01:line:4",
+      "U03_L03_D01:line:5",
+      "U03_L03_D01:line:6",
+      "U03_L03_D01:line:7",
+      "U03_L03_D01:line:8"
+    ],
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U03_L04_D01",
+    "unitId": "U03",
+    "title": "Personality Preferences",
+    "setting": "A park bench.",
+    "characters": [
+      "Nora",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Nora and Daniel",
+      "situation": "Discussing their classmates, the new school, and weekend activities.",
+      "where": "A park bench.",
+      "when": "Weekend afternoon."
+    },
+    "lineIds": [
+      "U03_L04_D01:line:0",
+      "U03_L04_D01:line:1",
+      "U03_L04_D01:line:2",
+      "U03_L04_D01:line:3",
+      "U03_L04_D01:line:4",
+      "U03_L04_D01:line:5",
+      "U03_L04_D01:line:6",
+      "U03_L04_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U04_L01_D01",
+    "unitId": "U04",
+    "title": "Basic Past States",
+    "setting": "School hallway.",
+    "characters": [
+      "Adam",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Adam and Daniel",
+      "situation": "Discussing a school sports match from the previous day.",
+      "where": "School hallway.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U04_L01_D01:line:0",
+      "U04_L01_D01:line:1",
+      "U04_L01_D01:line:2",
+      "U04_L01_D01:line:3",
+      "U04_L01_D01:line:4",
+      "U04_L01_D01:line:5",
+      "U04_L01_D01:line:6",
+      "U04_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L02_D01",
+    "unitId": "U04",
+    "title": "Past Locations",
+    "setting": "The school library.",
+    "characters": [
+      "Sara",
+      "Nora"
+    ],
+    "context": {
+      "who": "Sara and Nora",
+      "situation": "Discussing where they spent their time over the weekend.",
+      "where": "The school library.",
+      "when": "Monday morning."
+    },
+    "lineIds": [
+      "U04_L02_D01:line:0",
+      "U04_L02_D01:line:1",
+      "U04_L02_D01:line:2",
+      "U04_L02_D01:line:3",
+      "U04_L02_D01:line:4",
+      "U04_L02_D01:line:5",
+      "U04_L02_D01:line:6",
+      "U04_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L03_D01",
+    "unitId": "U04",
+    "title": "Past Time Expressions & Durations",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Sara",
+      "Nora"
+    ],
+    "context": {
+      "who": "Sara and Nora",
+      "situation": "Discussing how busy their previous day was.",
+      "where": "School cafeteria.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U04_L03_D01:line:0",
+      "U04_L03_D01:line:1",
+      "U04_L03_D01:line:2",
+      "U04_L03_D01:line:3",
+      "U04_L03_D01:line:4",
+      "U04_L03_D01:line:5",
+      "U04_L03_D01:line:6",
+      "U04_L03_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L04_D01",
+    "unitId": "U04",
+    "title": "Past State Questions & Negation",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Adam",
+      "Sara"
+    ],
+    "context": {
+      "who": "Adam and Sara",
+      "situation": "Discussing a party they missed the night before.",
+      "where": "School cafeteria.",
+      "when": "Lunchtime."
+    },
+    "lineIds": [
+      "U04_L04_D01:line:0",
+      "U04_L04_D01:line:1",
+      "U04_L04_D01:line:2",
+      "U04_L04_D01:line:3",
+      "U04_L04_D01:line:4",
+      "U04_L04_D01:line:5",
+      "U04_L04_D01:line:6",
+      "U04_L04_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L05_D01",
+    "unitId": "U04",
+    "title": "Complex Past Narratives",
+    "setting": "School classroom.",
+    "characters": [
+      "Nora",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Nora and Daniel",
+      "situation": "Discussing a very difficult test they took the previous day.",
+      "where": "School classroom.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U04_L05_D01:line:0",
+      "U04_L05_D01:line:1",
+      "U04_L05_D01:line:2",
+      "U04_L05_D01:line:3",
+      "U04_L05_D01:line:4",
+      "U04_L05_D01:line:5",
+      "U04_L05_D01:line:6",
+      "U04_L05_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U05_L01_D01",
+    "unitId": "U05",
+    "title": "Regular Past Actions",
+    "setting": "School hallway.",
+    "characters": [
+      "Adam",
+      "Sara"
+    ],
+    "context": {
+      "who": "Adam and Sara",
+      "situation": "Talking about what they did over the weekend.",
+      "where": "School hallway.",
+      "when": "Monday morning."
+    },
+    "lineIds": [
+      "U05_L01_D01:line:0",
+      "U05_L01_D01:line:1",
+      "U05_L01_D01:line:2",
+      "U05_L01_D01:line:3",
+      "U05_L01_D01:line:4",
+      "U05_L01_D01:line:5",
+      "U05_L01_D01:line:6",
+      "U05_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u05_4act.js"
+  },
+  {
+    "id": "U05_L02_D01",
+    "unitId": "U05",
+    "title": "Past Questions & Negatives",
+    "setting": "School hallway.",
+    "characters": [
+      "Daniel",
+      "Sara"
+    ],
+    "context": {
+      "who": "Daniel and Sara",
+      "situation": "Discussing their weekend activities.",
+      "where": "School hallway.",
+      "when": "Monday morning."
+    },
+    "lineIds": [
+      "U05_L02_D01:line:0",
+      "U05_L02_D01:line:1",
+      "U05_L02_D01:line:2",
+      "U05_L02_D01:line:3",
+      "U05_L02_D01:line:4",
+      "U05_L02_D01:line:5",
+      "U05_L02_D01:line:6",
+      "U05_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u05_4act.js"
+  },
+  {
+    "id": "U06_L01_D01",
+    "unitId": "U06",
+    "title": "Irregular Past Forms - Affirmative",
+    "setting": "School classroom.",
+    "characters": [
+      "Adam",
+      "Mr. Joseph"
+    ],
+    "context": {
+      "who": "Adam and Mr. Joseph",
+      "situation": "Discussing Adam's absence and weekend trip.",
+      "where": "School classroom.",
+      "when": "Monday morning."
+    },
+    "lineIds": [
+      "U06_L01_D01:line:0",
+      "U06_L01_D01:line:1",
+      "U06_L01_D01:line:2",
+      "U06_L01_D01:line:3",
+      "U06_L01_D01:line:4",
+      "U06_L01_D01:line:5",
+      "U06_L01_D01:line:6",
+      "U06_L01_D01:line:7",
+      "U06_L01_D01:line:8",
+      "U06_L01_D01:line:9"
+    ],
+    "source": "src/data/vocab_cards_u06_4act.js"
+  },
+  {
+    "id": "U06_L02_D01",
+    "unitId": "U06",
+    "title": "Irregular Past Negatives & Questions",
+    "setting": "School hallway.",
+    "characters": [
+      "Daniel",
+      "Sara"
+    ],
+    "context": {
+      "who": "Daniel and Sara",
+      "situation": "Discussing their weekend activities and where their friends went.",
+      "where": "School hallway.",
+      "when": "Monday morning."
+    },
+    "lineIds": [
+      "U06_L02_D01:line:0",
+      "U06_L02_D01:line:1",
+      "U06_L02_D01:line:2",
+      "U06_L02_D01:line:3",
+      "U06_L02_D01:line:4",
+      "U06_L02_D01:line:5",
+      "U06_L02_D01:line:6",
+      "U06_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u06_4act.js"
+  },
+  {
+    "id": "U07_L01_D01",
+    "unitId": "U07",
+    "title": "Irregular Past Forms - Travel Context",
+    "setting": "School library.",
+    "characters": [
+      "Nora",
+      "Adam"
+    ],
+    "context": {
+      "who": "Nora and Adam",
+      "situation": "Talking about their summer vacations.",
+      "where": "School library.",
+      "when": "Monday afternoon."
+    },
+    "lineIds": [
+      "U07_L01_D01:line:0",
+      "U07_L01_D01:line:1",
+      "U07_L01_D01:line:2",
+      "U07_L01_D01:line:3",
+      "U07_L01_D01:line:4",
+      "U07_L01_D01:line:5",
+      "U07_L01_D01:line:6",
+      "U07_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u07_4act.js"
+  },
+  {
+    "id": "U07_L02_D01",
+    "unitId": "U07",
+    "title": "Complex Past Narratives",
+    "setting": "School hallway.",
+    "characters": [
+      "Daniel",
+      "Adam"
+    ],
+    "context": {
+      "who": "Daniel and Adam",
+      "situation": "Sharing stories about their recent trips and mixing different past actions.",
+      "where": "School hallway.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U07_L02_D01:line:0",
+      "U07_L02_D01:line:1",
+      "U07_L02_D01:line:2",
+      "U07_L02_D01:line:3",
+      "U07_L02_D01:line:4",
+      "U07_L02_D01:line:5",
+      "U07_L02_D01:line:6",
+      "U07_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u07_4act.js"
+  },
+  {
+    "id": "U08_L01_D01",
+    "unitId": "U08",
+    "title": "Bedroom Furniture & Existence",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Sara",
+      "Nora"
+    ],
+    "context": {
+      "who": "Sara and Nora",
+      "situation": "Sara is showing Nora pictures of her new house and bedroom.",
+      "where": "School cafeteria.",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U08_L01_D01:line:0",
+      "U08_L01_D01:line:1",
+      "U08_L01_D01:line:2",
+      "U08_L01_D01:line:3",
+      "U08_L01_D01:line:4",
+      "U08_L01_D01:line:5",
+      "U08_L01_D01:line:6",
+      "U08_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u08_4act.js"
+  },
+  {
+    "id": "U08_L02_D01",
+    "unitId": "U08",
+    "title": "Activities in Rooms",
+    "setting": "Daniel's bedroom.",
+    "characters": [
+      "Adam",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Adam and Daniel",
+      "situation": "Hanging out in Daniel's bedroom, talking about their hobbies.",
+      "where": "Daniel's bedroom.",
+      "when": "Saturday afternoon."
+    },
+    "lineIds": [
+      "U08_L02_D01:line:0",
+      "U08_L02_D01:line:1",
+      "U08_L02_D01:line:2",
+      "U08_L02_D01:line:3",
+      "U08_L02_D01:line:4",
+      "U08_L02_D01:line:5",
+      "U08_L02_D01:line:6",
+      "U08_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u08_4act.js"
+  },
+  {
+    "id": "U08_L03_D01",
+    "unitId": "U08",
+    "title": "Indefinite Pronouns",
+    "setting": "School classroom.",
+    "characters": [
+      "Sara",
+      "Nora"
+    ],
+    "context": {
+      "who": "Sara and Nora",
+      "situation": "Looking for a missing item in a messy classroom after school.",
+      "where": "School classroom.",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U08_L03_D01:line:0",
+      "U08_L03_D01:line:1",
+      "U08_L03_D01:line:2",
+      "U08_L03_D01:line:3",
+      "U08_L03_D01:line:4",
+      "U08_L03_D01:line:5",
+      "U08_L03_D01:line:6",
+      "U08_L03_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u08_4act.js"
+  },
+  {
+    "id": "U09_L01_D01",
+    "unitId": "U09",
+    "title": "Basic Clothing & Possessive Determiners",
+    "setting": "School locker room/classroom.",
+    "characters": [
+      "Adam",
+      "Nora"
+    ],
+    "context": {
+      "who": "Adam and Nora",
+      "situation": "Searching for misplaced clothes after a physical education class.",
+      "where": "School locker room/classroom.",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U09_L01_D01:line:0",
+      "U09_L01_D01:line:1",
+      "U09_L01_D01:line:2",
+      "U09_L01_D01:line:3",
+      "U09_L01_D01:line:4",
+      "U09_L01_D01:line:5",
+      "U09_L01_D01:line:6",
+      "U09_L01_D01:line:7",
+      "U09_L01_D01:line:8"
+    ],
+    "source": "src/data/vocab_cards_u09_4act.js"
+  },
+  {
+    "id": "U09_L02_D01",
+    "unitId": "U09",
+    "title": "Materials & Possessive Pronouns",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Daniel",
+      "Sara"
+    ],
+    "context": {
+      "who": "Daniel and Sara",
+      "situation": "Discussing new clothes and materials after shopping.",
+      "where": "School cafeteria.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U09_L02_D01:line:0",
+      "U09_L02_D01:line:1",
+      "U09_L02_D01:line:2",
+      "U09_L02_D01:line:3",
+      "U09_L02_D01:line:4",
+      "U09_L02_D01:line:5",
+      "U09_L02_D01:line:6",
+      "U09_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u09_4act.js"
+  },
+  {
+    "id": "U09_L03_D01",
+    "unitId": "U09",
+    "title": "Ownership Questions",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Adam",
+      "Sara",
+      "and Daniel"
+    ],
+    "context": {
+      "who": "Adam, Sara, and Daniel",
+      "situation": "Figuring out whose items are whose in the cafeteria after a trip.",
+      "where": "School cafeteria.",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U09_L03_D01:line:0",
+      "U09_L03_D01:line:1",
+      "U09_L03_D01:line:2",
+      "U09_L03_D01:line:3",
+      "U09_L03_D01:line:4",
+      "U09_L03_D01:line:5",
+      "U09_L03_D01:line:6",
+      "U09_L03_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u09_4act.js"
+  },
+  {
+    "id": "U10_L01_D01",
+    "unitId": "U10",
+    "title": "Shopping Preferences & Purpose",
+    "setting": "School hallway/At a shop.",
+    "characters": [
+      "Nora",
+      "Sara"
+    ],
+    "context": {
+      "who": "Nora and Sara",
+      "situation": "Discussing a recent shopping trip and items bought for an upcoming event.",
+      "where": "School hallway/At a shop.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U10_L01_D01:line:0",
+      "U10_L01_D01:line:1",
+      "U10_L01_D01:line:2",
+      "U10_L01_D01:line:3",
+      "U10_L01_D01:line:4",
+      "U10_L01_D01:line:5",
+      "U10_L01_D01:line:6",
+      "U10_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u10_4act.js"
+  },
+  {
+    "id": "U10_L02_D01",
+    "unitId": "U10",
+    "title": "Past Shopping Transactions",
+    "setting": "School cafeteria.",
+    "characters": [
+      "Sara",
+      "Daniel"
+    ],
+    "context": {
+      "who": "Sara and Daniel",
+      "situation": "Discussing what they bought at the shop yesterday.",
+      "where": "School cafeteria.",
+      "when": "Morning."
+    },
+    "lineIds": [
+      "U10_L02_D01:line:0",
+      "U10_L02_D01:line:1",
+      "U10_L02_D01:line:2",
+      "U10_L02_D01:line:3",
+      "U10_L02_D01:line:4",
+      "U10_L02_D01:line:5",
+      "U10_L02_D01:line:6",
+      "U10_L02_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u10_4act.js"
+  },
+  {
+    "id": "U10_L03_D01",
+    "unitId": "U10",
+    "title": "Prices & FOR Phrases",
+    "setting": "A school classroom (looking at a picture).",
+    "characters": [
+      "Adam",
+      "Mr. Joseph"
+    ],
+    "context": {
+      "who": "Adam and Mr. Joseph",
+      "situation": "Adam is asking his teacher about items in a shop and the meaning of words.",
+      "where": "A school classroom (looking at a picture).",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U10_L03_D01:line:0",
+      "U10_L03_D01:line:1",
+      "U10_L03_D01:line:2",
+      "U10_L03_D01:line:3",
+      "U10_L03_D01:line:4",
+      "U10_L03_D01:line:5",
+      "U10_L03_D01:line:6",
+      "U10_L03_D01:line:7",
+      "U10_L03_D01:line:8"
+    ],
+    "source": "src/data/vocab_cards_u10_4act.js"
+  },
+  {
+    "id": "U11_L01_D01",
+    "unitId": "U11",
+    "title": "Life Experiences",
+    "setting": "School",
+    "characters": [
+      "Daniel",
+      "Adam"
+    ],
+    "context": {
+      "who": "Daniel and Adam",
+      "situation": "Discussing travel",
+      "where": "School",
+      "when": "Afternoon."
+    },
+    "lineIds": [
+      "U11_L01_D01:line:0",
+      "U11_L01_D01:line:1",
+      "U11_L01_D01:line:2",
+      "U11_L01_D01:line:3",
+      "U11_L01_D01:line:4",
+      "U11_L01_D01:line:5",
+      "U11_L01_D01:line:6",
+      "U11_L01_D01:line:7",
+      "U11_L01_D01:line:8"
+    ],
+    "source": "src/data/vocab_cards_u11_4act.js"
+  },
+  {
+    "id": "U12_L01_D01",
+    "unitId": "U12",
+    "title": "Affirmative Plans",
+    "setting": "School library.",
+    "characters": [
+      "Daniel",
+      "Nora"
+    ],
+    "context": {
+      "who": "Daniel and Nora",
+      "situation": "Discussing upcoming plans for the weekend and the following week.",
+      "where": "School library.",
+      "when": "Friday afternoon."
+    },
+    "lineIds": [
+      "U12_L01_D01:line:0",
+      "U12_L01_D01:line:1",
+      "U12_L01_D01:line:2",
+      "U12_L01_D01:line:3",
+      "U12_L01_D01:line:4",
+      "U12_L01_D01:line:5",
+      "U12_L01_D01:line:6",
+      "U12_L01_D01:line:7"
+    ],
+    "source": "src/data/vocab_cards_u12_4act.js"
+  }
+]

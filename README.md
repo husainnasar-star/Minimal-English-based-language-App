@@ -20,4 +20,4 @@ The goal is to enable learners to independently construct and understand increas
 
 The original application and the semantic-prime rebuild are distinct stages of the project. The rebuild is in active development and is not yet a completed release. Public adoption metrics are not yet available.
 
-The original source archive has not yet been imported into this repository.
+This repository includes the [original rebuild package](REBUILD-PACKAGE.md), the [source snapshot](reference/source), and the [curriculum data](content). See the [technical overview](docs/rebuild-package-overview.md) for scope and known limitations. To verify the imported package, run `python3 tools/validate.py` from the repository root.

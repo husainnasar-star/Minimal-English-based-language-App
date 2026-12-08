@@ -1,0 +1,49 @@
+id,feature,disposition,sourceRelativeToSrc,screenIds,acceptanceIds,requirement
+F01,Native language and direction,preserve/repair,components/language-selector.js;utils/language.js,S01,"A01,A33",Only reviewed locale support promised
+F02,Course home and path,redesign,tiles/home-dashboard.js,S02,"A02,A23",Data-derived unit titles and progress totals
+F03,Lesson prerequisites,repair,core/navigation.js;core/ui-builders.js,S02,"A08,A10",Only passed lessons satisfy prerequisite
+F04,Warm-up and objectives,preserve/repair,tiles/intro-tile.js,S03,A20,Valid prior targets; no score penalty for skip
+F05,Earlier lesson recall,preserve/repair,tiles/quick-recall-tile.js,S04,"A11,A20",Fixed-offset legacy selector documented
+F06,Bridge cards,optional/unpopulated,tiles/bridge-card.js,S05,A21,Recall/challenge/anchor; no authored source object
+F07,Grammar tools,optional/unpopulated,tiles/grammar-tool-card.js,S06,A21,Function/examples/timeline/choice/build/type
+F08,Dialogue-first vocabulary,preserve signature,tiles/vocab-tile.js,S07,"A16,A17",Context-only versus target-linked lines
+F09,Card-to-dialogue transformation,preserve signature,features/vocab-card-renderer.js;tiles/vocab-tile.js,"S07,S08","A16,A34",Persist result before motion; correct linked line
+F10,Presentation and model,preserve/repair,features/vocab-stages/presentation.js,S08,A09,Viewed evidence distinct from independent
+F11,Concept choice,repair blocker,features/vocab-stages/exercise.js;features/vocab-slide-adapters.js,S08,A03,mcq normalization and unwrapping
+F12,Pattern discovery,preserve/repair,features/vocab-stages/discovery.js,"S08,S12",A09,Reveal not independent proof
+F13,Controlled drill,author content,features/vocab-stages/drill.js,S08,A04,No anchor-only awards
+F14,Production and trap feedback,preserve/repair,features/vocab-stages/production.js,S08,"A09,A13,A14",Assistance tagged and teaching token protected
+F15,Personal expression,preserve/repair,features/vocab-stages/personalization.js,S08,A15,Phrase inclusion alone not mastery
+F16,Six-stage navigation,preserve/repair,features/vocab-card-renderer.js,S08,"A06,A23",Task-specific guards and exact resume
+F17,Three-and-Breathe,preserve/redesign,features/vocab-card-renderer.js,S09,A19,Original recap; proposed brief retrieval
+F18,Natural/mirror/English,preserve signature,utils/mirror-toggle.js;utils/language-display.js,"S07,S10","A18,A33",Verified structural mirror and recoverable support
+F19,Dialogue read/listen modes,preserve,tiles/dialogue-tile.js;components/dialogue-settings-panel.js,S10,A25,Truthful playback and permission states
+F20,Comprehension checks,preserve/repair,tiles/dialogue-tile.js,S10,"A08,A10",Answered state separate from correctness/pass
+F21,Contrastive discovery,preserve,tiles/dialogue-tile.js,S12,A06,One result per activity; explicit completion
+F22,Script fading,preserve/repair,tiles/dialogue-tile.js,S10,"A18,A31,A34",Restore support; accessible equivalent
+F23,Line reproduction,repair,tiles/dialogue-tile.js,S11,"A12,A13,A14",Type/Arrange active state explicit
+F24,Thinking pressure,optional/repair,tiles/dialogue-tile.js,S13,"A11,A24",800ms/2s legacy baseline; timing adjustable
+F25,Listen and Tap,optional,tiles/dialogue-tile.js,S13,"A11,A25",Optional maximum excluded from core pass
+F26,Dialogue repractice,preserve/repair,tiles/dialogue-tile.js,S14,"A20,A38",Valid gap targets and feedback
+F27,Final exit review,repair,tiles/done-tile.js,S15,"A09,A10",Reveal cannot establish independent exit success
+F28,Remediation,preserve/repair,tiles/done-tile.js,"S14,S15","A08,A10",Evidence-based retries with new prompt
+F29,Scores and history,repair,features/scoring.js;state/app-state.js,S15,"A05,A06",Versioned denominator; one answer result
+F30,XP and levels,repair,state/app-state.js;components/xp-display.js,"S02,S15","A07,A10",Reward ledger; render pure
+F31,Badges and celebrations,preserve/repair,core/badge-catalog.js;tiles/done-tile.js,S15,"A07,A34",17 source predicates retained for review
+F32,Practice days and streak,preserve/repair,state/app-state.js,"S02,S15",A37,Explicit local-day policy
+F33,Bonus challenge,optional,tiles/done-tile.js,S15,A11,Optional rewards separate from core
+F34,POS classification game,optional/review,games/pos-speed-game.js,S13,A11,Eligible targets; class versus role labels reconciled
+F35,Feature unlock coach marks,preserve/review,state/app-state.js;components/feature-coach-mark.js,S10,A10,New tools explained once; support policy reviewed
+F36,Teacher preview,preserve/repair,core/teacher-mode.js,S17,A27,Free navigation with isolated state
+F37,Classroom controls,preserve/verify consumers,core/classroom-mode.js,S17,"A27,A32",Pace/pair/projection/read-aloud actually affect relevant UI
+F38,Class management,preserve/repair,components/class-profile.js,S18,"A28,A29",No accidental shared progress
+F39,Roster and attendance,preserve,components/class-profile.js,S18,"A28,A30",Stable student identity and scoped export
+F40,Class analytics,repair,components/class-profile.js,S18,A28,Attributable evidence; distinguish no data
+F41,Local save and resume,repair,state/app-state.js;utils/storage.js;app-main.js,all,"A23,A35",Save exact activity and draft; no first-lesson reset
+F42,Media lifecycle,repair missing assets,utils/audio.js;app-main.js;tiles/dialogue-tile.js,"S08,S10,S13","A24,A25,A26",Assets verified; speech synthesis labeled
+F43,Multilingual interface,repair coverage,i18n/index.js;i18n/locales/*,all,"A01,A33",Empty locales not advertised as complete
+F44,Accessible interactions,redesign/verify,components/button.js;features/touch-handler.js;features/vocab-card-renderer.js,all,"A31,A32,A33,A34",Native semantics and drag alternatives
+F45,Integration lesson subflow,optional/unconfirmed content,tiles/dialogue-practice-tile.js;core/navigation.js,"S10,S15",A21,Explicit authored integration plan
+F46,Chunk and semantic authoring,preserve/review,core/chunk-system.js;core/semantic-tags.js;core/example-variation-engine.js,content tooling,"A03,A04",Reconcile older progression assumptions
+F47,Review scheduler integration,preserve hook/new policy,tiles/vocab-tile.js references external VocabSRS,S14,A38,No supplied scheduler; interval policy outstanding
+F48,Legacy progress import,new migration requirement,engineering/storage-trace.json,S16,A36,No real storage payload supplied

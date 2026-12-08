@@ -1,0 +1,87 @@
+/* ============================================================
+   Can-Do Checklist Component
+   Dashboard panel — shows CEFR A1 unit-completion milestones.
+   Uses project token variables from tokens.css
+   ============================================================ */
+
+/* Outer section wrapper — fits dashboard grid */
+.cdc-section {
+  margin: 0 16px 24px;
+}
+
+/* <details> toggle button */
+.cdc-toggle {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--on-surface-variant, #49454f);
+  cursor: pointer;
+  padding: 12px 16px;
+  background: var(--surface-container-low, #f7f2fa);
+  border-radius: 12px;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+.cdc-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.cdc-toggle::before {
+  content: '▶';
+  font-size: 0.65rem;
+  transition: transform 0.2s ease;
+  color: var(--primary, #4a40e0);
+}
+
+details[open] .cdc-toggle::before {
+  transform: rotate(90deg);
+}
+
+/* List container */
+.cdc-list {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  border-radius: 0 0 12px 12px;
+  background: var(--surface-container-low, #f7f2fa);
+  overflow: hidden;
+}
+
+/* Individual checklist row */
+.cdc-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--outline-variant, #e8e0ec);
+  opacity: 0.55;
+  transition: opacity 0.15s ease;
+}
+
+.cdc-item--done {
+  opacity: 1;
+}
+
+/* Status icon (✅ or ○) */
+.cdc-icon {
+  font-size: 1rem;
+  line-height: 1.5;
+  flex-shrink: 0;
+  min-width: 20px;
+}
+
+/* Statement text */
+.cdc-text {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--on-surface, #1c1b1f);
+}
+
+.cdc-item--done .cdc-text {
+  color: var(--on-surface, #1c1b1f);
+  font-weight: 500;
+}

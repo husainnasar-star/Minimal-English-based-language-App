@@ -1,0 +1,3152 @@
+[
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[0].audio_id",
+    "value": "U00_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[1].audio_id",
+    "value": "U00_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[2].audio_id",
+    "value": "U00_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[3].audio_id",
+    "value": "U00_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[4].audio_id",
+    "value": "U00_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[5].audio_id",
+    "value": "U00_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[6].audio_id",
+    "value": "U00_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.dialogues.U00_L01_D01.lines[7].audio_id",
+    "value": "U00_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.lessons.U00_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.lessons.U00_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.lessons.U00_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.lessons.U00_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.lessons.U00_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U00",
+    "fieldPath": "U00.lessons.U00_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[0].audio_id",
+    "value": "U01_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[1].audio_id",
+    "value": "U01_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[2].audio_id",
+    "value": "U01_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[3].audio_id",
+    "value": "U01_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[4].audio_id",
+    "value": "U01_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[5].audio_id",
+    "value": "U01_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[6].audio_id",
+    "value": "U01_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L01_D01.lines[7].audio_id",
+    "value": "U01_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[0].audio_id",
+    "value": "U01_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[1].audio_id",
+    "value": "U01_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[2].audio_id",
+    "value": "U01_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[3].audio_id",
+    "value": "U01_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[4].audio_id",
+    "value": "U01_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[5].audio_id",
+    "value": "U01_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[6].audio_id",
+    "value": "U01_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[7].audio_id",
+    "value": "U01_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L02_D01.lines[8].audio_id",
+    "value": "U01_L02_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[0].audio_id",
+    "value": "U01_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[1].audio_id",
+    "value": "U01_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[2].audio_id",
+    "value": "U01_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[3].audio_id",
+    "value": "U01_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[4].audio_id",
+    "value": "U01_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[5].audio_id",
+    "value": "U01_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[6].audio_id",
+    "value": "U01_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.dialogues.U01_L03_D01.lines[7].audio_id",
+    "value": "U01_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01",
+    "fieldPath": "U01.lessons.U01_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[0].audio_id",
+    "value": "U01_PLUS_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[1].audio_id",
+    "value": "U01_PLUS_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[2].audio_id",
+    "value": "U01_PLUS_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[3].audio_id",
+    "value": "U01_PLUS_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[4].audio_id",
+    "value": "U01_PLUS_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[5].audio_id",
+    "value": "U01_PLUS_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[6].audio_id",
+    "value": "U01_PLUS_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L01_D01.lines[7].audio_id",
+    "value": "U01_PLUS_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[0].audio_id",
+    "value": "U01_PLUS_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[1].audio_id",
+    "value": "U01_PLUS_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[2].audio_id",
+    "value": "U01_PLUS_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[3].audio_id",
+    "value": "U01_PLUS_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[4].audio_id",
+    "value": "U01_PLUS_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[5].audio_id",
+    "value": "U01_PLUS_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[6].audio_id",
+    "value": "U01_PLUS_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[7].audio_id",
+    "value": "U01_PLUS_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L02_D01.lines[8].audio_id",
+    "value": "U01_PLUS_L02_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[0].audio_id",
+    "value": "U01_PLUS_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[1].audio_id",
+    "value": "U01_PLUS_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[2].audio_id",
+    "value": "U01_PLUS_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[3].audio_id",
+    "value": "U01_PLUS_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[4].audio_id",
+    "value": "U01_PLUS_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[5].audio_id",
+    "value": "U01_PLUS_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[6].audio_id",
+    "value": "U01_PLUS_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[7].audio_id",
+    "value": "U01_PLUS_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.dialogues.U01_PLUS_L03_D01.lines[8].audio_id",
+    "value": "U01_PLUS_L03_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U01_PLUS",
+    "fieldPath": "U01_PLUS.lessons.U01_PLUS_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[0].audio_id",
+    "value": "U02_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[1].audio_id",
+    "value": "U02_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[2].audio_id",
+    "value": "U02_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[3].audio_id",
+    "value": "U02_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[4].audio_id",
+    "value": "U02_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[5].audio_id",
+    "value": "U02_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[6].audio_id",
+    "value": "U02_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L01_D01.lines[7].audio_id",
+    "value": "U02_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[0].audio_id",
+    "value": "U02_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[1].audio_id",
+    "value": "U02_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[2].audio_id",
+    "value": "U02_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[3].audio_id",
+    "value": "U02_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[4].audio_id",
+    "value": "U02_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[5].audio_id",
+    "value": "U02_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[6].audio_id",
+    "value": "U02_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L02_D01.lines[7].audio_id",
+    "value": "U02_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[0].audio_id",
+    "value": "U02_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[1].audio_id",
+    "value": "U02_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[2].audio_id",
+    "value": "U02_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[3].audio_id",
+    "value": "U02_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[4].audio_id",
+    "value": "U02_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[5].audio_id",
+    "value": "U02_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[6].audio_id",
+    "value": "U02_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L03_D01.lines[7].audio_id",
+    "value": "U02_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[0].audio_id",
+    "value": "U02_L04_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[1].audio_id",
+    "value": "U02_L04_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[2].audio_id",
+    "value": "U02_L04_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[3].audio_id",
+    "value": "U02_L04_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[4].audio_id",
+    "value": "U02_L04_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[5].audio_id",
+    "value": "U02_L04_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[6].audio_id",
+    "value": "U02_L04_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.dialogues.U02_L04_D01.lines[7].audio_id",
+    "value": "U02_L04_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L04.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L04.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L04.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L04.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L04.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U02",
+    "fieldPath": "U02.lessons.U02_L04.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[0].audio_id",
+    "value": "U03_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[1].audio_id",
+    "value": "U03_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[2].audio_id",
+    "value": "U03_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[3].audio_id",
+    "value": "U03_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[4].audio_id",
+    "value": "U03_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[5].audio_id",
+    "value": "U03_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[6].audio_id",
+    "value": "U03_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L01_D01.lines[7].audio_id",
+    "value": "U03_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[0].audio_id",
+    "value": "U03_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[1].audio_id",
+    "value": "U03_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[2].audio_id",
+    "value": "U03_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[3].audio_id",
+    "value": "U03_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[4].audio_id",
+    "value": "U03_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[5].audio_id",
+    "value": "U03_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[6].audio_id",
+    "value": "U03_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L02_D01.lines[7].audio_id",
+    "value": "U03_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[0].audio_id",
+    "value": "U03_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[1].audio_id",
+    "value": "U03_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[2].audio_id",
+    "value": "U03_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[3].audio_id",
+    "value": "U03_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[4].audio_id",
+    "value": "U03_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[5].audio_id",
+    "value": "U03_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[6].audio_id",
+    "value": "U03_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[7].audio_id",
+    "value": "U03_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L03_D01.lines[8].audio_id",
+    "value": "U03_L03_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[0].audio_id",
+    "value": "U03_L04_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[1].audio_id",
+    "value": "U03_L04_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[2].audio_id",
+    "value": "U03_L04_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[3].audio_id",
+    "value": "U03_L04_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[4].audio_id",
+    "value": "U03_L04_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[5].audio_id",
+    "value": "U03_L04_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[6].audio_id",
+    "value": "U03_L04_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.dialogues.U03_L04_D01.lines[7].audio_id",
+    "value": "U03_L04_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L04.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L04.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L04.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L04.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L04.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U03",
+    "fieldPath": "U03.lessons.U03_L04.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[0].audio_id",
+    "value": "U04_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[1].audio_id",
+    "value": "U04_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[2].audio_id",
+    "value": "U04_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[3].audio_id",
+    "value": "U04_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[4].audio_id",
+    "value": "U04_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[5].audio_id",
+    "value": "U04_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[6].audio_id",
+    "value": "U04_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L01_D01.lines[7].audio_id",
+    "value": "U04_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[0].audio_id",
+    "value": "U04_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[1].audio_id",
+    "value": "U04_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[2].audio_id",
+    "value": "U04_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[3].audio_id",
+    "value": "U04_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[4].audio_id",
+    "value": "U04_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[5].audio_id",
+    "value": "U04_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[6].audio_id",
+    "value": "U04_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L02_D01.lines[7].audio_id",
+    "value": "U04_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[0].audio_id",
+    "value": "U04_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[1].audio_id",
+    "value": "U04_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[2].audio_id",
+    "value": "U04_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[3].audio_id",
+    "value": "U04_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[4].audio_id",
+    "value": "U04_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[5].audio_id",
+    "value": "U04_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[6].audio_id",
+    "value": "U04_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L03_D01.lines[7].audio_id",
+    "value": "U04_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[0].audio_id",
+    "value": "U04_L04_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[1].audio_id",
+    "value": "U04_L04_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[2].audio_id",
+    "value": "U04_L04_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[3].audio_id",
+    "value": "U04_L04_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[4].audio_id",
+    "value": "U04_L04_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[5].audio_id",
+    "value": "U04_L04_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[6].audio_id",
+    "value": "U04_L04_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L04_D01.lines[7].audio_id",
+    "value": "U04_L04_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[0].audio_id",
+    "value": "U04_L05_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[1].audio_id",
+    "value": "U04_L05_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[2].audio_id",
+    "value": "U04_L05_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[3].audio_id",
+    "value": "U04_L05_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[4].audio_id",
+    "value": "U04_L05_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[5].audio_id",
+    "value": "U04_L05_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[6].audio_id",
+    "value": "U04_L05_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.dialogues.U04_L05_D01.lines[7].audio_id",
+    "value": "U04_L05_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L04.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L04.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L04.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L04.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L04.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L04.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L05.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L05.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L05.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L05.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L05.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U04",
+    "fieldPath": "U04.lessons.U04_L05.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[0].audio_id",
+    "value": "U05_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[1].audio_id",
+    "value": "U05_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[2].audio_id",
+    "value": "U05_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[3].audio_id",
+    "value": "U05_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[4].audio_id",
+    "value": "U05_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[5].audio_id",
+    "value": "U05_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[6].audio_id",
+    "value": "U05_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L01_D01.lines[7].audio_id",
+    "value": "U05_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[0].audio_id",
+    "value": "U05_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[1].audio_id",
+    "value": "U05_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[2].audio_id",
+    "value": "U05_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[3].audio_id",
+    "value": "U05_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[4].audio_id",
+    "value": "U05_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[5].audio_id",
+    "value": "U05_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[6].audio_id",
+    "value": "U05_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.dialogues.U05_L02_D01.lines[7].audio_id",
+    "value": "U05_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U05",
+    "fieldPath": "U05.lessons.U05_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[0].audio_id",
+    "value": "U06_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[1].audio_id",
+    "value": "U06_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[2].audio_id",
+    "value": "U06_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[3].audio_id",
+    "value": "U06_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[4].audio_id",
+    "value": "U06_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[5].audio_id",
+    "value": "U06_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[6].audio_id",
+    "value": "U06_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[7].audio_id",
+    "value": "U06_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[8].audio_id",
+    "value": "U06_L01_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L01_D01.lines[9].audio_id",
+    "value": "U06_L01_D01_L9",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[0].audio_id",
+    "value": "U06_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[1].audio_id",
+    "value": "U06_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[2].audio_id",
+    "value": "U06_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[3].audio_id",
+    "value": "U06_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[4].audio_id",
+    "value": "U06_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[5].audio_id",
+    "value": "U06_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[6].audio_id",
+    "value": "U06_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.dialogues.U06_L02_D01.lines[7].audio_id",
+    "value": "U06_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U06",
+    "fieldPath": "U06.lessons.U06_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[0].audio_id",
+    "value": "U07_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[1].audio_id",
+    "value": "U07_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[2].audio_id",
+    "value": "U07_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[3].audio_id",
+    "value": "U07_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[4].audio_id",
+    "value": "U07_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[5].audio_id",
+    "value": "U07_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[6].audio_id",
+    "value": "U07_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L01_D01.lines[7].audio_id",
+    "value": "U07_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[0].audio_id",
+    "value": "U07_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[1].audio_id",
+    "value": "U07_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[2].audio_id",
+    "value": "U07_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[3].audio_id",
+    "value": "U07_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[4].audio_id",
+    "value": "U07_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[5].audio_id",
+    "value": "U07_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[6].audio_id",
+    "value": "U07_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.dialogues.U07_L02_D01.lines[7].audio_id",
+    "value": "U07_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U07",
+    "fieldPath": "U07.lessons.U07_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[0].audio_id",
+    "value": "U08_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[1].audio_id",
+    "value": "U08_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[2].audio_id",
+    "value": "U08_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[3].audio_id",
+    "value": "U08_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[4].audio_id",
+    "value": "U08_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[5].audio_id",
+    "value": "U08_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[6].audio_id",
+    "value": "U08_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L01_D01.lines[7].audio_id",
+    "value": "U08_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[0].audio_id",
+    "value": "U08_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[1].audio_id",
+    "value": "U08_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[2].audio_id",
+    "value": "U08_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[3].audio_id",
+    "value": "U08_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[4].audio_id",
+    "value": "U08_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[5].audio_id",
+    "value": "U08_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[6].audio_id",
+    "value": "U08_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L02_D01.lines[7].audio_id",
+    "value": "U08_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[0].audio_id",
+    "value": "U08_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[1].audio_id",
+    "value": "U08_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[2].audio_id",
+    "value": "U08_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[3].audio_id",
+    "value": "U08_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[4].audio_id",
+    "value": "U08_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[5].audio_id",
+    "value": "U08_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[6].audio_id",
+    "value": "U08_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.dialogues.U08_L03_D01.lines[7].audio_id",
+    "value": "U08_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U08",
+    "fieldPath": "U08.lessons.U08_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[0].audio_id",
+    "value": "U09_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[1].audio_id",
+    "value": "U09_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[2].audio_id",
+    "value": "U09_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[3].audio_id",
+    "value": "U09_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[4].audio_id",
+    "value": "U09_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[5].audio_id",
+    "value": "U09_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[6].audio_id",
+    "value": "U09_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[7].audio_id",
+    "value": "U09_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L01_D01.lines[8].audio_id",
+    "value": "U09_L01_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[0].audio_id",
+    "value": "U09_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[1].audio_id",
+    "value": "U09_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[2].audio_id",
+    "value": "U09_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[3].audio_id",
+    "value": "U09_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[4].audio_id",
+    "value": "U09_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[5].audio_id",
+    "value": "U09_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[6].audio_id",
+    "value": "U09_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L02_D01.lines[7].audio_id",
+    "value": "U09_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[0].audio_id",
+    "value": "U09_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[1].audio_id",
+    "value": "U09_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[2].audio_id",
+    "value": "U09_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[3].audio_id",
+    "value": "U09_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[4].audio_id",
+    "value": "U09_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[5].audio_id",
+    "value": "U09_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[6].audio_id",
+    "value": "U09_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.dialogues.U09_L03_D01.lines[7].audio_id",
+    "value": "U09_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U09",
+    "fieldPath": "U09.lessons.U09_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[0].audio_id",
+    "value": "U10_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[1].audio_id",
+    "value": "U10_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[2].audio_id",
+    "value": "U10_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[3].audio_id",
+    "value": "U10_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[4].audio_id",
+    "value": "U10_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[5].audio_id",
+    "value": "U10_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[6].audio_id",
+    "value": "U10_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L01_D01.lines[7].audio_id",
+    "value": "U10_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[0].audio_id",
+    "value": "U10_L02_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[1].audio_id",
+    "value": "U10_L02_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[2].audio_id",
+    "value": "U10_L02_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[3].audio_id",
+    "value": "U10_L02_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[4].audio_id",
+    "value": "U10_L02_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[5].audio_id",
+    "value": "U10_L02_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[6].audio_id",
+    "value": "U10_L02_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L02_D01.lines[7].audio_id",
+    "value": "U10_L02_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[0].audio_id",
+    "value": "U10_L03_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[1].audio_id",
+    "value": "U10_L03_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[2].audio_id",
+    "value": "U10_L03_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[3].audio_id",
+    "value": "U10_L03_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[4].audio_id",
+    "value": "U10_L03_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[5].audio_id",
+    "value": "U10_L03_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[6].audio_id",
+    "value": "U10_L03_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[7].audio_id",
+    "value": "U10_L03_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.dialogues.U10_L03_D01.lines[8].audio_id",
+    "value": "U10_L03_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L02.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L02.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L02.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L02.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L02.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L02.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L03.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L03.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L03.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L03.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L03.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U10",
+    "fieldPath": "U10.lessons.U10_L03.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[0].audio_id",
+    "value": "U11_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[1].audio_id",
+    "value": "U11_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[2].audio_id",
+    "value": "U11_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[3].audio_id",
+    "value": "U11_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[4].audio_id",
+    "value": "U11_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[5].audio_id",
+    "value": "U11_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[6].audio_id",
+    "value": "U11_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[7].audio_id",
+    "value": "U11_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.dialogues.U11_L01_D01.lines[8].audio_id",
+    "value": "U11_L01_D01_L8",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.lessons.U11_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.lessons.U11_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.lessons.U11_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.lessons.U11_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.lessons.U11_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U11",
+    "fieldPath": "U11.lessons.U11_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[0].audio_id",
+    "value": "U12_L01_D01_L0",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[1].audio_id",
+    "value": "U12_L01_D01_L1",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[2].audio_id",
+    "value": "U12_L01_D01_L2",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[3].audio_id",
+    "value": "U12_L01_D01_L3",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[4].audio_id",
+    "value": "U12_L01_D01_L4",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[5].audio_id",
+    "value": "U12_L01_D01_L5",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[6].audio_id",
+    "value": "U12_L01_D01_L6",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.dialogues.U12_L01_D01.lines[7].audio_id",
+    "value": "U12_L01_D01_L7",
+    "fileAvailability": "not-supplied"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.lessons.U12_L01.items[0].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.lessons.U12_L01.items[1].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.lessons.U12_L01.items[2].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.lessons.U12_L01.items[3].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.lessons.U12_L01.items[4].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  },
+  {
+    "unitId": "U12",
+    "fieldPath": "U12.lessons.U12_L01.items[5].slides[0].audio",
+    "value": "",
+    "fileAvailability": "empty"
+  }
+]

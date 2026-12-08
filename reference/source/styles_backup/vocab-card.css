@@ -1,0 +1,2242 @@
+/* ════════════════════════════════════════════════════════════════
+   VOCAB CARD MODAL - Extracted Styles
+   Replaces inline styles from vocab-card-renderer.js
+   Load AFTER styles-enhancements.css
+   ════════════════════════════════════════════════════════════════ */
+
+/* ════════════════════════════════════════════════════════════════
+   LUXURIOUS AUDIO PLAYER — Vocab Card
+   ════════════════════════════════════════════════════════════════ */
+
+.vc-audio-player {
+  margin-top: 18px;
+  padding: 16px 20px;
+  background: var(--gradient-brand);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle shimmer overlay */
+.vc-audio-player::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.03) 40%,
+      rgba(255, 255, 255, 0.06) 50%,
+      rgba(255, 255, 255, 0.03) 60%,
+      transparent 100%);
+  animation: vcAudioShimmer 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes vcAudioShimmer {
+  0% {
+    transform: translateX(-30%);
+  }
+
+  100% {
+    transform: translateX(30%);
+  }
+}
+
+/* Play Button */
+.vc-audio-play-btn {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow:
+    0 4px 15px rgba(74, 64, 224, 0.5),
+    0 0 0 0 rgba(74, 64, 224, 0.4);
+}
+
+.vc-audio-play-btn:hover {
+  transform: scale(1.08);
+  box-shadow:
+    0 6px 20px rgba(74, 64, 224, 0.6),
+    0 0 0 4px rgba(74, 64, 224, 0.15);
+}
+
+.vc-audio-play-btn:active {
+  transform: scale(0.95);
+}
+
+/* Pulse ring when playing */
+.vc-audio-play-btn.is-playing {
+  animation: vcAudioBtnPulse 2s ease-in-out infinite;
+}
+
+@keyframes vcAudioBtnPulse {
+
+  0%,
+  100% {
+    box-shadow:
+      0 4px 15px rgba(74, 64, 224, 0.5),
+      0 0 0 0 rgba(74, 64, 224, 0.4);
+  }
+
+  50% {
+    box-shadow:
+      0 4px 15px rgba(74, 64, 224, 0.5),
+      0 0 0 10px rgba(74, 64, 224, 0);
+  }
+}
+
+/* Loading spinner in button */
+.vc-audio-play-btn.is-loading {
+  pointer-events: none;
+}
+
+.vc-audio-play-btn.is-loading .vc-audio-icon {
+  display: none;
+}
+
+.vc-audio-play-btn.is-loading::after {
+  content: '';
+  width: 22px;
+  height: 22px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: vcAudioSpin 0.7s linear infinite;
+}
+
+@keyframes vcAudioSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Info section */
+.vc-audio-info {
+  flex: 1;
+  min-width: 0;
+  z-index: 2;
+}
+
+.vc-audio-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 4px;
+}
+
+.vc-audio-text {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Waveform bars */
+.vc-audio-waves {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+  z-index: 2;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.vc-audio-waves span {
+  display: block;
+  width: 3px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Idle wave pattern */
+.vc-audio-waves span:nth-child(1) {
+  height: 8px;
+}
+
+.vc-audio-waves span:nth-child(2) {
+  height: 14px;
+}
+
+.vc-audio-waves span:nth-child(3) {
+  height: 20px;
+}
+
+.vc-audio-waves span:nth-child(4) {
+  height: 14px;
+}
+
+.vc-audio-waves span:nth-child(5) {
+  height: 8px;
+}
+
+/* Animated wave when playing */
+.vc-audio-player.is-playing .vc-audio-waves span {
+  background: rgba(255, 255, 255, 0.7);
+  animation: vcWaveBar 1.2s ease-in-out infinite;
+}
+
+.vc-audio-player.is-playing .vc-audio-waves span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.vc-audio-player.is-playing .vc-audio-waves span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.vc-audio-player.is-playing .vc-audio-waves span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.vc-audio-player.is-playing .vc-audio-waves span:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.vc-audio-player.is-playing .vc-audio-waves span:nth-child(5) {
+  animation-delay: 0.6s;
+}
+
+@keyframes vcWaveBar {
+
+  0%,
+  100% {
+    height: 6px;
+  }
+
+  50% {
+    height: 26px;
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════
+   LUXURIOUS AUDIO — Dialogue Per-Line Button
+   ════════════════════════════════════════════════════════════════ */
+
+.dlg-audio-btn {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-shrink: 0;
+  position: relative;
+  overflow: visible;
+  padding: 0;
+}
+
+.dlg-audio-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: white;
+  transition: all 0.2s ease;
+}
+
+.dlg-audio-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: scale(1.15);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.dlg-audio-btn:active {
+  transform: scale(0.92);
+}
+
+/* Playing state — pulsing ring */
+.dlg-audio-btn.is-playing {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+  animation: dlgAudioRing 1.8s ease-out infinite;
+}
+
+@keyframes dlgAudioRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+/* Loading state */
+.dlg-audio-btn.is-loading svg {
+  display: none;
+}
+
+.dlg-audio-btn.is-loading::after {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: vcAudioSpin 0.6s linear infinite;
+}
+
+/* Mini waveform inside button when playing */
+.dlg-audio-waves {
+  display: none;
+  align-items: center;
+  gap: 2px;
+  height: 16px;
+}
+
+.dlg-audio-btn.is-playing .dlg-audio-waves {
+  display: flex;
+}
+
+.dlg-audio-btn.is-playing svg {
+  display: none;
+}
+
+.dlg-audio-waves span {
+  display: block;
+  width: 2px;
+  background: white;
+  border-radius: 1px;
+  animation: dlgWaveBar 0.9s ease-in-out infinite;
+}
+
+.dlg-audio-waves span:nth-child(1) {
+  height: 5px;
+  animation-delay: 0s;
+}
+
+.dlg-audio-waves span:nth-child(2) {
+  height: 10px;
+  animation-delay: 0.1s;
+}
+
+.dlg-audio-waves span:nth-child(3) {
+  height: 14px;
+  animation-delay: 0.2s;
+}
+
+.dlg-audio-waves span:nth-child(4) {
+  height: 10px;
+  animation-delay: 0.3s;
+}
+
+.dlg-audio-waves span:nth-child(5) {
+  height: 5px;
+  animation-delay: 0.4s;
+}
+
+@keyframes dlgWaveBar {
+
+  0%,
+  100% {
+    height: 4px;
+  }
+
+  50% {
+    height: 14px;
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════
+   LUXURIOUS AUDIO — Play All Button
+   ════════════════════════════════════════════════════════════════ */
+
+.dlg-play-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 22px;
+  background: var(--gradient-brand);
+  color: var(--on-primary);
+  border: none;
+  border-radius: 28px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--shadow-float);
+  letter-spacing: 0.3px;
+  overflow: hidden;
+}
+
+.dlg-play-all::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent);
+  transition: transform 0.5s;
+}
+
+.dlg-play-all:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.dlg-play-all:hover::before {
+  transform: translateX(60%);
+}
+
+.dlg-play-all:active {
+  transform: translateY(0) scale(0.97);
+}
+
+/* Play All waves (visible when playing) */
+.dlg-play-all-waves {
+  display: none;
+  align-items: center;
+  gap: 2px;
+  height: 16px;
+}
+
+.dlg-play-all.is-playing .dlg-play-all-waves {
+  display: flex;
+}
+
+.dlg-play-all.is-playing .dlg-play-all-icon {
+  display: none;
+}
+
+.dlg-play-all-waves span {
+  display: block;
+  width: 2.5px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 2px;
+  animation: dlgWaveBar 0.9s ease-in-out infinite;
+}
+
+.dlg-play-all-waves span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.dlg-play-all-waves span:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.dlg-play-all-waves span:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+.dlg-play-all.is-playing {
+  background: var(--gradient-brand);
+  box-shadow: var(--shadow-float);
+}
+
+/* Active turn highlight when Play All is running */
+.dialogue-turn.dlg-active-turn {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5), 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+  transform: scale(1.02);
+}
+
+/* ════════════════════════════════════════════════════════════════
+   LIGHT VARIANT — For dialogue-practice-tile (light backgrounds)
+   ════════════════════════════════════════════════════════════════ */
+
+.dlg-audio-btn--light {
+  background: var(--gradient-brand) !important;
+  border: none !important;
+  color: white !important;
+  box-shadow: 0 3px 10px rgba(74, 64, 224, 0.35);
+}
+
+.dlg-audio-btn--light svg {
+  fill: white !important;
+}
+
+.dlg-audio-btn--light:hover {
+  background: var(--gradient-brand) !important;
+  box-shadow: 0 5px 18px rgba(74, 64, 224, 0.5) !important;
+}
+
+.dlg-audio-btn--light.is-playing {
+  animation: dlgAudioRingLight 1.8s ease-out infinite;
+}
+
+@keyframes dlgAudioRingLight {
+  0% {
+    box-shadow: 0 3px 10px rgba(74, 64, 224, 0.35), 0 0 0 0 rgba(74, 64, 224, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 3px 10px rgba(74, 64, 224, 0.35), 0 0 0 10px rgba(74, 64, 224, 0);
+  }
+
+  100% {
+    box-shadow: 0 3px 10px rgba(74, 64, 224, 0.35), 0 0 0 0 rgba(74, 64, 224, 0);
+  }
+}
+
+.dlg-audio-btn--light .dlg-audio-waves span {
+  background: white;
+}
+
+/* --- Modal Overlay --- */
+#vocab-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(42, 47, 56, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 10000;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+/* --- Modal Card Container --- */
+#vocab-card-modal {
+  background: var(--glass-bg, rgba(255, 255, 255, 0.85));
+  backdrop-filter: var(--glass-blur, blur(16px));
+  -webkit-backdrop-filter: var(--glass-blur, blur(16px));
+  color: var(--on-surface);
+  border-radius: var(--radius-2xl, 2.5rem);
+  max-width: 640px;
+  width: 100%;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-card, 0 30px 60px -12px rgba(74, 64, 224, 0.12), 0 18px 36px -18px rgba(0, 0, 0, 0.1));
+  animation: vcModalSlideIn 0.3s ease-out;
+  overflow: hidden;
+  position: relative;
+}
+
+/* --- Header --- */
+.vc-header {
+  background: transparent;
+  color: var(--on-surface);
+  padding: 24px 32px 12px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.vc-header-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.vc-word {
+  font-family: var(--font-display, 'Baloo 2', cursive);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: var(--on-surface);
+}
+
+.vc-translation {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  font-weight: 400;
+}
+
+.vc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+.vc-tag {
+  background: var(--primary-fixed, rgba(151, 149, 255, 0.2));
+  color: var(--on-primary-container, #14007e);
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+}
+
+.vc-tag--done {
+  background: var(--success-container);
+  color: var(--success);
+}
+
+/* --- Close Button --- */
+.vc-close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: transparent;
+  border: none;
+  color: var(--outline);
+  font-size: 18px;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  transition: all 0.2s ease;
+  box-shadow: none;
+}
+
+.vc-close-btn:hover {
+  background: rgba(0, 0, 0, 0.05) !important;
+  transform: none;
+  box-shadow: none;
+}
+
+/* --- Stage Progress Bar (Levitation Academy dots) --- */
+#stage-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 32px 8px;
+  background: transparent;
+  flex-shrink: 0;
+}
+
+.stage-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary-fixed, rgba(151, 149, 255, 0.3));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.stage-dot--active {
+  width: 12px;
+  height: 12px;
+  background: var(--primary);
+  box-shadow: var(--glow-primary);
+  animation: vcPulseIndicator 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes vcPulseIndicator {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.2); }
+}
+
+.stage-dot--completed {
+  background: var(--success);
+  box-shadow: var(--glow-success);
+}
+
+/* §3.1 — Locked stage dot */
+.stage-dot--locked {
+  background: var(--outline-variant, rgba(168, 173, 185, 0.15));
+  opacity: 0.5;
+  position: relative;
+}
+
+.stage-dot--locked::after {
+  display: none;
+}
+
+.stage-connector {
+  display: none;
+}
+
+/* --- Stage Label --- */
+#stage-label {
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--outline);
+  padding: 4px 0;
+}
+
+/* Compact stage counter: hidden by default, shown on tiny screens */
+.vc-stage-counter {
+  display: none;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+  padding: 4px 0;
+  background: transparent;
+}
+
+/* --- Stage Content Area --- */
+#stage-content {
+  flex: 1;
+  padding: 16px 32px 20px;
+  overflow-y: auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* --- Navigation Footer --- */
+.vc-nav-footer {
+  padding: 16px 32px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  background: transparent;
+  border-radius: 0 0 var(--radius-2xl, 2.5rem) var(--radius-2xl, 2.5rem);
+}
+
+/* --- Nav Buttons --- */
+#btn-back {
+  padding: 10px 18px;
+  background: transparent;
+  color: var(--outline);
+  border: none;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.2s ease;
+  min-width: auto;
+  margin: 0;
+  box-shadow: none;
+}
+
+#btn-back:hover {
+  color: var(--primary);
+  transform: none;
+  box-shadow: none;
+}
+
+#btn-next {
+  flex: 1;
+  padding: 14px 24px;
+  background: var(--primary);
+  color: var(--on-primary, #f4f1ff);
+  border: none;
+  border-radius: var(--radius-lg, 1rem);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 12px 24px -8px rgba(74, 64, 224, 0.4);
+  transition: all 0.2s ease;
+  min-width: auto;
+  margin: 0;
+}
+
+#btn-next:hover {
+  box-shadow: 0 16px 32px -8px rgba(74, 64, 224, 0.5);
+  transform: none;
+}
+
+#btn-next:active {
+  transform: scale(0.95);
+}
+
+#btn-complete {
+  flex: 1;
+  padding: 14px 24px;
+  background: var(--success);
+  color: white;
+  border: none;
+  border-radius: var(--radius-lg, 1rem);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 12px 24px -8px rgba(46, 125, 50, 0.4);
+  transition: all 0.2s ease;
+  min-width: auto;
+  margin: 0;
+}
+
+#btn-complete:hover {
+  box-shadow: 0 16px 32px -8px rgba(46, 125, 50, 0.5);
+  transform: none;
+}
+
+#btn-complete:active {
+  transform: scale(0.95);
+}
+
+/* --- Carousel Progress --- */
+.vc-carousel-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.vc-carousel-badge {
+  background: var(--primary);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vc-carousel-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.vc-carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.vc-carousel-dot--done {
+  background: var(--success);
+}
+
+.vc-carousel-dot--active {
+  background: var(--primary);
+}
+
+.vc-carousel-dot--future {
+  background: #e0e0e0;
+}
+
+/* --- Stage Content Common Patterns --- */
+.vc-stage-label {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.vc-instruction {
+  background: var(--surface-container-low);
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--on-surface-variant);
+  text-align: center;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-sentence-display {
+  background: var(--primary-fixed);
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--on-surface);
+  margin-bottom: 14px;
+}
+
+/* --- Flip Card --- */
+.vc-flip-container {
+  perspective: 1000px;
+  width: 100%;
+  min-height: 130px;
+}
+
+.vc-flip-card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+  cursor: pointer;
+  min-height: 130px;
+}
+
+.vc-flip-card.flipped {
+  transform: rotateY(180deg);
+}
+
+.vc-flip-front,
+.vc-flip-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 130px;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.vc-flip-front {
+  background: var(--surface-container-low);
+  box-shadow: 0 2px 8px rgba(251, 211, 141, 0.3);
+}
+
+.vc-flip-back {
+  background: var(--success-container);
+  box-shadow: 0 2px 8px rgba(154, 230, 180, 0.3);
+  transform: rotateY(180deg);
+}
+
+.vc-flip-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.vc-flip-text {
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.vc-flip-hint {
+  font-size: 11px;
+  color: var(--on-surface-variant);
+  margin-top: 6px;
+}
+
+/* --- Feedback --- */
+.vc-feedback--correct {
+  background: var(--success-container);
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #276749;
+  font-weight: 600;
+}
+
+.vc-feedback--incorrect {
+  background: #fff5f5;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #9b2c2c;
+}
+
+/* --- Options --- */
+.vc-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vc-option-btn {
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: box-shadow 0.15s, background 0.15s;
+  min-width: auto;
+  margin: 0;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-option-btn:hover {
+  background: var(--surface-container-low);
+  transform: none;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-option-btn--correct {
+  background: var(--success-container);
+  pointer-events: none;
+}
+
+.vc-option-btn--incorrect {
+  background: #fff5f5;
+  pointer-events: none;
+}
+
+/* --- Polar Q&A (Presentation) --- */
+.vc-polar-question {
+  background: var(--surface-container-low);
+  padding: 12px 16px;
+  border-radius: 10px;
+  border-left: 4px solid var(--tertiary);
+}
+
+.vc-polar-answer {
+  background: var(--success-container);
+  padding: 12px 16px;
+  border-radius: 10px;
+  border-left: 4px solid var(--success);
+  font-weight: 600;
+}
+
+/* --- Personalization Input --- */
+.vc-text-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: box-shadow 0.15s;
+  box-sizing: border-box;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-text-input:focus {
+  box-shadow: var(--shadow-focus);
+}
+
+.vc-check-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--gradient-brand);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.15s;
+  min-width: auto;
+}
+
+.vc-check-btn:hover {
+  background: var(--gradient-brand);
+  transform: none;
+  box-shadow: none;
+}
+
+/* --- Production Stage --- */
+.vc-prompt-card {
+  background: var(--primary-fixed);
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.vc-prompt-label {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  margin-bottom: 4px;
+}
+
+.vc-prompt-text {
+  font-size: 17px;
+  color: var(--on-surface);
+  font-weight: 600;
+}
+
+.vc-reveal-box {
+  background: var(--surface-container-low);
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 12px;
+  box-shadow: var(--shadow-subtle);
+}
+
+/* --- Dialogue Viewer --- */
+.vc-dialogue-toggle {
+  width: 100%;
+  padding: 10px 16px;
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 10px 0;
+  min-width: auto;
+  box-shadow: none;
+}
+
+.vc-dialogue-toggle:hover {
+  background: var(--surface-container-high);
+  transform: none;
+  box-shadow: none;
+}
+
+.vc-dialogue-lines {
+  display: none;
+  padding: 12px;
+  background: var(--surface-container-low);
+  border-radius: 10px;
+  max-height: 260px;
+  overflow-y: auto;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-dialogue-line {
+  display: flex;
+  gap: 8px;
+  padding: 6px 0;
+}
+
+.vc-dialogue-line--reverse {
+  flex-direction: row-reverse;
+}
+
+.vc-speaker-name {
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.vc-dialogue-bubble {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--surface-container-low);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.vc-dialogue-bubble--target {
+  box-shadow: 0 0 0 2px var(--primary);
+  background: var(--primary-fixed);
+}
+
+.vc-dialogue-bubble--locked {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.vc-dialogue-uz {
+  font-size: 11px;
+  font-style: italic;
+  color: var(--on-surface-variant);
+  margin-top: 2px;
+}
+
+/* --- Word Highlight --- */
+.vc-word-highlight {
+  background: #fefcbf;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-weight: 600;
+  color: #744210;
+}
+
+/* --- Audio Button --- */
+.vc-audio-section {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.vc-audio-btn {
+  padding: 8px 20px;
+  background: var(--primary-fixed);
+  color: var(--primary);
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: auto;
+  margin: 0;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-audio-btn:hover {
+  background: var(--surface-container-low);
+  transform: none;
+  box-shadow: none;
+}
+
+/* --- Practice Examples --- */
+.vc-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vc-example-card {
+  padding: 12px 14px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-subtle);
+  background: var(--surface);
+}
+
+.vc-example-card--anchor {
+  background: var(--success-container);
+}
+
+.vc-example-label {
+  font-size: 11px;
+  color: var(--on-surface-variant);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.vc-example-sentence {
+  font-size: 15px;
+  color: var(--on-surface);
+  line-height: 1.4;
+}
+
+.vc-example-uz {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  font-style: italic;
+  margin-top: 2px;
+}
+
+/* --- Jumble Exercise --- */
+.vc-jumble-zone {
+  min-height: 56px;
+  border: 2px dashed var(--surface-container-high);
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  margin-bottom: 14px;
+  background: var(--surface-container-low);
+}
+
+.vc-jumble-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.vc-jumble-chip {
+  padding: 8px 16px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  min-width: auto;
+  margin: 0;
+  box-shadow: none;
+}
+
+.vc-jumble-chip:hover {
+  opacity: 0.85;
+  transform: none;
+  box-shadow: none;
+}
+
+.vc-jumble-selected {
+  padding: 6px 12px;
+  background: var(--primary-fixed);
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+/* --- Scratch/Chunk Exercise --- */
+.chunk-highlight {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 18px;
+  display: inline-block;
+}
+
+.scratch-hide {
+  filter: blur(7px);
+  background: rgba(0, 0, 0, 0.06);
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: filter 0.3s, background 0.3s;
+  display: inline-block;
+}
+
+.scratch-revealed {
+  filter: none;
+  background: var(--success-container);
+}
+
+/* --- Grammar Table --- */
+.vc-grammar-wrapper {
+  margin-top: 12px;
+  background: var(--surface-container-low);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-grammar-label {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  padding: 8px 12px;
+}
+
+.vc-grammar-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.vc-grammar-table td {
+  padding: 8px 12px;
+}
+
+/* --- Syntax Scaffold --- */
+.vc-scaffold {
+  background: var(--primary-fixed);
+  padding: 12px 16px;
+  border-radius: 10px;
+  border-left: 4px solid var(--primary);
+}
+
+.vc-scaffold-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--surface-container-high);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.vc-scaffold-text {
+  font-size: 15px;
+  color: var(--on-surface);
+  line-height: 1.5;
+}
+
+/* --- Dialogue Takeover View --- */
+.vc-takeover-card {
+  background: #f8f9fa;
+  border-radius: 18px;
+  max-width: 560px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.25);
+  max-height: 85vh;
+  overflow: hidden;
+}
+
+.vc-takeover-header {
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+  padding: 16px 22px;
+}
+
+.vc-takeover-lines {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.vc-takeover-footer {
+  padding: 14px 22px;
+  background: var(--surface);
+  border-radius: 0 0 18px 18px;
+}
+
+.vc-takeover-close {
+  width: 100%;
+  padding: 10px;
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: auto;
+  margin: 0;
+  box-shadow: none;
+}
+
+.vc-takeover-close:hover {
+  background: var(--on-surface);
+  color: var(--surface);
+  transform: none;
+  box-shadow: none;
+}
+
+.vc-speaker-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: white;
+  flex-shrink: 0;
+}
+
+/* --- Complete/Next nav buttons in carousel --- */
+.vc-nav-complete {
+  width: 100%;
+  padding: 12px;
+  background: var(--success);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: auto;
+  margin: 0;
+  box-shadow: 0 2px 8px rgba(56, 161, 105, 0.3);
+}
+
+.vc-nav-complete:hover {
+  background: var(--success);
+  transform: none;
+}
+
+.vc-nav-next {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: auto;
+  margin: 0;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-nav-next:hover {
+  background: var(--primary);
+  transform: none;
+}
+
+/* --- Animations (canonical definitions) --- */
+@keyframes vcModalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes vcPulseGlow {
+
+  0%,
+  100% {
+    box-shadow: 0 2px 12px rgba(56, 161, 105, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 2px 20px rgba(56, 161, 105, 0.5);
+  }
+}
+
+/* --- Legacy tab system (kept for backward compat) --- */
+.vocab-tab:hover {
+  background: #f0f0f0;
+}
+
+.vocab-tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary) !important;
+  background: var(--surface);
+}
+
+.vocab-tab-content.active {
+  display: block !important;
+}
+
+/* --- Responsive --- */
+@media (max-width: 480px) {
+  #vocab-modal {
+    padding: 10px;
+  }
+
+  #vocab-card-modal {
+    max-width: 100%;
+    width: 100%;
+    max-height: 95vh;
+    border-radius: 14px;
+  }
+
+  .vc-header {
+    padding: 14px 16px 10px;
+  }
+
+  .vc-word {
+    font-size: 20px;
+  }
+
+  #stage-progress {
+    padding: 8px 16px;
+    gap: 4px;
+  }
+
+  .stage-dot {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .stage-connector {
+    height: 2px;
+  }
+
+  #stage-content {
+    padding: 12px 16px 16px;
+  }
+
+  .vc-nav-footer {
+    padding: 10px 16px;
+  }
+}
+
+/* Ultra-small screens: fullscreen modal, minimal progress bar */
+@media (max-width: 400px) {
+  #vocab-modal {
+    padding: 0;
+  }
+
+  #vocab-card-modal {
+    max-width: 100%;
+    width: 100%;
+    max-height: 100vh;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .vc-header {
+    padding: 12px 14px 8px;
+    border-radius: 0;
+  }
+
+  .vc-word {
+    font-size: 18px;
+  }
+
+  .vc-translation {
+    font-size: 12px;
+  }
+
+  .vc-tags {
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  /* Collapse icon progress bar to compact counter on tiny screens */
+  #stage-progress {
+    padding: 6px 14px;
+    gap: 3px;
+    justify-content: center;
+  }
+
+  .stage-dot {
+    width: 22px;
+    height: 22px;
+    font-size: 10px;
+  }
+
+  .stage-connector {
+    flex: 0 0 8px;
+    height: 2px;
+  }
+
+  #stage-label {
+    font-size: 10px;
+    padding: 2px 14px 4px;
+  }
+
+  #stage-content {
+    padding: 10px 14px 12px;
+    font-size: 14px;
+  }
+
+  .vc-nav-footer {
+    padding: 8px 14px;
+    gap: 6px;
+  }
+
+  .vc-nav-footer button {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  /* Show compact counter, hide dot progress bar */
+  .vc-stage-counter {
+    display: block;
+  }
+
+  #stage-progress {
+    display: none;
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════
+   INLINE-STYLE EXTRACTION — Reusable Content Patterns
+   These classes replace repeated inline style= attributes
+   in vocab-card-renderer.js template literals.
+   ════════════════════════════════════════════════════════════════ */
+
+/* --- Feedback Boxes (Success / Error / Warning) --- */
+.vc-fb-success {
+  padding: 16px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.vc-fb-success--sm {
+  padding: 10px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.vc-fb-error {
+  padding: 16px;
+  background: #ffebee;
+  border-radius: 8px;
+  color: #c62828;
+}
+
+.vc-fb-error--sm {
+  padding: 10px;
+  background: #ffebee;
+  border-radius: 8px;
+  color: #c62828;
+}
+
+.vc-fb-warning {
+  padding: 16px;
+  background: #fff3e0;
+  border-left: 4px solid var(--tertiary);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.vc-fb-warning--alt {
+  padding: 16px;
+  background: #fff3cd;
+  border-left: 4px solid var(--tertiary);
+  border-radius: 8px;
+  color: #856404;
+  text-align: left;
+}
+
+/* --- Section Labels (uppercase micro-headers) --- */
+.vc-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #283593;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.vc-section-label--green {
+  font-size: 11px;
+  font-weight: 700;
+  color: #2e7d32;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+/* --- Stage Content Headers --- */
+.vc-stage-header {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.vc-stage-header--left {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* --- Highlight Chips (inline word highlights) --- */
+.vc-chip-target {
+  background: #fff59d;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  color: #e65100;
+}
+
+.vc-chip-target--underline {
+  background: #fff59d;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  color: #e65100;
+  border-bottom: 2px solid var(--tertiary);
+}
+
+.vc-chip-anchor {
+  background: #ffe082;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.vc-chip-blue {
+  background: #bbdefb;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.vc-chip-diff-wrong {
+  background: #ffcdd2;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.vc-chip-diff-correct {
+  background: #c8e6c9;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+/* --- Trilingual Text Display --- */
+.vc-text-primary {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.vc-text-primary--lg {
+  font-size: 16px;
+  color: #1a237e;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.vc-text-primary--xl {
+  font-size: 18px;
+  color: #0d47a1;
+  font-weight: 600;
+}
+
+.vc-text-hint {
+  font-size: 13px;
+  color: #5c6bc0;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* --- Interactive State Classes --- */
+.vc-disabled {
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.vc-interactive {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.vc-btn-ready {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.vc-btn-not-ready {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* --- Input State Classes --- */
+.vc-input-correct {
+  border-color: var(--success) !important;
+  background: #e8f5e9 !important;
+}
+
+.vc-input-incorrect {
+  border-color: #f44336 !important;
+  background: #ffebee !important;
+}
+
+/* --- Option Button States (concept-check / MCQ) --- */
+.vc-option-selected-correct {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-color: var(--success);
+  pointer-events: none;
+}
+
+.vc-option-selected-incorrect {
+  background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+  border-color: #f44336;
+}
+
+/* --- Jumble Answer Zone States --- */
+.vc-answer-correct {
+  background: #e8f5e9;
+  border-color: var(--success);
+  border-style: solid;
+}
+
+.vc-answer-incorrect {
+  background: #ffebee;
+  border-color: #ef5350;
+  border-style: solid;
+}
+
+/* --- Teaching Moment / Trap Box --- */
+.vc-teaching-moment {
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--surface);
+  border-radius: 8px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-teaching-detail {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #6d4c41;
+  padding-top: 6px;
+}
+
+/* --- Correct Answer Reveal --- */
+.vc-correct-reveal {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* --- Layout Helpers for Stage Content --- */
+.vc-stage-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+}
+
+.vc-stage-layout--full {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.vc-center-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* --- Word Bank (Jumble/Production) --- */
+.vc-word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+/* --- Drill Stage --- */
+.vc-drill-header {
+  font-size: 12px;
+  color: var(--primary);
+  text-align: center;
+  font-weight: 600;
+}
+
+.vc-drill-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.vc-drill-word {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+}
+
+.vc-drill-pos {
+  font-size: 12px;
+  color: #42a5f5;
+  margin-top: 6px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* --- Trap Instruction --- */
+.vc-trap-instruction {
+  font-size: 14px;
+  color: #e65100;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* --- MCQ Options Container --- */
+.vc-mcq-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+/* --- Unlock Notice --- */
+.vc-unlock-notice {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-radius: 10px;
+  font-size: 13px;
+  color: #2e7d32;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* --- Stage Name Label (above content in small text) --- */
+.vc-stage-name-label {
+  font-size: 10px;
+  color: #2e7d32;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+/* --- Generic Instruction Box --- */
+.vc-instruction {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+/* 
+   ==========================================================================
+   VOCAB CARD IMAGE STYLES
+   ========================================================================== 
+*/
+
+.vc-card-image-container {
+  width: 100%;
+  height: 160px;
+  /* Fixed height for consistency */
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.15);
+  /* Subtle container background */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(4px);
+  /* Glassmorphism effect */
+}
+
+.vc-card-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  /* Ensure entire image is visible */
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.vc-card-image:hover {
+  transform: scale(1.05);
+  /* Subtle zoom on hover */
+}
+
+/* ════════════════════════════════════════════════════════════════
+   BUBBLE ARRANGE & MCQ TRAPS (Act 4 Production)
+   ════════════════════════════════════════════════════════════════ */
+
+.vc-bubble-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 16px;
+  min-height: 60px;
+}
+
+.vc-bubble {
+  padding: 12px 20px;
+  background: var(--surface);
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.vc-bubble:hover {
+  transform: translateY(-2px);
+  border-color: #94a3b8;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.vc-bubble:active {
+  transform: translateY(0) scale(0.95);
+}
+
+.vc-bubble.selected {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #94a3b8;
+  box-shadow: none;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.vc-bubble-dropzone {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 70px;
+  padding: 16px;
+  background: var(--surface-container-low);
+  border: 2px dashed var(--surface-container-high);
+  border-radius: 16px;
+  margin-bottom: 24px;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.vc-bubble-dropzone.has-content {
+  border-style: solid;
+  border-color: var(--surface-container-high);
+  background: var(--surface);
+}
+
+.vc-bubble-dropzone.success {
+  border-color: #22c55e;
+  background: #f0fdf4;
+}
+
+.vc-bubble-dropzone.error {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.vc-dropzone-bubble {
+  padding: 10px 18px;
+  background: #6366f1; /* Primary indigo */
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px var(--primary), 0 4px 6px -1px rgba(99, 102, 241, 0.4);
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.vc-dropzone-bubble:hover {
+  background: #ef4444; /* Turn red on hover to indicate remove */
+  border-color: #dc2626;
+  box-shadow: 0 4px 6px -1px rgba(239, 68, 68, 0.4);
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* MCQ Trap UI styles */
+.vc-trap-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  border-radius: inherit;
+}
+
+.vc-trap-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.vc-trap-card {
+  background: var(--glass-bg, rgba(255, 255, 255, 0.85));
+  backdrop-filter: var(--glass-blur, blur(16px));
+  -webkit-backdrop-filter: var(--glass-blur, blur(16px));
+  max-width: 640px;
+  width: 100%;
+  border-radius: var(--radius-2xl, 2.5rem);
+  padding: 32px;
+  box-shadow: var(--shadow-card);
+  transform: translateY(20px);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.vc-trap-overlay.active .vc-trap-card {
+  transform: translateY(0);
+}
+
+.vc-mcq-option {
+  display: block;
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  background: var(--surface);
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1e293b;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-subtle);
+}
+
+.vc-mcq-option:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.vc-mcq-option.correct {
+  border-color: #22c55e;
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.vc-mcq-option.wrong {
+  border-color: #ef4444;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.vc-mcq-feedback {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  animation: slideDownFade 0.3s ease;
+}
+
+.vc-mcq-feedback.success {
+  background: #dcfce7;
+  color: #166534;
+  border-left: 4px solid var(--success);
+}
+
+.vc-mcq-feedback.error {
+  background: #ffedd5;
+  color: #9a3412;
+  border-left: 4px solid var(--tertiary);
+}
+
+@keyframes slideDownFade {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

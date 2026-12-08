@@ -1,0 +1,130 @@
+{
+  "U01": {
+    "introduced": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "STATE_FEELING"
+    ],
+    "canRecycle": []
+  },
+  "U02": {
+    "introduced": [
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_FREQUENCY_PHRASE",
+      "TIME_SEQUENCE",
+      "TIME_NOW",
+      "TIME_ADVERB",
+      "FREQUENCY_ADVERB",
+      "PLACE_BUILDING",
+      "PLACE_DIRECTION",
+      "MANNER_SPEED",
+      "MANNER_QUALITY",
+      "ROUTINE_MORNING",
+      "ROUTINE_DAILY",
+      "ROUTINE_EATING",
+      "STATE_TEMPORAL",
+      "OBJECT_ENTERTAINMENT"
+    ],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "STATE_FEELING"
+    ]
+  },
+  "U03": {
+    "introduced": [
+      "PREFERENCE_VERB",
+      "OBJECT_FOOD"
+    ],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "STATE_FEELING",
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_FREQUENCY_PHRASE",
+      "FREQUENCY_ADVERB",
+      "PLACE_BUILDING",
+      "ROUTINE_DAILY",
+      "OBJECT_ENTERTAINMENT"
+    ]
+  },
+  "U04": {
+    "introduced": [
+      "TIME_PAST",
+      "PAST_IRREGULAR"
+    ],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "STATE_FEELING",
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "FREQUENCY_ADVERB",
+      "PLACE_BUILDING",
+      "ROUTINE_DAILY"
+    ]
+  },
+  "U05": {
+    "introduced": [],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "STATE_FEELING",
+      "TIME_PAST",
+      "PLACE_BUILDING",
+      "ROUTINE_DAILY"
+    ]
+  },
+  "U06": {
+    "introduced": [],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_PAST",
+      "PLACE_BUILDING"
+    ]
+  },
+  "U07": {
+    "introduced": [
+      "PAST_IRREGULAR"
+    ],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "TIME_PAST",
+      "TIME_CLOCK",
+      "PLACE_BUILDING",
+      "OBJECT_FOOD"
+    ]
+  },
+  "U08": {
+    "introduced": [
+      "PLACE_ROOM",
+      "OBJECT_FURNITURE"
+    ],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING"
+    ]
+  },
+  "U09": {
+    "introduced": [],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "STATE_FEELING"
+    ]
+  },
+  "U10": {
+    "introduced": [],
+    "canRecycle": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY",
+      "PLACE_BUILDING",
+      "OBJECT_FOOD"
+    ]
+  }
+}

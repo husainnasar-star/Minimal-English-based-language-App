@@ -1,0 +1,52 @@
+{
+  "sourceValues": {
+    "presentationViewMs": 3000,
+    "choicePoints": 10,
+    "legacyDiscoveryChoicePoints": 5,
+    "drillPoints": 8,
+    "productionPoints": 15,
+    "personalizationPoints": 10,
+    "quickRecallPerItem": 3,
+    "lineReproductionPoints": 8,
+    "pressurePerLinePoints": 5,
+    "listeningPoints": 5,
+    "finalReviewMaxPoints": 10,
+    "finalReviewAssistedPoints": 3,
+    "pressureCueMs": 800,
+    "pressureDeadlineMs": 2000,
+    "pressureMaxRetries": 2,
+    "fuzzyThreshold": 0.85,
+    "passThresholdPct": 60,
+    "microReviewEveryNewCards": 3,
+    "xpTiers": [
+      {
+        "minPct": 90,
+        "xp": 100
+      },
+      {
+        "minPct": 75,
+        "xp": 75
+      },
+      {
+        "minPct": 60,
+        "xp": 50
+      },
+      {
+        "minPct": 0,
+        "xp": 25
+      }
+    ],
+    "bonusEligibilityPct": 40,
+    "bonusProbability": 0.33
+  },
+  "proposedCorrections": [
+    "No awards from render or content-free stage",
+    "Core and optional points separated",
+    "Assistance tagged before reveal",
+    "Pass and reward commit once",
+    "Protected grammar tokens checked before similarity",
+    "Local learner-day timezone policy",
+    "Resume exact activity and mode"
+  ],
+  "approvedForImplementation": false
+}

@@ -1,0 +1,60 @@
+/**
+ * Re-practice Cloze CSS — Phase 7.5 External Migration
+ * Covers the dialogue re-practice progressive cloze exercise.
+ */
+
+.repractice-container { max-width: 800px; margin: 0 auto; padding: 16px; }
+.repractice-header { text-align: center; margin-bottom: 20px; }
+.repractice-stage-badge {
+  display: inline-block; padding: 4px 14px; border-radius: 16px;
+  font-size: 0.85rem; font-weight: 600; margin-bottom: 8px;
+}
+.repractice-stage-1 { background: #d1fae5; color: #065f46; }
+.repractice-stage-2 { background: #fef3c7; color: #92400e; }
+.repractice-stage-3 { background: #fee2e2; color: #991b1b; }
+.repractice-turn {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 12px 16px; margin-bottom: 10px; border-radius: 10px;
+  background: #f8fafc; border: 1px solid #e2e8f0;
+  transition: all 0.3s;
+}
+.repractice-turn.correct { border-color: #86efac; background: #f0fdf4; }
+.repractice-turn.wrong { border-color: #fca5a5; background: #fef2f2; }
+.repractice-role {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  min-width: 50px; flex-shrink: 0;
+}
+.repractice-role-icon { font-size: 1.5rem; }
+.repractice-role-tag {
+  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.5px;
+  padding: 2px 6px; border-radius: 4px; text-transform: uppercase;
+}
+.tag-savol { background: #dbeafe; color: #1e40af; }
+.tag-javob { background: #fce7f3; color: #9d174d; }
+.repractice-text { flex: 1; font-size: 1rem; line-height: 1.6; }
+.repractice-gap {
+  display: inline-block; min-width: 60px; padding: 2px 8px;
+  border-bottom: 2px dashed #6366f1; margin: 0 2px;
+  text-align: center; font-weight: 600; transition: all 0.3s;
+  cursor: text;
+}
+.repractice-gap:focus { outline: none; border-color: #4f46e5; background: #eef2ff; }
+.repractice-gap.filled { border-style: solid; border-color: #818cf8; background: #eef2ff; }
+.repractice-gap.correct-gap { border-color: #22c55e; background: #dcfce7; color: #166534; }
+.repractice-gap.wrong-gap { border-color: #ef4444; background: #fef2f2; color: #991b1b; text-decoration: line-through; }
+.repractice-word-bank {
+  display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  padding: 12px; background: #f1f5f9; border-radius: 10px; margin: 16px 0;
+}
+.repractice-word-chip {
+  padding: 6px 14px; background: white; border: 1px solid #cbd5e1;
+  border-radius: 20px; font-size: 0.9rem; cursor: pointer;
+  transition: all 0.2s; user-select: none;
+}
+.repractice-word-chip:hover { background: #eef2ff; border-color: #6366f1; }
+.repractice-word-chip.used { opacity: 0.4; pointer-events: none; text-decoration: line-through; }
+.repractice-feedback {
+  text-align: center; padding: 12px; margin-top: 16px;
+  border-radius: 8px; font-weight: 600; font-size: 1rem;
+}
+.repractice-nav { display: flex; gap: 12px; justify-content: center; margin-top: 20px; }

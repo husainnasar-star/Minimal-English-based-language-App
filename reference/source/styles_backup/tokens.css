@@ -1,0 +1,216 @@
+/* ==========================================================================
+   DESIGN TOKENS — "The Academy" Design System
+   Centralized CSS custom properties for the application.
+
+   Creative North Star: Anti-gravity layering, glassmorphism, editorial feel.
+   Palette: Deep indigo + energetic violet, breathable high-chroma background.
+
+   Rules:
+   - No 1px solid borders (boundaries via background shifts + elevation)
+   - Ambient glows only (no hard drop shadows)
+   - Glassmorphism on all floating overlays
+   - Plus Jakarta Sans (headlines) + Lexend (body) + Baloo 2 (display)
+   ========================================================================== */
+
+:root {
+    /* ═══ Layout ═══ */
+    --sidebar-width: 280px;
+    --sidebar-collapsed-width: 60px;
+    --content-max-width: 1000px;
+    --card-padding: 48px;
+    --card-radius: 24px;
+
+    /* ═══ COLOR PALETTE — The Academy ═══ */
+
+    /* Core palette */
+    --primary: #4a40e0;
+    --primary-dim: #3830b0;
+    --primary-container: #9795ff;
+    --primary-fixed: #cbceff;
+    --on-primary: #ffffff;
+    --on-primary-container: #1a0e6e;
+
+    /* Tertiary (rose accent) */
+    --tertiary: #983772;
+    --tertiary-container: #fd8bca;
+    --on-tertiary-container: #610244;
+
+    /* Surfaces — Anti-gravity layering stack */
+    --background: #f4f6ff;
+    --surface: #ffffff;
+    --surface-container-low: #ecf1ff;
+    --surface-container-lowest: #ffffff;
+    --surface-container-high: #dce2f3;
+    --surface-container-highest: #d6ddee;
+    --surface-variant: #d6ddee;
+
+    /* On-surface text */
+    --on-surface: #2a2f38;
+    --on-surface-variant: #727782;
+    --outline: #727782;
+    --outline-variant: rgba(168, 173, 185, 0.15);
+
+    /* Semantic */
+    --error: #b41340;
+    --error-container: #f74b6d;
+    --on-error-container: #510017;
+    --success: #2e7d32;
+    --success-container: #e8f5e9;
+    --warning: #f59e0b;
+    --warning-container: #fef3c7;
+
+    /* Legacy workspace aliases (consumed by main.css) */
+    --bg-neutral: var(--background);
+    --bg-workspace: var(--background);
+    --card-bg: var(--surface);
+    --border-subtle: var(--surface-container-high);
+
+    /* Sidebar */
+    --sidebar-bg: var(--surface-container-low);
+    --sidebar-active: var(--surface);
+    --sidebar-active-bg: rgba(74, 64, 224, 0.08);
+
+    /* Legacy brand aliases → new primary */
+    --brand-lemon: var(--primary);
+    --brand-amber: var(--primary-container);
+    --brand-amber-hover: var(--primary-dim);
+    --brand-teal: var(--primary-container);
+    --brand-teal-hover: var(--primary);
+    --brand-blue: var(--primary);
+
+    /* Legacy primary aliases */
+    --primary-content: var(--on-primary);
+    --primary-pale: var(--surface-container-low);
+    --primary-muted: var(--primary-fixed);
+
+    /* Verb / action green */
+    --verb-green: #4CAF50;
+
+    /* Text */
+    --text-primary: var(--on-surface);
+    --text-secondary: var(--on-surface-variant);
+    --text-light: #a8adb9;
+
+    /* Fitzgerald Key: Procedural Memory Syntax    /* Part of speech mapping */
+    --fk-noun: #F57C00;   /* Orange — concrete objects */
+    --fk-verb: #4CAF50;   /* Green — actions, matches CTA */
+    --fk-adj: #1976D2;    /* Blue — descriptors, calm focus */
+
+    /* ═══ Typography — Psycholinguistic Spacing ═══ */
+    --font-primary: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Lexend', 'Plus Jakarta Sans', sans-serif;
+    --font-display: 'Baloo 2', 'Plus Jakarta Sans', sans-serif;
+    --line-height: 1.5;
+    --letter-spacing: 0.12em;    /* WCAG processing limit */
+    --word-spacing: 0.16em;      /* chunking aid */
+    --syntactic-gap: 0.258em;    /* SVO gap (golden ratio) */
+
+    /* ═══ L1 Suppression (BIA+ framework) ═══ */
+    --l1-decay-curve: cubic-bezier(0.1, 0.7, 1.0, 0.1);
+    --l1-decay-delay: 35ms;
+
+    /* ═══ Modal: 3-Tier Dark Surface Hierarchy — KEEP ═══ */
+    --modal-bg: #121212;              /* Tier 1: deepest background */
+    --modal-surface: #1e1e1e;         /* Tier 2: cards, word bank */
+    --modal-surface-raised: #2a2a2a;  /* Tier 3: elevated, disabled btns */
+    --modal-text: #E0E0E0;
+    --modal-text-muted: rgba(255, 255, 255, 0.4);
+
+    /* ═══ Glassmorphism ═══ */
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-bg-heavy: rgba(255, 255, 255, 0.92);
+    --glass-blur: blur(16px);
+    --glass-border: var(--outline-variant);
+
+    /* ═══ Shadows — Anti-gravity / Ambient Elevation ═══ */
+    --shadow-card: 0 30px 60px -12px rgba(74, 64, 224, 0.12),
+                   0 18px 36px -18px rgba(0, 0, 0, 0.1);
+    --shadow-card-hover: 0 35px 65px -10px rgba(74, 64, 224, 0.16),
+                         0 22px 40px -16px rgba(0, 0, 0, 0.12);
+    --shadow-float: 0 20px 40px -12px rgba(74, 64, 224, 0.08),
+                    0 12px 24px -12px rgba(0, 0, 0, 0.06);
+    --shadow-glow: 0 0 20px rgba(74, 64, 224, 0.15);
+    --shadow-lift: 0 8px 24px rgba(74, 64, 224, 0.12);
+    --shadow-subtle: 0 2px 8px rgba(74, 64, 224, 0.04);
+    --shadow-sm: 0 1px 3px rgba(74, 64, 224, 0.03);
+    --shadow-md: 0 4px 12px -2px rgba(74, 64, 224, 0.08),
+                 0 2px 6px -1px rgba(0, 0, 0, 0.04);
+
+    /* Focus ring (ghost border — accessibility) */
+    --shadow-focus: 0 0 0 3px rgba(74, 64, 224, 0.25);
+
+
+
+    /* Glow Effects */
+    --glow-primary: 0 0 12px rgba(74, 64, 224, 0.4);
+    --glow-success: 0 0 12px rgba(46, 125, 50, 0.35);
+    --glow-error: 0 0 12px rgba(180, 19, 64, 0.35);
+
+    /* Legacy shadow aliases (consumed by main.css / other files) */
+    --shadow-3d: 0 4px 0 0 rgba(74, 64, 224, 0.25);
+    --shadow-3d-green: 0 4px 0 0 rgba(27, 94, 32, 0.8);
+    --shadow-3d-orange: 0 4px 0 0 rgba(230, 81, 0, 0.8);
+    --shadow-3d-blue: 0 4px 0 0 rgba(13, 71, 161, 0.8);
+    --shadow-3d-amber: 0 6px 0 0 var(--primary-dim);
+    --glow-teal: var(--glow-primary);
+    --glow-green: var(--glow-success);
+    --glow-amber: var(--glow-primary);
+
+    /* ═══ Gradients ═══ */
+    --gradient-brand: linear-gradient(135deg, #4a40e0, #9795ff);
+    --gradient-brand-dark: linear-gradient(135deg, #3830b0, #4a40e0);
+    --gradient-surface: linear-gradient(180deg, var(--background), var(--surface-container-low));
+    --gradient-emerald: linear-gradient(135deg, #05be81, #10b981);
+
+    /* ═══ Instruction callouts ═══ */
+    --callout-bg: var(--surface-container-low);
+    --callout-border: var(--primary-fixed);
+    --callout-text: var(--primary-dim);
+
+    /* ═══ Typography scale ═══ */
+    --text-display: 3.5rem;
+    --text-hero: 2rem;
+    --text-hero-large: 2.5rem;
+    --text-heading: 1.5rem;
+    --text-title: 1.25rem;
+    --text-body: 1rem;
+    --text-support: 0.875rem;
+    --text-meta: 0.75rem;
+    --text-label: 0.875rem;
+
+    /* ═══ Border Radius — Friendly curves ═══ */
+    --radius-xs: 4px;
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+    --radius-2xl: 48px;
+    --radius-full: 9999px;
+
+    /* ═══ Spacing ═══ */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 64px;
+
+    /* ═══ Timing functions ═══ */
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    --transition-fast: 150ms var(--ease-smooth);
+    --transition-normal: 250ms var(--ease-smooth);
+    --transition-slow: 400ms var(--ease-smooth);
+
+    /* ═══ Legacy / Utility Colors — mapped to new palette ═══ */
+    --accent-primary: var(--success);
+    --accent-blue: var(--primary);
+    --uzbek-green: #4caf50;
+    --uzbek-blue: #2196f3;
+    --navy-dark: #011627;
+    --success-green: var(--success);
+    --error-red: var(--error);
+    --warning-yellow: var(--warning);
+}

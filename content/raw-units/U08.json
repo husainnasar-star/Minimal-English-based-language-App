@@ -1,0 +1,3581 @@
+{
+  "unit_id": "U08",
+  "unit_title": "Rooms & Locations",
+  "scalability_level": 4,
+  "grammar_focus": "there is / there are",
+  "recycling": {
+    "mandatory": {},
+    "ratio_target": {
+      "min": 0.2,
+      "max": 0.4
+    }
+  },
+  "mission": {
+    "mission_id": "U08_M01",
+    "flow_model": "sandwich",
+    "target_vocab": [
+      "There is a bed",
+      "There are chairs",
+      "a desk",
+      "a wardrobe",
+      "a mirror",
+      "my bedroom",
+      "like to draw pictures",
+      "listen to music",
+      "play computer games",
+      "play the guitar",
+      "write a diary",
+      "read a blog",
+      "Everyone is here",
+      "Everything is tidy",
+      "Someone is at the door",
+      "There is nothing to do",
+      "There isn't anyone here",
+      "I don't have anything"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "form": "affirmative",
+        "target_vocab": [
+          "There is a bed",
+          "There are chairs",
+          "a desk",
+          "a wardrobe",
+          "a mirror",
+          "my bedroom",
+          "like to draw pictures"
+        ],
+        "dialogue_id": "U08_L01_D01",
+        "pressure_id": "U08_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 2,
+        "form": "negative",
+        "target_vocab": [
+          "like to draw pictures",
+          "listen to music",
+          "play computer games",
+          "play the guitar",
+          "write a diary",
+          "read a blog",
+          "Everyone is here"
+        ],
+        "dialogue_id": "U08_L01_D01",
+        "pressure_id": "U08_L01_D01_1",
+        "mirror_mode": true
+      },
+      {
+        "stage": 3,
+        "form": "interrogative",
+        "target_vocab": [
+          "Everyone is here",
+          "Everything is tidy",
+          "Someone is at the door",
+          "There is nothing to do",
+          "There isn't anyone here",
+          "I don't have anything"
+        ],
+        "dialogue_id": "U08_L01_D01",
+        "pressure_id": "U08_L01_D01_1",
+        "mirror_mode": true
+      }
+    ],
+    "mastery_dialogue_id": "U08_L01_D01_1"
+  },
+  "contrastive_turns": [
+    {
+      "stage": 1,
+      "focus": "Singular vs Plural Existence (There is / There are)",
+      "dialogue_id": "U08_L01_D01",
+      "speaker_a": {
+        "text": "\\<blue\\>There is\\</blue\\> a big bed.",
+        "speaker": "Sara"
+      },
+      "speaker_b": {
+        "text": "\\<red\\>There are\\</red\\> chairs near the window.",
+        "speaker": "Nora"
+      },
+      "highlights": []
+    },
+    {
+      "stage": 1,
+      "focus": "Present Simple Action vs Preference + Infinitive",
+      "dialogue_id": "U08_L02_D01",
+      "speaker_a": {
+        "text": "I \\<blue\\>listen to music\\</blue\\> too.",
+        "speaker": "Adam"
+      },
+      "speaker_b": {
+        "text": "But I \\<red\\>like to listen to music\\</red\\>.",
+        "speaker": "Daniel"
+      },
+      "highlights": []
+    },
+    {
+      "stage": 1,
+      "focus": "Negative Verb + Any vs Positive Verb + No",
+      "dialogue_id": "U08_L03_D01",
+      "speaker_a": {
+        "text": "\\<blue\\>There isn't anyone\\</blue\\> here.",
+        "speaker": "Nora"
+      },
+      "speaker_b": {
+        "text": "But \\<red\\>there is nothing\\</red\\> there.",
+        "speaker": "Nora"
+      },
+      "highlights": []
+    }
+  ],
+  "dialogues": {
+    "U08_L01_D01": {
+      "id": "U08_L01_D01",
+      "title": "Bedroom Furniture & Existence",
+      "setting": "School cafeteria.",
+      "characters": [
+        "Sara",
+        "Nora"
+      ],
+      "wsww": {
+        "who": "Sara and Nora",
+        "situation": "Sara is showing Nora pictures of her new house and bedroom.",
+        "where": "School cafeteria.",
+        "when": "Afternoon."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Sara",
+          "line": "Hello, Nora. Do you like my new house?",
+          "line_uz": "Salom, Nora. Mening yangi uyim sizga yoqadimi?",
+          "mirror": "Hello, Nora. [Mening yangi uyim sizga yoqadimi?]",
+          "target": [],
+          "mastery_key": "U08_L01_D01_0",
+          "audio_id": "U08_L01_D01_L0"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Hi, Sara. Yes, I do. Is this your bedroom?",
+          "line_uz": "Salom, Sara. Ha, menga yoqadi. Bu sizning yotoqxonangizmi?",
+          "mirror": "Hi, Sara. Yes, [menga yoqadi]. [Bu sizning yotoqxonangizmi?]",
+          "target": [],
+          "mastery_key": "U08_L01_D01_1",
+          "audio_id": "U08_L01_D01_L1"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Yes, this is my bedroom. There is a big bed.",
+          "line_uz": "Ha, bu mening yotoqxonam. Katta karavot bor.",
+          "mirror": "Yes, this is my bedroom. [Katta karavot bor].",
+          "target": [],
+          "mastery_key": "U08_L01_D01_2",
+          "audio_id": "U08_L01_D01_L2"
+        },
+        {
+          "speaker": "Nora",
+          "line": "It is beautiful. Is there a wardrobe for your clothes?",
+          "line_uz": "U go'zal. Kiyimlaringiz uchun shkaf bormi?",
+          "mirror": "It is beautiful. [Kiyimlaringiz uchun shkaf bormi?]",
+          "target": [],
+          "mastery_key": "U08_L01_D01_3",
+          "audio_id": "U08_L01_D01_L3"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Yes, there is a wardrobe. And look, there is a mirror.",
+          "line_uz": "Ha, shkaf bor. Va qarang, ko'zgu bor.",
+          "mirror": "Yes, [shkaf bor]. And look, [ko'zgu bor].",
+          "target": [],
+          "mastery_key": "U08_L01_D01_4",
+          "audio_id": "U08_L01_D01_L4"
+        },
+        {
+          "speaker": "Nora",
+          "line": "I like your room. There are chairs near the window.",
+          "line_uz": "Mening xonangiz menga yoqadi. Deraza yonida stullar bor.",
+          "mirror": "I like your room. [Deraza yonida stullar bor].",
+          "target": [],
+          "mastery_key": "U08_L01_D01_5",
+          "audio_id": "U08_L01_D01_L5"
+        },
+        {
+          "speaker": "Sara",
+          "line": "I sit there and read books. There is a desk too.",
+          "line_uz": "Men u yerda o'tirib kitob o'qiyman. Yozuv stoli ham bor.",
+          "mirror": "I sit there and read books. [Yozuv stoli ham bor].",
+          "target": [],
+          "mastery_key": "U08_L01_D01_6",
+          "audio_id": "U08_L01_D01_L6"
+        },
+        {
+          "speaker": "Nora",
+          "line": "I don't have a desk in my bedroom. I study in the living room.",
+          "line_uz": "Mening yotoqxonamda yozuv stoli yo'q. Men yashash xonasida dars qilaman.",
+          "mirror": "[Mening yotoqxonamda yozuv stoli yo'q]. I study in the living room.",
+          "target": [],
+          "mastery_key": "U08_L01_D01_7",
+          "audio_id": "U08_L01_D01_L7"
+        }
+      ]
+    },
+    "U08_L02_D01": {
+      "id": "U08_L02_D01",
+      "title": "Activities in Rooms",
+      "setting": "Daniel's bedroom.",
+      "characters": [
+        "Adam",
+        "Daniel"
+      ],
+      "wsww": {
+        "who": "Adam and Daniel",
+        "situation": "Hanging out in Daniel's bedroom, talking about their hobbies.",
+        "where": "Daniel's bedroom.",
+        "when": "Saturday afternoon."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Adam",
+          "line": "Hello, Daniel. Your bedroom is very nice. There is a big desk\\!",
+          "line_uz": "Salom, Daniel. Yotoqxonangiz juda yaxshi. Katta yozuv stoli bor\\!",
+          "mirror": "Hello, Daniel. Your bedroom is very nice. [Katta yozuv stoli bor]!",
+          "target": [],
+          "mastery_key": "U08_L02_D01_0",
+          "audio_id": "U08_L02_D01_L0"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Hi, Adam. Thank you. I sit at my desk and write a diary every night.",
+          "line_uz": "Salom, Adam. Rahmat. Men har kecha yozuv stolimda o'tirib kundalik yozaman.",
+          "mirror": "Hi, Adam. Thank you. I [o'tirib] at my desk and [yozaman] a diary every night.",
+          "target": [],
+          "mastery_key": "U08_L02_D01_1",
+          "audio_id": "U08_L02_D01_L1"
+        },
+        {
+          "speaker": "Adam",
+          "line": "That is cool. I don't write a diary. I like to draw pictures in my room.",
+          "line_uz": "Bu zo'r. Men kundalik yozmayman. Men xonamda rasmlar chizishni yaxshi ko'raman.",
+          "mirror": "That is cool. I [yozmayman] a diary. I [rasmlar chizishni yaxshi ko'raman] in my room.",
+          "target": [],
+          "mastery_key": "U08_L02_D01_2",
+          "audio_id": "U08_L02_D01_L2"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "I hate drawing. But I like to listen to music.",
+          "line_uz": "Men rasm chizishni yomon ko'raman. Lekin men musiqa tinglashni yaxshi ko'raman.",
+          "mirror": "I [yomon ko'raman] drawing. But I [musiqa tinglashni yaxshi ko'raman].",
+          "target": [],
+          "mastery_key": "U08_L02_D01_3",
+          "audio_id": "U08_L02_D01_L3"
+        },
+        {
+          "speaker": "Adam",
+          "line": "I listen to music too. Does your brother play the guitar?",
+          "line_uz": "Men ham musiqa tinglayman. Akangiz gitara chaladimi?",
+          "mirror": "I listen to music too. [Akangiz gitara chaladimi?]",
+          "target": [],
+          "mastery_key": "U08_L02_D01_4",
+          "audio_id": "U08_L02_D01_L4"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "Yes, he plays the guitar in the living room. I play computer games here.",
+          "line_uz": "Ha, u yashash xonasida gitara chaladi. Men bu yerda kompyuter o'yinlarini o'ynayman.",
+          "mirror": "Yes, he [chaladi] the guitar in the living room. I [o'ynayman] computer games here.",
+          "target": [],
+          "mastery_key": "U08_L02_D01_5",
+          "audio_id": "U08_L02_D01_L5"
+        },
+        {
+          "speaker": "Adam",
+          "line": "We play computer games at my house too. But my sister always reads a blog.",
+          "line_uz": "Biz ham uyimda kompyuter o'yinlarini o'ynaymiz. Lekin singlim doim blog o'qiydi.",
+          "mirror": "We [o'ynaymiz] computer games at my house too. But my sister always [o'qiydi] a blog.",
+          "target": [],
+          "mastery_key": "U08_L02_D01_6",
+          "audio_id": "U08_L02_D01_L6"
+        },
+        {
+          "speaker": "Daniel",
+          "line": "She is smart\\! Okay, I am tired. Do you want to play a game now?",
+          "line_uz": "U aqlli\\! Yaxshi, men charchadim. Hozir o'yin o'ynashni xohlaysizmi?",
+          "mirror": "She is smart! Okay, I am tired. [Hozir o'yin o'ynashni xohlaysizmi?]",
+          "target": [],
+          "mastery_key": "U08_L02_D01_7",
+          "audio_id": "U08_L02_D01_L7"
+        }
+      ]
+    },
+    "U08_L03_D01": {
+      "id": "U08_L03_D01",
+      "title": "Indefinite Pronouns",
+      "setting": "School classroom.",
+      "characters": [
+        "Sara",
+        "Nora"
+      ],
+      "wsww": {
+        "who": "Sara and Nora",
+        "situation": "Looking for a missing item in a messy classroom after school.",
+        "where": "School classroom.",
+        "when": "Afternoon."
+      },
+      "grammar_coverage": {
+        "affirmative": [],
+        "negative": [],
+        "question": []
+      },
+      "recycling_balance": {
+        "least_used_included": [],
+        "quota_met": true,
+        "notes": ""
+      },
+      "lines": [
+        {
+          "speaker": "Sara",
+          "line": "Hello, Nora. Is everyone here?",
+          "line_uz": "Salom, Nora. Hamma shu yerdami?",
+          "mirror": "Hello, Nora. [Hamma shu yerdami?]",
+          "target": [],
+          "mastery_key": "U08_L03_D01_0",
+          "audio_id": "U08_L03_D01_L0"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Hi, Sara. No, there isn't anyone here. Adam went home.",
+          "line_uz": "Salom, Sara. Yo'q, bu yerda hech kim yo'q. Adam uyga ketdi.",
+          "mirror": "Hi, Sara. No, [bu yerda hech kim yo'q]. Adam went home.",
+          "target": [],
+          "mastery_key": "U08_L03_D01_1",
+          "audio_id": "U08_L03_D01_L1"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Oh. I don't have my book. Did someone take it?",
+          "line_uz": "Oh. Menda kitobim yo'q. Kimdir uni oldimi?",
+          "mirror": "Oh. [Menda kitobim yo'q]. [Kimdir uni oldimi?]",
+          "target": [],
+          "mastery_key": "U08_L03_D01_2",
+          "audio_id": "U08_L03_D01_L2"
+        },
+        {
+          "speaker": "Nora",
+          "line": "I don't know. I looked on the desk, but there is nothing there.",
+          "line_uz": "Men bilmayman. Men yozuv stoli ustiga qaradim, lekin u yerda hech narsa yo'q.",
+          "mirror": "I don't know. I looked on the desk, but [u yerda hech narsa yo'q].",
+          "target": [],
+          "mastery_key": "U08_L03_D01_3",
+          "audio_id": "U08_L03_D01_L3"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Look under the chairs. I don't have anything in my bag\\!",
+          "line_uz": "Stullar ostiga qarang. Mening sumkamda hech narsa yo'q\\!",
+          "mirror": "Look under the chairs. [Mening sumkamda hech narsa yo'q]!",
+          "target": [],
+          "mastery_key": "U08_L03_D01_4",
+          "audio_id": "U08_L03_D01_L4"
+        },
+        {
+          "speaker": "Nora",
+          "line": "Wait, someone is at the door. Is it Mr. Joseph?",
+          "line_uz": "Shoshmang, eshik oldida kimdir bor. U Janob Jozefmi?",
+          "mirror": "Wait, [eshik oldida kimdir bor]. [U Janob Jozefmi?]",
+          "target": [],
+          "mastery_key": "U08_L03_D01_5",
+          "audio_id": "U08_L03_D01_L5"
+        },
+        {
+          "speaker": "Sara",
+          "line": "Yes, it is. Hello, Mr. Joseph. We are looking for my book.",
+          "line_uz": "Ha, shunday. Salom, Janob Jozef. Biz mening kitobimni qidiryapmiz.",
+          "mirror": "Yes, it is. Hello, Mr. Joseph. We [qidiryapmiz] my book.",
+          "target": [],
+          "mastery_key": "U08_L03_D01_6",
+          "audio_id": "U08_L03_D01_L6"
+        },
+        {
+          "speaker": "Nora",
+          "line": "He has the book\\! Now everything is tidy, and we can go home.",
+          "line_uz": "Unda kitob bor\\! Hozir hamma narsa joyida va biz uyga ketishimiz mumkin.",
+          "mirror": "[Unda kitob bor]! Now everything is tidy, and we can go home.",
+          "target": [],
+          "mastery_key": "U08_L03_D01_7",
+          "audio_id": "U08_L03_D01_L7"
+        }
+      ]
+    }
+  },
+  "lessons": {
+    "U08_L01": {
+      "lesson_id": "U08_L01",
+      "title": "Bedroom Furniture & Existence",
+      "grammar_target": "Bedroom Furniture & Existence",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U08_L01_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U08_L01_there_is_a_bed",
+          "headword": "There is a bed",
+          "chunk": "There is a bed",
+          "en": "There is a bed",
+          "uz": "Karavot bor",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U08_L01",
+          "photo_desc": "A tidy, comfortable single bed in a room.",
+          "mirror": "Karavot bor",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L01_D01",
+            "line_index": 2,
+            "speaker": "Sara",
+            "bubble_text": "Yes, this is my bedroom. There is a big bed."
+          },
+          "trap_data": {
+            "prompt_uz": "Xonada karavot bor.",
+            "options": [
+              {
+                "text": "There is a bed in the room",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Is a bed in the room",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "It has a bed in the room",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "There are a bed in the room",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Directly targets the missing 'There' existential subject."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Karavot bor?",
+              "audio": "",
+              "uz_mirror_answer": "Karavot bor",
+              "hybrid_answer": "**There is a bed**.",
+              "en_canonical": "There is a bed.",
+              "syntax_scaffold": "Karavot bor"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Xonada karavot bor.",
+                  "options": [
+                    {
+                      "label": "There is a bed in the room",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Is a bed in the room",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "It has a bed in the room",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "There are a bed in the room",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "There is a bed.",
+              "highlight_tokens": [
+                "There is a bed"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "There is a bed",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Directly targets the missing 'There' existential subject.",
+              "mini_rule": "There is a bed"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "There is a bed.",
+                  "uz": "Karavot bor",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L01_D01",
+                  "source_line": 2,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Karavot bor",
+              "model_answer": "There is a bed",
+              "accepted_answers": [
+                "There is a bed",
+                "There is a bed.",
+                "there is a bed"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Is a bed in the room",
+                "message": "Diqqat! To'g'ri javob: 'There is a bed'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L01_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Karavot bor. Inglizcha yozing.",
+              "focus_pattern": "There is a bed",
+              "accepted_patterns": [
+                "There is a bed",
+                "there is a bed"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'There is a bed' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L01_there_are_chairs",
+          "headword": "There are chairs",
+          "chunk": "There are chairs",
+          "en": "There are chairs",
+          "uz": "Stullar bor",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U08_L01",
+          "photo_desc": "Two wooden chairs positioned next to a desk.",
+          "mirror": "Stullar bor",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L01_D01",
+            "line_index": 5,
+            "speaker": "Nora",
+            "bubble_text": "I like your room. There are chairs near the window."
+          },
+          "trap_data": {
+            "prompt_uz": "Stullar bor.",
+            "options": [
+              {
+                "text": "There are chairs",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "There is chairs",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Are chairs",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "They are chairs",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces plural agreement with the existential 'There' structure."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Stullar bor?",
+              "audio": "",
+              "uz_mirror_answer": "Stullar bor",
+              "hybrid_answer": "**There are chairs**.",
+              "en_canonical": "There are chairs.",
+              "syntax_scaffold": "Stullar bor"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Stullar bor.",
+                  "options": [
+                    {
+                      "label": "There are chairs",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "There is chairs",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Are chairs",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "They are chairs",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "There are chairs.",
+              "highlight_tokens": [
+                "There are chairs"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "There are chairs",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces plural agreement with the existential 'There' structure.",
+              "mini_rule": "There are chairs"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "There are chairs.",
+                  "uz": "Stullar bor",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L01_D01",
+                  "source_line": 5,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Stullar bor",
+              "model_answer": "There are chairs",
+              "accepted_answers": [
+                "There are chairs",
+                "There are chairs.",
+                "there are chairs"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "There is chairs",
+                "message": "Diqqat! To'g'ri javob: 'There are chairs'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L01_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Stullar bor. Inglizcha yozing.",
+              "focus_pattern": "There are chairs",
+              "accepted_patterns": [
+                "There are chairs",
+                "there are chairs"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'There are chairs' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L01_a_desk",
+          "headword": "a desk",
+          "chunk": "a desk",
+          "en": "a desk",
+          "uz": "yozuv stoli",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U08_L01",
+          "photo_desc": "A wooden desk with a lamp and some books on it.",
+          "mirror": "yozuv stoli",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L01_D01",
+            "line_index": 6,
+            "speaker": "Sara",
+            "bubble_text": "I sit there and read books. There is a desk too."
+          },
+          "trap_data": {
+            "prompt_uz": "Yozuv stoli.",
+            "options": [
+              {
+                "text": "a desk",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "the desk",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "desk",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L3"
+              },
+              {
+                "text": "a table",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces mandatory indefinite articles for singular nouns."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: yozuv stoli?",
+              "audio": "",
+              "uz_mirror_answer": "yozuv stoli",
+              "hybrid_answer": "**a desk**.",
+              "en_canonical": "a desk.",
+              "syntax_scaffold": "yozuv stoli"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Yozuv stoli.",
+                  "options": [
+                    {
+                      "label": "a desk",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "the desk",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "desk",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "a table",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "a desk.",
+              "highlight_tokens": [
+                "a desk"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "a desk",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces mandatory indefinite articles for singular nouns.",
+              "mini_rule": "a desk"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "a desk.",
+                  "uz": "yozuv stoli",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L01_D01",
+                  "source_line": 6,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: yozuv stoli",
+              "model_answer": "a desk",
+              "accepted_answers": [
+                "a desk",
+                "a desk.",
+                "a desk"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "desk",
+                "message": "Diqqat! To'g'ri javob: 'a desk'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L01_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: yozuv stoli. Inglizcha yozing.",
+              "focus_pattern": "a desk",
+              "accepted_patterns": [
+                "a desk",
+                "a desk"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'a desk' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L01_a_wardrobe",
+          "headword": "a wardrobe",
+          "chunk": "a wardrobe",
+          "en": "a wardrobe",
+          "uz": "shkaf",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U08_L01",
+          "photo_desc": "A tall wooden wardrobe with its doors slightly open showing clothes.",
+          "mirror": "shkaf",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L01_D01",
+            "line_index": 3,
+            "speaker": "Nora",
+            "bubble_text": "It is beautiful. Is there a wardrobe for your clothes?"
+          },
+          "trap_data": {
+            "prompt_uz": "Shkaf.",
+            "options": [
+              {
+                "text": "a wardrobe",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "wardrobe",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L3"
+              },
+              {
+                "text": "the wardrobe",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "a cupboard",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces mandatory indefinite articles."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: shkaf?",
+              "audio": "",
+              "uz_mirror_answer": "shkaf",
+              "hybrid_answer": "**a wardrobe**.",
+              "en_canonical": "a wardrobe.",
+              "syntax_scaffold": "shkaf"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Shkaf.",
+                  "options": [
+                    {
+                      "label": "a wardrobe",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "wardrobe",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "the wardrobe",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "a cupboard",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "a wardrobe.",
+              "highlight_tokens": [
+                "a wardrobe"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "a wardrobe",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces mandatory indefinite articles.",
+              "mini_rule": "a wardrobe"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "a wardrobe.",
+                  "uz": "shkaf",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L01_D01",
+                  "source_line": 3,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: shkaf",
+              "model_answer": "a wardrobe",
+              "accepted_answers": [
+                "a wardrobe",
+                "a wardrobe.",
+                "a wardrobe"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "wardrobe",
+                "message": "Diqqat! To'g'ri javob: 'a wardrobe'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L01_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: shkaf. Inglizcha yozing.",
+              "focus_pattern": "a wardrobe",
+              "accepted_patterns": [
+                "a wardrobe",
+                "a wardrobe"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'a wardrobe' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L01_a_mirror",
+          "headword": "a mirror",
+          "chunk": "a mirror",
+          "en": "a mirror",
+          "uz": "ko'zgu",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U08_L01",
+          "photo_desc": "A large mirror hanging on a bedroom wall.",
+          "mirror": "ko'zgu",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L01_D01",
+            "line_index": 4,
+            "speaker": "Sara",
+            "bubble_text": "Yes, there is a wardrobe. And look, there is a mirror."
+          },
+          "trap_data": {
+            "prompt_uz": "Ko'zgu.",
+            "options": [
+              {
+                "text": "a mirror",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "mirror",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L3"
+              },
+              {
+                "text": "the mirror",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "a glass",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces mandatory indefinite articles."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: ko'zgu?",
+              "audio": "",
+              "uz_mirror_answer": "ko'zgu",
+              "hybrid_answer": "**a mirror**.",
+              "en_canonical": "a mirror.",
+              "syntax_scaffold": "ko'zgu"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Ko'zgu.",
+                  "options": [
+                    {
+                      "label": "a mirror",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "mirror",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "the mirror",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "a glass",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "a mirror.",
+              "highlight_tokens": [
+                "a mirror"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "a mirror",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces mandatory indefinite articles.",
+              "mini_rule": "a mirror"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "a mirror.",
+                  "uz": "ko'zgu",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L01_D01",
+                  "source_line": 4,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: ko'zgu",
+              "model_answer": "a mirror",
+              "accepted_answers": [
+                "a mirror",
+                "a mirror.",
+                "a mirror"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "mirror",
+                "message": "Diqqat! To'g'ri javob: 'a mirror'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L01_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: ko'zgu. Inglizcha yozing.",
+              "focus_pattern": "a mirror",
+              "accepted_patterns": [
+                "a mirror",
+                "a mirror"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'a mirror' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L01_my_bedroom",
+          "headword": "my bedroom",
+          "chunk": "my bedroom",
+          "en": "my bedroom",
+          "uz": "mening yotoqxonam",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U08_L01",
+          "photo_desc": "A wide shot showing a fully furnished, cozy bedroom.",
+          "mirror": "mening yotoqxonam",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L01_D01",
+            "line_index": 2,
+            "speaker": "Sara",
+            "bubble_text": "Yes, this is my bedroom. There is a big bed."
+          },
+          "trap_data": {
+            "prompt_uz": "Bu mening yotoqxonam.",
+            "options": [
+              {
+                "text": "This is my bedroom",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "This my bedroom",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L1"
+              },
+              {
+                "text": "This is bedroom my",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "That is my bedroom",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Combines possessive determiners with the mandatory copula check."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: mening yotoqxonam?",
+              "audio": "",
+              "uz_mirror_answer": "mening yotoqxonam",
+              "hybrid_answer": "**my bedroom**.",
+              "en_canonical": "my bedroom.",
+              "syntax_scaffold": "mening yotoqxonam"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Bu mening yotoqxonam.",
+                  "options": [
+                    {
+                      "label": "This is my bedroom",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "This my bedroom",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "This is bedroom my",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "That is my bedroom",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "my bedroom.",
+              "highlight_tokens": [
+                "my bedroom"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "my bedroom",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Combines possessive determiners with the mandatory copula check.",
+              "mini_rule": "my bedroom"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "my bedroom.",
+                  "uz": "mening yotoqxonam",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L01_D01",
+                  "source_line": 2,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: mening yotoqxonam",
+              "model_answer": "my bedroom",
+              "accepted_answers": [
+                "my bedroom",
+                "my bedroom.",
+                "my bedroom"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "This my bedroom",
+                "message": "Diqqat! To'g'ri javob: 'my bedroom'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L01_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: mening yotoqxonam. Inglizcha yozing.",
+              "focus_pattern": "my bedroom",
+              "accepted_patterns": [
+                "my bedroom",
+                "my bedroom"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'my bedroom' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    },
+    "U08_L02": {
+      "lesson_id": "U08_L02",
+      "title": "Activities in Rooms",
+      "grammar_target": "Activities in Rooms",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U08_L02_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U08_L02_like_to_draw_pictures",
+          "headword": "like to draw pictures",
+          "chunk": "like to draw pictures",
+          "en": "like to draw pictures",
+          "uz": "rasmlar chizishni yaxshi ko'raman",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U08_L02",
+          "photo_desc": "A person sitting at a desk in their bedroom, happily sketching in a notebook.",
+          "mirror": "rasmlar chizishni yaxshi ko'raman",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L02_D01",
+            "line_index": 2,
+            "speaker": "Adam",
+            "bubble_text": "That is cool. I don't write a diary. I like to draw pictures in my room."
+          },
+          "trap_data": {
+            "prompt_uz": "Men rasmlar chizishni yaxshi ko'raman.",
+            "options": [
+              {
+                "text": "I like to draw pictures",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I like draw pictures",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "I draw pictures like",
+                "correct": false,
+                "is_trap": false,
+                "trap_pattern": "L2"
+              },
+              {
+                "text": "I am like to draw pictures",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets the missing infinitive \"to\", which is the core scalable grammar pattern for this lesson."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: rasmlar chizishni yaxshi ko'raman?",
+              "audio": "",
+              "uz_mirror_answer": "rasmlar chizishni yaxshi ko'raman",
+              "hybrid_answer": "**like to draw pictures**.",
+              "en_canonical": "like to draw pictures.",
+              "syntax_scaffold": "rasmlar chizishni yaxshi ko'raman"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men rasmlar chizishni yaxshi ko'raman.",
+                  "options": [
+                    {
+                      "label": "I like to draw pictures",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I like draw pictures",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I draw pictures like",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am like to draw pictures",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "like to draw pictures.",
+              "highlight_tokens": [
+                "like to draw pictures"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "like to draw pictures",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets the missing infinitive \"to\", which is the core scalable grammar pattern for this lesson.",
+              "mini_rule": "like to draw pictures"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "like to draw pictures.",
+                  "uz": "rasmlar chizishni yaxshi ko'raman",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L02_D01",
+                  "source_line": 2,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: rasmlar chizishni yaxshi ko'raman",
+              "model_answer": "like to draw pictures",
+              "accepted_answers": [
+                "like to draw pictures",
+                "like to draw pictures.",
+                "like to draw pictures"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I like draw pictures",
+                "message": "Diqqat! To'g'ri javob: 'like to draw pictures'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L02_D01",
+                "line_index": 2
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: rasmlar chizishni yaxshi ko'raman. Inglizcha yozing.",
+              "focus_pattern": "like to draw pictures",
+              "accepted_patterns": [
+                "like to draw pictures",
+                "like to draw pictures"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'like to draw pictures' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L02_listen_to_music",
+          "headword": "listen to music",
+          "chunk": "listen to music",
+          "en": "listen to music",
+          "uz": "musiqa tinglash",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U08_L02",
+          "photo_desc": "A teenager wearing headphones, relaxing on a bed.",
+          "mirror": "musiqa tinglash",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L02_D01",
+            "line_index": 3,
+            "speaker": "Daniel",
+            "bubble_text": "I hate drawing. But I like to listen to music."
+          },
+          "trap_data": {
+            "prompt_uz": "U musiqa tinglaydi.",
+            "options": [
+              {
+                "text": "She listens to music",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "She listens music",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "She listen to music",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "She is listen to music",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces the strict verb + preposition collocation \"listen to\"."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: musiqa tinglash?",
+              "audio": "",
+              "uz_mirror_answer": "musiqa tinglash",
+              "hybrid_answer": "**listen to music**.",
+              "en_canonical": "listen to music.",
+              "syntax_scaffold": "musiqa tinglash"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U musiqa tinglaydi.",
+                  "options": [
+                    {
+                      "label": "She listens to music",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "She listens music",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "She listen to music",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "She is listen to music",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "listen to music.",
+              "highlight_tokens": [
+                "listen to music"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "listen to music",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces the strict verb + preposition collocation \"listen to\".",
+              "mini_rule": "listen to music"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "listen to music.",
+                  "uz": "musiqa tinglash",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L02_D01",
+                  "source_line": 3,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: musiqa tinglash",
+              "model_answer": "listen to music",
+              "accepted_answers": [
+                "listen to music",
+                "listen to music.",
+                "listen to music"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "She listens music",
+                "message": "Diqqat! To'g'ri javob: 'listen to music'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L02_D01",
+                "line_index": 3
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: musiqa tinglash. Inglizcha yozing.",
+              "focus_pattern": "listen to music",
+              "accepted_patterns": [
+                "listen to music",
+                "listen to music"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'listen to music' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L02_play_computer_games",
+          "headword": "play computer games",
+          "chunk": "play computer games",
+          "en": "play computer games",
+          "uz": "kompyuter o'yinlarini o'ynash",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U08_L02",
+          "photo_desc": "Two friends sitting in a living room, holding controllers and looking at a screen.",
+          "mirror": "kompyuter o'yinlarini o'ynash",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L02_D01",
+            "line_index": 5,
+            "speaker": "Daniel",
+            "bubble_text": "Yes, he plays the guitar in the living room. I play computer games here."
+          },
+          "trap_data": {
+            "prompt_uz": "Biz kompyuter o'yinlarini o'ynaymiz.",
+            "options": [
+              {
+                "text": "We play computer games",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "We play in computer games",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "We computer games play",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "We plays computer games",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces pure SVO object placement without unnecessary prepositions."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: kompyuter o'yinlarini o'ynash?",
+              "audio": "",
+              "uz_mirror_answer": "kompyuter o'yinlarini o'ynash",
+              "hybrid_answer": "**play computer games**.",
+              "en_canonical": "play computer games.",
+              "syntax_scaffold": "kompyuter o'yinlarini o'ynash"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Biz kompyuter o'yinlarini o'ynaymiz.",
+                  "options": [
+                    {
+                      "label": "We play computer games",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "We play in computer games",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "We computer games play",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "We plays computer games",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "play computer games.",
+              "highlight_tokens": [
+                "play computer games"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "play computer games",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces pure SVO object placement without unnecessary prepositions.",
+              "mini_rule": "play computer games"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "play computer games.",
+                  "uz": "kompyuter o'yinlarini o'ynash",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L02_D01",
+                  "source_line": 5,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: kompyuter o'yinlarini o'ynash",
+              "model_answer": "play computer games",
+              "accepted_answers": [
+                "play computer games",
+                "play computer games.",
+                "play computer games"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "We play in computer games",
+                "message": "Diqqat! To'g'ri javob: 'play computer games'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L02_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: kompyuter o'yinlarini o'ynash. Inglizcha yozing.",
+              "focus_pattern": "play computer games",
+              "accepted_patterns": [
+                "play computer games",
+                "play computer games"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'play computer games' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L02_play_the_guitar",
+          "headword": "play the guitar",
+          "chunk": "play the guitar",
+          "en": "play the guitar",
+          "uz": "gitara chalish",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U08_L02",
+          "photo_desc": "A person sitting on a sofa, strumming an acoustic guitar.",
+          "mirror": "gitara chalish",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L02_D01",
+            "line_index": 4,
+            "speaker": "Adam",
+            "bubble_text": "I listen to music too. Does your brother play the guitar?"
+          },
+          "trap_data": {
+            "prompt_uz": "Men gitara chalaman.",
+            "options": [
+              {
+                "text": "I play the guitar",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I play guitar",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L3"
+              },
+              {
+                "text": "I the guitar play",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I am play the guitar",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets Pattern L3, explicitly enforcing the English rule for articles with musical instruments."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: gitara chalish?",
+              "audio": "",
+              "uz_mirror_answer": "gitara chalish",
+              "hybrid_answer": "**play the guitar**.",
+              "en_canonical": "play the guitar.",
+              "syntax_scaffold": "gitara chalish"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men gitara chalaman.",
+                  "options": [
+                    {
+                      "label": "I play the guitar",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I play guitar",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I the guitar play",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am play the guitar",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "play the guitar.",
+              "highlight_tokens": [
+                "play the guitar"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "play the guitar",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets Pattern L3, explicitly enforcing the English rule for articles with musical instruments.",
+              "mini_rule": "play the guitar"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "play the guitar.",
+                  "uz": "gitara chalish",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L02_D01",
+                  "source_line": 4,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: gitara chalish",
+              "model_answer": "play the guitar",
+              "accepted_answers": [
+                "play the guitar",
+                "play the guitar.",
+                "play the guitar"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I play guitar",
+                "message": "Diqqat! To'g'ri javob: 'play the guitar'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L02_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: gitara chalish. Inglizcha yozing.",
+              "focus_pattern": "play the guitar",
+              "accepted_patterns": [
+                "play the guitar",
+                "play the guitar"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'play the guitar' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L02_write_a_diary",
+          "headword": "write a diary",
+          "chunk": "write a diary",
+          "en": "write a diary",
+          "uz": "kundalik yozish",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U08_L02",
+          "photo_desc": "A close-up of a hand writing in a small notebook with a pen at night.",
+          "mirror": "kundalik yozish",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L02_D01",
+            "line_index": 1,
+            "speaker": "Daniel",
+            "bubble_text": "Hi, Adam. Thank you. I sit at my desk and write a diary every night."
+          },
+          "trap_data": {
+            "prompt_uz": "U kundalik yozadi.",
+            "options": [
+              {
+                "text": "He writes a diary",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "He writes diary",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L3"
+              },
+              {
+                "text": "He write a diary",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "He writing a diary",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Enforces the indefinite article requirement for singular countable nouns."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: kundalik yozish?",
+              "audio": "",
+              "uz_mirror_answer": "kundalik yozish",
+              "hybrid_answer": "**write a diary**.",
+              "en_canonical": "write a diary.",
+              "syntax_scaffold": "kundalik yozish"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "U kundalik yozadi.",
+                  "options": [
+                    {
+                      "label": "He writes a diary",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "He writes diary",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "He write a diary",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "He writing a diary",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "write a diary.",
+              "highlight_tokens": [
+                "write a diary"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "write a diary",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Enforces the indefinite article requirement for singular countable nouns.",
+              "mini_rule": "write a diary"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "write a diary.",
+                  "uz": "kundalik yozish",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L02_D01",
+                  "source_line": 1,
+                  "speaker": "Daniel"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: kundalik yozish",
+              "model_answer": "write a diary",
+              "accepted_answers": [
+                "write a diary",
+                "write a diary.",
+                "write a diary"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "He writes diary",
+                "message": "Diqqat! To'g'ri javob: 'write a diary'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L02_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: kundalik yozish. Inglizcha yozing.",
+              "focus_pattern": "write a diary",
+              "accepted_patterns": [
+                "write a diary",
+                "write a diary"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'write a diary' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L02_read_a_blog",
+          "headword": "read a blog",
+          "chunk": "read a blog",
+          "en": "read a blog",
+          "uz": "blog o'qish",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U08_L02",
+          "photo_desc": "A person looking at a tablet screen, scrolling through an article.",
+          "mirror": "blog o'qish",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L02_D01",
+            "line_index": 6,
+            "speaker": "Adam",
+            "bubble_text": "We play computer games at my house too. But my sister always reads a blog."
+          },
+          "trap_data": {
+            "prompt_uz": "Men sayohat haqida blog o'qiyman.",
+            "options": [
+              {
+                "text": "I read a blog about travel",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I read blog about travel",
+                "correct": false,
+                "is_trap": true,
+                "trap_pattern": "L3"
+              },
+              {
+                "text": "I a blog read about travel",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I am read a blog about travel",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Continuous reinforcement of Pattern L3 (missing articles)."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: blog o'qish?",
+              "audio": "",
+              "uz_mirror_answer": "blog o'qish",
+              "hybrid_answer": "**read a blog**.",
+              "en_canonical": "read a blog.",
+              "syntax_scaffold": "blog o'qish"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Men sayohat haqida blog o'qiyman.",
+                  "options": [
+                    {
+                      "label": "I read a blog about travel",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I read blog about travel",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I a blog read about travel",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I am read a blog about travel",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "read a blog.",
+              "highlight_tokens": [
+                "read a blog"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "read a blog",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Continuous reinforcement of Pattern L3 (missing articles).",
+              "mini_rule": "read a blog"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "read a blog.",
+                  "uz": "blog o'qish",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L02_D01",
+                  "source_line": 6,
+                  "speaker": "Adam"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: blog o'qish",
+              "model_answer": "read a blog",
+              "accepted_answers": [
+                "read a blog",
+                "read a blog.",
+                "read a blog"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I read blog about travel",
+                "message": "Diqqat! To'g'ri javob: 'read a blog'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L02_D01",
+                "line_index": 6
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: blog o'qish. Inglizcha yozing.",
+              "focus_pattern": "read a blog",
+              "accepted_patterns": [
+                "read a blog",
+                "read a blog"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'read a blog' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    },
+    "U08_L03": {
+      "lesson_id": "U08_L03",
+      "title": "Indefinite Pronouns",
+      "grammar_target": "Indefinite Pronouns",
+      "scalability_pattern": "A1",
+      "source_dialogues": [
+        "U08_L03_D01"
+      ],
+      "flow_model": "sandwich",
+      "grammar_coverage": {
+        "affirmative": {
+          "required": 0,
+          "examples": []
+        },
+        "negative": {
+          "required": 0,
+          "examples": []
+        },
+        "question": {
+          "required": 0,
+          "examples": []
+        }
+      },
+      "recycling_stats": {
+        "total_content_words": 0,
+        "recycled_words": 0,
+        "new_words": 0,
+        "ratio": 0,
+        "status": "N/A"
+      },
+      "items": [
+        {
+          "id": "V_U08_L03_everyone_is_here",
+          "headword": "Everyone is here",
+          "chunk": "Everyone is here",
+          "en": "Everyone is here",
+          "uz": "Hamma shu yerda",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 1,
+          "introduced_in": "U08_L03",
+          "photo_desc": "A group of friends gathered together in a room, all smiling.",
+          "mirror": "Hamma shu yerda",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L03_D01",
+            "line_index": 0,
+            "speaker": "Sara",
+            "bubble_text": "Hello, Nora. Is everyone here?"
+          },
+          "trap_data": {
+            "prompt_uz": "Hamma shu yerda.",
+            "options": [
+              {
+                "text": "Everyone is here",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Everyone are here",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "All people is here",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Everyone here",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Targets the singular verb agreement required for indefinite pronouns in English."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Hamma shu yerda?",
+              "audio": "",
+              "uz_mirror_answer": "Hamma shu yerda",
+              "hybrid_answer": "**Everyone is here**.",
+              "en_canonical": "Everyone is here.",
+              "syntax_scaffold": "Hamma shu yerda"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Hamma shu yerda.",
+                  "options": [
+                    {
+                      "label": "Everyone is here",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Everyone are here",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "All people is here",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Everyone here",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Everyone is here.",
+              "highlight_tokens": [
+                "Everyone is here"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Everyone is here",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Targets the singular verb agreement required for indefinite pronouns in English.",
+              "mini_rule": "Everyone is here"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Everyone is here.",
+                  "uz": "Hamma shu yerda",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L03_D01",
+                  "source_line": 0,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Hamma shu yerda",
+              "model_answer": "Everyone is here",
+              "accepted_answers": [
+                "Everyone is here",
+                "Everyone is here.",
+                "everyone is here"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Everyone are here",
+                "message": "Diqqat! To'g'ri javob: 'Everyone is here'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L03_D01",
+                "line_index": 0
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Hamma shu yerda. Inglizcha yozing.",
+              "focus_pattern": "Everyone is here",
+              "accepted_patterns": [
+                "Everyone is here",
+                "everyone is here"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Everyone is here' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L03_everything_is_tidy",
+          "headword": "Everything is tidy",
+          "chunk": "Everything is tidy",
+          "en": "Everything is tidy",
+          "uz": "Hamma narsa joyida",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 2,
+          "introduced_in": "U08_L03",
+          "photo_desc": "A perfectly organized desk and clean bedroom.",
+          "mirror": "Hamma narsa joyida",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L03_D01",
+            "line_index": 7,
+            "speaker": "Nora",
+            "bubble_text": "He has the book\\! Now everything is tidy, and we can go home."
+          },
+          "trap_data": {
+            "prompt_uz": "Hamma narsa toza.",
+            "options": [
+              {
+                "text": "Everything is tidy",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Everything are tidy",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "All things is tidy",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Everything tidy",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Reinforces singular verb agreement with non-human indefinite pronouns."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Hamma narsa joyida?",
+              "audio": "",
+              "uz_mirror_answer": "Hamma narsa joyida",
+              "hybrid_answer": "**Everything is tidy**.",
+              "en_canonical": "Everything is tidy.",
+              "syntax_scaffold": "Hamma narsa joyida"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Hamma narsa toza.",
+                  "options": [
+                    {
+                      "label": "Everything is tidy",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Everything are tidy",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "All things is tidy",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Everything tidy",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Everything is tidy.",
+              "highlight_tokens": [
+                "Everything is tidy"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Everything is tidy",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Reinforces singular verb agreement with non-human indefinite pronouns.",
+              "mini_rule": "Everything is tidy"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Everything is tidy.",
+                  "uz": "Hamma narsa joyida",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L03_D01",
+                  "source_line": 7,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Hamma narsa joyida",
+              "model_answer": "Everything is tidy",
+              "accepted_answers": [
+                "Everything is tidy",
+                "Everything is tidy.",
+                "everything is tidy"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Everything are tidy",
+                "message": "Diqqat! To'g'ri javob: 'Everything is tidy'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L03_D01",
+                "line_index": 7
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Hamma narsa joyida. Inglizcha yozing.",
+              "focus_pattern": "Everything is tidy",
+              "accepted_patterns": [
+                "Everything is tidy",
+                "everything is tidy"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Everything is tidy' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L03_someone_is_at_the_door",
+          "headword": "Someone is at the door",
+          "chunk": "Someone is at the door",
+          "en": "Someone is at the door",
+          "uz": "Eshik oldida kimdir bor",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 3,
+          "introduced_in": "U08_L03",
+          "photo_desc": "A silhouette or figure of a person waiting outside a closed front door.",
+          "mirror": "Eshik oldida kimdir bor",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L03_D01",
+            "line_index": 5,
+            "speaker": "Nora",
+            "bubble_text": "Wait, someone is at the door. Is it Mr. Joseph?"
+          },
+          "trap_data": {
+            "prompt_uz": "Eshik oldida kimdir bor.",
+            "options": [
+              {
+                "text": "Someone is at the door",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "Anyone is at the door",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "Is someone at the door",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Someone are at the door",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests the correct usage of affirmative \"some-\" prefixes over \"any-\" prefixes."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Eshik oldida kimdir bor?",
+              "audio": "",
+              "uz_mirror_answer": "Eshik oldida kimdir bor",
+              "hybrid_answer": "**Someone is at the door**.",
+              "en_canonical": "Someone is at the door.",
+              "syntax_scaffold": "Eshik oldida kimdir bor"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Eshik oldida kimdir bor.",
+                  "options": [
+                    {
+                      "label": "Someone is at the door",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "Anyone is at the door",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "Is someone at the door",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Someone are at the door",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "Someone is at the door.",
+              "highlight_tokens": [
+                "Someone is at the door"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "Someone is at the door",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests the correct usage of affirmative \"some-\" prefixes over \"any-\" prefixes.",
+              "mini_rule": "Someone is at the door"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "Someone is at the door.",
+                  "uz": "Eshik oldida kimdir bor",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L03_D01",
+                  "source_line": 5,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Eshik oldida kimdir bor",
+              "model_answer": "Someone is at the door",
+              "accepted_answers": [
+                "Someone is at the door",
+                "Someone is at the door.",
+                "someone is at the door"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "Anyone is at the door",
+                "message": "Diqqat! To'g'ri javob: 'Someone is at the door'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L03_D01",
+                "line_index": 5
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Eshik oldida kimdir bor. Inglizcha yozing.",
+              "focus_pattern": "Someone is at the door",
+              "accepted_patterns": [
+                "Someone is at the door",
+                "someone is at the door"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'Someone is at the door' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L03_there_is_nothing_to_do",
+          "headword": "There is nothing to do",
+          "chunk": "There is nothing to do",
+          "en": "There is nothing to do",
+          "uz": "Qiladigan ish yo'q",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 4,
+          "introduced_in": "U08_L03",
+          "photo_desc": "A person sitting on a sofa looking extremely bored and staring at the ceiling.",
+          "mirror": "Qiladigan ish yo'q",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L03_D01",
+            "line_index": 1,
+            "speaker": "Nora",
+            "bubble_text": "Hi, Sara. No, there isn't anyone here. Adam went home."
+          },
+          "trap_data": {
+            "prompt_uz": "Qiladigan ish yo'q.",
+            "options": [
+              {
+                "text": "There is nothing to do",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "There isn't nothing to do",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "There isn't anything to do",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "There is anything to do",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Core diagnostic check for the L1 Double Negative trap."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Qiladigan ish yo'q?",
+              "audio": "",
+              "uz_mirror_answer": "Qiladigan ish yo'q",
+              "hybrid_answer": "**There is nothing to do**.",
+              "en_canonical": "There is nothing to do.",
+              "syntax_scaffold": "Qiladigan ish yo'q"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Qiladigan ish yo'q.",
+                  "options": [
+                    {
+                      "label": "There is nothing to do",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "There isn't nothing to do",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "There isn't anything to do",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "There is anything to do",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "There is nothing to do.",
+              "highlight_tokens": [
+                "There is nothing to do"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "There is nothing to do",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Core diagnostic check for the L1 Double Negative trap.",
+              "mini_rule": "There is nothing to do"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "There is nothing to do.",
+                  "uz": "Qiladigan ish yo'q",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L03_D01",
+                  "source_line": 1,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Qiladigan ish yo'q",
+              "model_answer": "There is nothing to do",
+              "accepted_answers": [
+                "There is nothing to do",
+                "There is nothing to do.",
+                "there is nothing to do"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "There isn't nothing to do",
+                "message": "Diqqat! To'g'ri javob: 'There is nothing to do'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L03_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Qiladigan ish yo'q. Inglizcha yozing.",
+              "focus_pattern": "There is nothing to do",
+              "accepted_patterns": [
+                "There is nothing to do",
+                "there is nothing to do"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'There is nothing to do' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L03_there_isn_t_anyone_here",
+          "headword": "There isn't anyone here",
+          "chunk": "There isn't anyone here",
+          "en": "There isn't anyone here",
+          "uz": "Bu yerda hech kim yo'q",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 5,
+          "introduced_in": "U08_L03",
+          "photo_desc": "An completely empty, quiet classroom or living room.",
+          "mirror": "Bu yerda hech kim yo'q",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L03_D01",
+            "line_index": 1,
+            "speaker": "Nora",
+            "bubble_text": "Hi, Sara. No, there isn't anyone here. Adam went home."
+          },
+          "trap_data": {
+            "prompt_uz": "Bu yerda hech kim yo'q.",
+            "options": [
+              {
+                "text": "There isn't anyone here",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "There isn't no one here",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "There is anyone here",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "Anyone isn't here",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Tests the correct \"negative verb + any\" combination to prevent double negatives."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Bu yerda hech kim yo'q?",
+              "audio": "",
+              "uz_mirror_answer": "Bu yerda hech kim yo'q",
+              "hybrid_answer": "**There isn't anyone here**.",
+              "en_canonical": "There isn't anyone here.",
+              "syntax_scaffold": "Bu yerda hech kim yo'q"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Bu yerda hech kim yo'q.",
+                  "options": [
+                    {
+                      "label": "There isn't anyone here",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "There isn't no one here",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "There is anyone here",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "Anyone isn't here",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "There isn't anyone here.",
+              "highlight_tokens": [
+                "There isn't anyone here"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "There isn't anyone here",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Tests the correct \"negative verb + any\" combination to prevent double negatives.",
+              "mini_rule": "There isn't anyone here"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "There isn't anyone here.",
+                  "uz": "Bu yerda hech kim yo'q",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L03_D01",
+                  "source_line": 1,
+                  "speaker": "Nora"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Bu yerda hech kim yo'q",
+              "model_answer": "There isn't anyone here",
+              "accepted_answers": [
+                "There isn't anyone here",
+                "There isn't anyone here.",
+                "there isn't anyone here"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "There isn't no one here",
+                "message": "Diqqat! To'g'ri javob: 'There isn't anyone here'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L03_D01",
+                "line_index": 1
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Bu yerda hech kim yo'q. Inglizcha yozing.",
+              "focus_pattern": "There isn't anyone here",
+              "accepted_patterns": [
+                "There isn't anyone here",
+                "there isn't anyone here"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'There isn't anyone here' iborasidan foydalaning."
+            }
+          ]
+        },
+        {
+          "id": "V_U08_L03_i_don_t_have_anything",
+          "headword": "I don't have anything",
+          "chunk": "I don't have anything",
+          "en": "I don't have anything",
+          "uz": "Menda hech narsa yo'q",
+          "pos": "phrase",
+          "type": "core",
+          "category": "grammar",
+          "priority": 6,
+          "introduced_in": "U08_L03",
+          "photo_desc": "A person holding out their completely empty hands, shaking their head.",
+          "mirror": "Menda hech narsa yo'q",
+          "dialogue_ref": {
+            "dialogue_id": "U08_L03_D01",
+            "line_index": 4,
+            "speaker": "Sara",
+            "bubble_text": "Look under the chairs. I don't have anything in my bag\\!"
+          },
+          "trap_data": {
+            "prompt_uz": "Menda hech narsa yo'q.",
+            "options": [
+              {
+                "text": "I don't have anything",
+                "correct": true,
+                "is_trap": false
+              },
+              {
+                "text": "I don't have nothing",
+                "correct": false,
+                "is_trap": true
+              },
+              {
+                "text": "I have anything",
+                "correct": false,
+                "is_trap": false
+              },
+              {
+                "text": "I not have anything",
+                "correct": false,
+                "is_trap": false
+              }
+            ],
+            "trap_reason": "Final double-negative check combined with the foundational \"don't have\" possession structure."
+          },
+          "slides": [
+            {
+              "phase": "presentation",
+              "uz_context": "Ingliz tilida qanday aytamiz: Menda hech narsa yo'q?",
+              "audio": "",
+              "uz_mirror_answer": "Menda hech narsa yo'q",
+              "hybrid_answer": "**I don't have anything**.",
+              "en_canonical": "I don't have anything.",
+              "syntax_scaffold": "Menda hech narsa yo'q"
+            },
+            {
+              "phase": "practice",
+              "type": "concept_check",
+              "instruction": "To'g'ri javobni tanlang:",
+              "exercise": {
+                "type": "mcq",
+                "data": {
+                  "sentence": "Menda hech narsa yo'q.",
+                  "options": [
+                    {
+                      "label": "I don't have anything",
+                      "value": "1",
+                      "correct": true
+                    },
+                    {
+                      "label": "I don't have nothing",
+                      "value": "2",
+                      "correct": false
+                    },
+                    {
+                      "label": "I have anything",
+                      "value": "3",
+                      "correct": false
+                    },
+                    {
+                      "label": "I not have anything",
+                      "value": "4",
+                      "correct": false
+                    }
+                  ],
+                  "success_msg": "To'g'ri!",
+                  "fail_msg": "Noto'g'ri."
+                }
+              }
+            },
+            {
+              "phase": "practice",
+              "type": "discovery",
+              "instruction": "Grammatik qoidaga e'tibor bering:",
+              "sentence": "I don't have anything.",
+              "highlight_tokens": [
+                "I don't have anything"
+              ],
+              "options": [
+                {
+                  "label": "Ha, to'g'ri",
+                  "value": "1",
+                  "correct": true
+                },
+                {
+                  "label": "Yo'q, noto'g'ri",
+                  "value": "2",
+                  "correct": false
+                }
+              ],
+              "success_msg": "To'g'ri!",
+              "fail_msg": "Noto'g'ri.",
+              "grammar_token": "I don't have anything",
+              "form_focus": "chunk_pattern",
+              "why_prompt": "Bu iborani qachon ishlatamiz?",
+              "explanation_uz": "Final double-negative check combined with the foundational \"don't have\" possession structure.",
+              "mini_rule": "I don't have anything"
+            },
+            {
+              "phase": "practice",
+              "type": "drill_list",
+              "en_examples": [
+                {
+                  "en": "I don't have anything.",
+                  "uz": "Menda hech narsa yo'q",
+                  "is_anchor": true,
+                  "source_dialogue": "U08_L03_D01",
+                  "source_line": 4,
+                  "speaker": "Sara"
+                }
+              ]
+            },
+            {
+              "phase": "production",
+              "uz_prompt": "Ingliz tilida ayting: Menda hech narsa yo'q",
+              "model_answer": "I don't have anything",
+              "accepted_answers": [
+                "I don't have anything",
+                "I don't have anything.",
+                "i don't have anything"
+              ],
+              "hints": [],
+              "trap": {
+                "trigger": "I don't have nothing",
+                "message": "Diqqat! To'g'ri javob: 'I don't have anything'."
+              },
+              "on_success": {
+                "unlock_bubble": true,
+                "dialogue_id": "U08_L03_D01",
+                "line_index": 4
+              }
+            },
+            {
+              "phase": "production",
+              "type": "personalization",
+              "uz_prompt": "O'zingiz haqingizda gapiring: Menda hech narsa yo'q. Inglizcha yozing.",
+              "focus_pattern": "I don't have anything",
+              "accepted_patterns": [
+                "I don't have anything",
+                "i don't have anything"
+              ],
+              "on_success": {
+                "unlock_next": true,
+                "message": "Ajoyib!"
+              },
+              "fail_msg": "'I don't have anything' iborasidan foydalaning."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

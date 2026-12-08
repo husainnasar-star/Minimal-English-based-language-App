@@ -1,0 +1,173 @@
+{
+  "outputs": [
+    {
+      "file": "i18n/locales/uz.js",
+      "name": "UZ",
+      "out": "locales/uz.json",
+      "entries": 978
+    },
+    {
+      "file": "i18n/locales/en.js",
+      "name": "EN",
+      "out": "locales/en.json",
+      "entries": 973
+    },
+    {
+      "file": "i18n/locales/ar.js",
+      "name": "AR",
+      "out": "locales/ar.json",
+      "entries": 707
+    },
+    {
+      "file": "i18n/locales/ru.js",
+      "name": "RU",
+      "out": "locales/ru.json",
+      "entries": 0
+    },
+    {
+      "file": "i18n/locales/id.js",
+      "name": "ID",
+      "out": "locales/id.json",
+      "entries": 0
+    },
+    {
+      "file": "i18n/locales/zh.js",
+      "name": "ZH",
+      "out": "locales/zh.json",
+      "entries": 0
+    },
+    {
+      "file": "core/chunk-system.js",
+      "name": "CHUNK_TYPES",
+      "out": "pedagogy/extracted/CHUNK_TYPES.json",
+      "entries": 12
+    },
+    {
+      "file": "core/chunk-system.js",
+      "name": "UNIT_CHUNK_PROGRESSION",
+      "out": "pedagogy/extracted/UNIT_CHUNK_PROGRESSION.json",
+      "entries": 10
+    },
+    {
+      "file": "core/chunk-system.js",
+      "name": "POSITION_RULES",
+      "out": "pedagogy/extracted/POSITION_RULES.json",
+      "entries": 2
+    },
+    {
+      "file": "core/semantic-tags.js",
+      "name": "SEMANTIC_CATEGORIES",
+      "out": "pedagogy/extracted/SEMANTIC_CATEGORIES.json",
+      "entries": 25
+    },
+    {
+      "file": "core/semantic-tags.js",
+      "name": "UNIT_SEMANTIC_POOLS",
+      "out": "pedagogy/extracted/UNIT_SEMANTIC_POOLS.json",
+      "entries": 10
+    },
+    {
+      "file": "core/semantic-tags.js",
+      "name": "SEMANTIC_COMPATIBILITY",
+      "out": "pedagogy/extracted/SEMANTIC_COMPATIBILITY.json",
+      "entries": 25
+    },
+    {
+      "file": "core/semantic-tags.js",
+      "name": "ANIMACY_RULES",
+      "out": "pedagogy/extracted/ANIMACY_RULES.json",
+      "entries": 6
+    },
+    {
+      "file": "core/semantic-tags.js",
+      "name": "TRANSITIVITY_RULES",
+      "out": "pedagogy/extracted/TRANSITIVITY_RULES.json",
+      "entries": 3
+    },
+    {
+      "file": "core/semantic-tags.js",
+      "name": "SEMANTIC_SWAP_GROUPS",
+      "out": "pedagogy/extracted/SEMANTIC_SWAP_GROUPS.json",
+      "entries": 5
+    },
+    {
+      "file": "core/example-variation-engine.js",
+      "name": "SUBJECT_LIBRARY",
+      "out": "pedagogy/extracted/SUBJECT_LIBRARY.json",
+      "entries": 3
+    },
+    {
+      "file": "core/example-variation-engine.js",
+      "name": "VERB_CONJUGATION",
+      "out": "pedagogy/extracted/VERB_CONJUGATION.json",
+      "entries": 2
+    },
+    {
+      "file": "core/example-variation-engine.js",
+      "name": "ExampleVariationEngine",
+      "out": "pedagogy/extracted/ExampleVariationEngine.json",
+      "entries": 12
+    },
+    {
+      "file": "core/badge-catalog.js",
+      "name": "BADGE_CATALOG",
+      "out": "pedagogy/extracted/BADGE_CATALOG.json",
+      "entries": 17
+    },
+    {
+      "file": "state/app-state.js",
+      "name": "XP_LEVELS",
+      "out": "pedagogy/extracted/XP_LEVELS.json",
+      "entries": 11
+    },
+    {
+      "file": "components/activity-context-card.js",
+      "name": "ACTIVITY_METADATA",
+      "out": "pedagogy/extracted/ACTIVITY_METADATA.json",
+      "entries": 4
+    },
+    {
+      "file": "components/activity-context-card.js",
+      "name": "TILE_ORDER",
+      "out": "pedagogy/extracted/TILE_ORDER.json",
+      "entries": 4
+    },
+    {
+      "file": "core/classroom-mode.js",
+      "name": "classroomState",
+      "out": "pedagogy/extracted/classroomState.json",
+      "entries": 6
+    },
+    {
+      "file": "core/classroom-mode.js",
+      "name": "PACE_MULTIPLIERS",
+      "out": "pedagogy/extracted/PACE_MULTIPLIERS.json",
+      "entries": 3
+    },
+    {
+      "file": "games/pos-speed-game.js",
+      "name": "DEFAULT_STRINGS",
+      "out": "pedagogy/extracted/DEFAULT_STRINGS.json",
+      "entries": 7
+    },
+    {
+      "file": "games/pos-speed-game.js",
+      "name": "ALL_CATEGORIES",
+      "out": "pedagogy/extracted/ALL_CATEGORIES.json",
+      "entries": 5
+    },
+    {
+      "file": "games/pos-speed-game.js",
+      "name": "CATEGORY_TO_KEY",
+      "out": "pedagogy/extracted/CATEGORY_TO_KEY.json",
+      "entries": 5
+    },
+    {
+      "file": "utils/fuzzy.js",
+      "name": "CONTRACTION_MAP",
+      "out": "pedagogy/extracted/CONTRACTION_MAP.json",
+      "entries": 68
+    }
+  ],
+  "errors": []
+}

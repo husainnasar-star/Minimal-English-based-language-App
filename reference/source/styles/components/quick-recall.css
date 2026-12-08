@@ -1,0 +1,158 @@
+/* ==========================================================================
+   QUICK RECALL TILE — "Tez Eslab Ko'r"
+   §9.7 Blueprint: lesson-start active recall, typed production, not gated.
+   ========================================================================== */
+
+/* ── Layout ── */
+.qr-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.qr-icon {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.qr-desc {
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+  margin-bottom: 20px;
+}
+
+/* ── Items container ── */
+.qr-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.qr-item {
+  background: var(--surface-container-low);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ── Gap sentence ── */
+.qr-sentence {
+  font-size: 1rem;
+  color: var(--on-surface);
+  line-height: 1.5;
+}
+
+.qr-gap {
+  display: inline-block;
+  min-width: 60px;
+  border-bottom: 2px solid var(--primary);
+  color: var(--primary);
+  font-weight: 600;
+  padding: 0 4px;
+}
+
+/* ── Input row ── */
+.qr-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.qr-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--on-surface);
+  font-size: 0.95rem;
+  font-family: inherit;
+  box-shadow: 0 0 0 2px var(--outline-variant);
+  transition: box-shadow 0.2s ease;
+  outline: none;
+}
+
+.qr-input:focus {
+  box-shadow: 0 0 0 2px var(--primary);
+}
+
+.qr-input:disabled {
+  opacity: 0.85;
+  cursor: default;
+}
+
+.qr-input--correct {
+  box-shadow: 0 0 0 2px var(--success) !important;
+  background: var(--success-container) !important;
+}
+
+.qr-input--wrong {
+  box-shadow: 0 0 0 2px var(--error) !important;
+  background: #fff0f3 !important;
+}
+
+/* ── Check button ── */
+.qr-check-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.qr-check-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.qr-check-btn:disabled,
+.qr-check-btn.dt-btn-disabled {
+  opacity: 0.45;
+  cursor: default;
+  transform: none;
+}
+
+/* ── Feedback ── */
+.qr-feedback {
+  font-size: 0.85rem;
+  font-weight: 600;
+  min-height: 1.2em;
+}
+
+.qr-feedback--correct {
+  color: var(--success);
+}
+
+.qr-feedback--wrong {
+  color: var(--error);
+}
+
+/* ── Continue button ── */
+.qr-continue-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.qr-continue-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}

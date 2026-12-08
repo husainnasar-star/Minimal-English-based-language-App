@@ -1,0 +1,217 @@
+{
+  "integrityPassed": true,
+  "checks": [
+    {
+      "check": "All source snapshot SHA-256 hashes match",
+      "passed": true,
+      "detail": "143 source files"
+    },
+    {
+      "check": "Lossless raw unit U00",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U01_PLUS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U04",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U05",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U06",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U07",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U09",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lossless raw unit U12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Expected count units",
+      "passed": true,
+      "detail": "14"
+    },
+    {
+      "check": "Unique IDs units",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Expected count lessons",
+      "passed": true,
+      "detail": "37"
+    },
+    {
+      "check": "Unique IDs lessons",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Expected count cards",
+      "passed": true,
+      "detail": "220"
+    },
+    {
+      "check": "Unique IDs cards",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Expected count activities",
+      "passed": true,
+      "detail": "1320"
+    },
+    {
+      "check": "Unique IDs activities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Expected count dialogues",
+      "passed": true,
+      "detail": "37"
+    },
+    {
+      "check": "Unique IDs dialogues",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Expected count dialogue-lines",
+      "passed": true,
+      "detail": "305"
+    },
+    {
+      "check": "Unique IDs dialogue-lines",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unit lesson links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lesson card links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Card activity links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Dialogue line links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All 220 card dialogue references valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All original cards preserved exactly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All original slide payloads preserved exactly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Concept checks normalized to usable choice shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Missing drills remain explicitly unapproved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Locale and rule extraction had no unresolved errors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Six locale dictionaries present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All JSON files parse",
+      "passed": true,
+      "detail": "64 JSON files"
+    }
+  ],
+  "knownContentIssueCounts": {
+    "missing_optional_bridge": 14,
+    "missing_optional_grammar_tool": 14,
+    "empty_dialogue_targets": 299,
+    "legacy_renderer_mismatch": 220,
+    "empty_drill": 220,
+    "unresolved_mission_pressure_id": 42,
+    "unresolved_mastery_dialogue": 14
+  },
+  "contentPublicationReady": false,
+  "runtimeTested": false,
+  "limits": [
+    "No runnable shell/config/media supplied",
+    "No original screenshots or live student data",
+    "No educational content approval",
+    "No future React Native implementation tested"
+  ]
+}

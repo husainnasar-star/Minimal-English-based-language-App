@@ -1,0 +1,110 @@
+/* ==========================================================================
+   PSYCHOLINGUISTIC STYLES
+   Cognitive science-based typography, L1 suppression, and syntax coloring
+   
+   Research basis:
+   - WCAG processing limits → letter-spacing 0.12em, word-spacing 0.16em
+   - BIA+ framework → L1 suppression via blur/opacity decay
+   - Fitzgerald Key → procedural memory syntax coloring (Noun/Verb/Adj)
+   - Golden Ratio chunking → SVO syntactic gap at 0.258em
+   ========================================================================== */
+
+/* ═══ Typography: WCAG Processing Limits ═══ */
+body {
+    font-family: var(--font-primary);
+    line-height: var(--line-height);
+    letter-spacing: var(--letter-spacing);
+    word-spacing: var(--word-spacing);
+}
+
+/* ═══ SVO Syntactic Gap (Golden Ratio chunking) ═══ */
+.syntactic-gap {
+    margin-right: var(--syntactic-gap);
+}
+
+/* ═══ L1 Suppression (BIA+ Visual Masking) ═══
+   Uzbek translation text is initially visible at 85% opacity.
+   On hover/focus, it decays to near-invisible, forcing the
+   learner to rely on English → strengthening L2 retrieval. */
+.l1-support-text {
+    opacity: 0.85;
+    filter: blur(0);
+    transition: opacity 300ms var(--l1-decay-curve),
+        filter 300ms var(--l1-decay-curve);
+    transition-delay: var(--l1-decay-delay);
+    cursor: help;
+}
+
+.l1-support-text:hover,
+.l1-support-text:focus-within {
+    opacity: 0.15;
+    filter: blur(4px);
+}
+
+/* Touch devices: tap to toggle instead of hover */
+@media (hover: none) {
+    .l1-support-text.l1-hidden {
+        opacity: 0.15;
+        filter: blur(4px);
+    }
+}
+
+/* ═══ Fitzgerald Key: Procedural Memory Syntax Coloring ═══
+   POS-based syntax highlighting that mirrors the word chip
+   colors in the Jumble exercise, building visual consistency
+   between reading and production tasks. */
+.chunk-highlight[data-pos="noun"] {
+    color: var(--fk-noun);
+    font-weight: 500;
+}
+
+.chunk-highlight[data-pos="verb"] {
+    color: var(--fk-verb);
+    font-weight: 600;
+    border-bottom: 2px solid rgba(76, 175, 80, 0.3);
+}
+
+.chunk-highlight[data-pos="adj"],
+.chunk-highlight[data-pos="adv"] {
+    color: var(--fk-adj);
+}
+
+.chunk-highlight[data-pos="det"],
+.chunk-highlight[data-pos="prep"] {
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+/* ═══ Phonetic Transcription Display ═══ */
+.phonetic-ipa {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    font-style: italic;
+    letter-spacing: 0.05em;
+    margin-top: 4px;
+}
+
+/* ═══ Custom Scrollbar (dark theme match) ═══ */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 3px;
+}
+
+/* Dark context scrollbar */
+.modal-overlay ::-webkit-scrollbar-track,
+#vocab-card-modal ::-webkit-scrollbar-track {
+    background: var(--modal-bg);
+}
+
+.modal-overlay ::-webkit-scrollbar-thumb,
+#vocab-card-modal ::-webkit-scrollbar-thumb {
+    background: #333;
+}

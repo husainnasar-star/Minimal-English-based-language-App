@@ -1,0 +1,105 @@
+{
+  "first": {
+    "singular": [
+      {
+        "en": "I",
+        "uz": "Men",
+        "verbForm": "base"
+      }
+    ],
+    "plural": [
+      {
+        "en": "We",
+        "uz": "Biz",
+        "verbForm": "base"
+      }
+    ]
+  },
+  "second": {
+    "singular": [
+      {
+        "en": "You",
+        "uz": "Siz",
+        "verbForm": "base"
+      }
+    ],
+    "plural": [
+      {
+        "en": "You",
+        "uz": "Siz",
+        "verbForm": "base"
+      }
+    ]
+  },
+  "third": {
+    "singular": [
+      {
+        "en": "He",
+        "uz": "U",
+        "verbForm": "third_s"
+      },
+      {
+        "en": "She",
+        "uz": "U",
+        "verbForm": "third_s"
+      },
+      {
+        "en": "My father",
+        "uz": "Mening otam",
+        "verbForm": "third_s",
+        "recycledFrom": "U01"
+      },
+      {
+        "en": "My mother",
+        "uz": "Mening onam",
+        "verbForm": "third_s",
+        "recycledFrom": "U01"
+      },
+      {
+        "en": "My sister",
+        "uz": "Mening singlim",
+        "verbForm": "third_s",
+        "recycledFrom": "U01"
+      },
+      {
+        "en": "My brother",
+        "uz": "Mening akam",
+        "verbForm": "third_s",
+        "recycledFrom": "U01"
+      },
+      {
+        "en": "My friend",
+        "uz": "Mening do'stim",
+        "verbForm": "third_s"
+      },
+      {
+        "en": "My teacher",
+        "uz": "Mening o'qituvchim",
+        "verbForm": "third_s"
+      }
+    ],
+    "plural": [
+      {
+        "en": "They",
+        "uz": "Ular",
+        "verbForm": "base"
+      },
+      {
+        "en": "The children",
+        "uz": "Bolalar",
+        "verbForm": "base"
+      },
+      {
+        "en": "My parents",
+        "uz": "Mening ota-onam",
+        "verbForm": "base",
+        "recycledFrom": "U01"
+      },
+      {
+        "en": "The family",
+        "uz": "Oila",
+        "verbForm": "third_s"
+      }
+    ]
+  }
+}

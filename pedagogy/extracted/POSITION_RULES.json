@@ -1,0 +1,32 @@
+{
+  "declarative": {
+    "order": [
+      "SUBJECT",
+      "ADVERB_FREQUENCY",
+      "VERB",
+      "OBJECT",
+      "ADVERB_MANNER",
+      "PLACE",
+      "TIME"
+    ],
+    "notes": {
+      "ADVERB_FREQUENCY": "After BE verb, before other verbs",
+      "PLACE": "Before TIME if both present",
+      "TIME": "Usually last position"
+    }
+  },
+  "interrogative": {
+    "order": [
+      "WH",
+      "AUX",
+      "SUBJECT",
+      "VERB",
+      "OBJECT",
+      "PLACE",
+      "TIME"
+    ],
+    "notes": {
+      "WH_QUESTION": "Entire chunk stays together at start"
+    }
+  }
+}

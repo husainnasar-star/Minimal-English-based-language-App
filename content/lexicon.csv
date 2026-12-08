@@ -1,0 +1,221 @@
+unitId,lessonId,cardId,en,uz,pos
+U00,U00_L01,V_U00_L01_hello,Hello,Salom,phrase
+U00,U00_L01,V_U00_L01_good_morning,Good morning,Xayrli tong,phrase
+U00,U00_L01,V_U00_L01_yes,Yes,Ha,phrase
+U00,U00_L01,V_U00_L01_no,No,Yo'q,phrase
+U00,U00_L01,V_U00_L01_goodbye,Goodbye,Xayr,phrase
+U00,U00_L01,V_U00_L01_good_evening,Good evening,Xayrli kech,phrase
+U01,U01_L01,V_U01_L01_my_name_is,My name is,Mening ismim,phrase
+U01,U01_L01,V_U01_L01_i_am,I am,Men ...man,phrase
+U01,U01_L01,V_U01_L01_a_student,a student,talaba,phrase
+U01,U01_L01,V_U01_L01_i_am_a_student,I am a student,Men talabaman,phrase
+U01,U01_L02,V_U01_L02_nice_to_meet_you,nice to meet you,Tanishganimdan xursandman,phrase
+U01,U01_L02,V_U01_L02_you_are,you are,Siz ...siz,phrase
+U01,U01_L02,V_U01_L02_a_teacher,a teacher,o'qituvchi,phrase
+U01,U01_L02,V_U01_L02_he_is,he is,U ... (erkak kishiga nisbatan),phrase
+U01,U01_L02,V_U01_L02_she_is,she is,U ... (ayol kishiga nisbatan),phrase
+U01,U01_L02,V_U01_L02_your,your,sizning,phrase
+U01,U01_L03,V_U01_L03_we_are,we are,Biz ...miz,phrase
+U01,U01_L03,V_U01_L03_they_are,they are,Ular ...dirlar,phrase
+U01,U01_L03,V_U01_L03_his_father,his father,uning otasi (o'g'il bolaning),phrase
+U01,U01_L03,V_U01_L03_her_mother,her mother,uning onasi (qiz bolaning),phrase
+U01,U01_L03,V_U01_L03_my_brother,my brother,mening akam,phrase
+U01,U01_L03,V_U01_L03_my_sister,my sister,mening singlim,phrase
+U01_PLUS,U01_PLUS_L01,V_U01_PLUS_L01_i_have,I have,Menda bor,phrase
+U01_PLUS,U01_PLUS_L01,V_U01_PLUS_L01_he_has,he has,Unda bor (erkak kishida),phrase
+U01_PLUS,U01_PLUS_L01,V_U01_PLUS_L01_a_book,a book,kitob,phrase
+U01_PLUS,U01_PLUS_L01,V_U01_PLUS_L01_a_bag,a bag,sumka,phrase
+U01_PLUS,U01_PLUS_L01,V_U01_PLUS_L01_a_car,a car,mashina,phrase
+U01_PLUS,U01_PLUS_L01,V_U01_PLUS_L01_a_house,a house,uy,phrase
+U01_PLUS,U01_PLUS_L02,V_U01_PLUS_L02_i_don_t_have,I don't have,Menda yo'q,phrase
+U01_PLUS,U01_PLUS_L02,V_U01_PLUS_L02_he_doesn_t_have,he doesn't have,Unda yo'q (erkak kishida),phrase
+U01_PLUS,U01_PLUS_L02,V_U01_PLUS_L02_a_pen,a pen,ruchka,phrase
+U01_PLUS,U01_PLUS_L02,V_U01_PLUS_L02_a_phone,a phone,telefon,phrase
+U01_PLUS,U01_PLUS_L02,V_U01_PLUS_L02_a_computer,a computer,kompyuter,phrase
+U01_PLUS,U01_PLUS_L02,V_U01_PLUS_L02_a_dog,a dog,it (kuchuk),phrase
+U01_PLUS,U01_PLUS_L03,V_U01_PLUS_L03_do_you_have,Do you have,Sizda bormi,phrase
+U01_PLUS,U01_PLUS_L03,V_U01_PLUS_L03_does_she_have,Does she have,Unda bormi (ayol kishida),phrase
+U01_PLUS,U01_PLUS_L03,V_U01_PLUS_L03_yes_i_do,"Yes, I do","Ha, menda bor",phrase
+U01_PLUS,U01_PLUS_L03,V_U01_PLUS_L03_no_i_don_t,"No, I don't","Yo'q, menda yo'q",phrase
+U01_PLUS,U01_PLUS_L03,V_U01_PLUS_L03_a_cat,a cat,mushuk,phrase
+U01_PLUS,U01_PLUS_L03,V_U01_PLUS_L03_a_pet,a pet,uy hayvoni,phrase
+U02,U02_L01,V_U02_L01_i_wake_up,I wake up,Men uyg'onaman,phrase
+U02,U02_L01,V_U02_L01_i_get_dressed,I get dressed,Men kiyinaman,phrase
+U02,U02_L01,V_U02_L01_i_have_breakfast,I have breakfast,Men nonushta qilaman,phrase
+U02,U02_L01,V_U02_L01_i_leave_the_house,I leave the house,Men uydan chiqaman,phrase
+U02,U02_L01,V_U02_L01_in_the_morning,in the morning,ertalab,phrase
+U02,U02_L01,V_U02_L01_at_seven,at seven,soat yettida,phrase
+U02,U02_L02,V_U02_L02_i_am_working,I am working,Men ishlayapman,phrase
+U02,U02_L02,V_U02_L02_i_am_studying,I am studying,Men o'qiyapman,phrase
+U02,U02_L02,V_U02_L02_i_am_watching_tv,I am watching TV,Men televizor ko'ryapman,phrase
+U02,U02_L02,V_U02_L02_i_am_reading,I am reading,Men o'qiyapman,phrase
+U02,U02_L02,V_U02_L02_now,now,hozir,phrase
+U02,U02_L02,V_U02_L02_at_school,at school,maktabda,phrase
+U02,U02_L03,V_U02_L03_always,always,doim,phrase
+U02,U02_L03,V_U02_L03_usually,usually,odatda,phrase
+U02,U02_L03,V_U02_L03_sometimes,sometimes,ba'zida,phrase
+U02,U02_L03,V_U02_L03_never,never,hech qachon,phrase
+U02,U02_L03,V_U02_L03_play_sports,play sports,sport o'ynamoq,phrase
+U02,U02_L03,V_U02_L03_every_day,every day,har kuni,phrase
+U02,U02_L04,V_U02_L04_i_don_t,I don't,Men ...-mayman (yo'q),phrase
+U02,U02_L04,V_U02_L04_he_doesn_t,He doesn't,U ...-maydi (yo'q),phrase
+U02,U02_L04,V_U02_L04_do_you,Do you,Siz ...-misiz?,phrase
+U02,U02_L04,V_U02_L04_does_she,Does she,U ...-mid?,phrase
+U02,U02_L04,V_U02_L04_go_to_sleep,go to sleep,uxlagani bormoq,phrase
+U02,U02_L04,V_U02_L04_early,early,erta,phrase
+U03,U03_L01,V_U03_L01_i_like_pizza,I like pizza,Men pitsani yaxshi ko'raman,phrase
+U03,U03_L01,V_U03_L01_i_love_chocolate,I love chocolate,Men shokoladni juda yaxshi ko'raman,phrase
+U03,U03_L01,V_U03_L01_i_hate,I hate...,Men yomon ko'raman,phrase
+U03,U03_L01,V_U03_L01_pizza,pizza,pitsa,phrase
+U03,U03_L01,V_U03_L01_chocolate,chocolate,shokolad,phrase
+U03,U03_L01,V_U03_L01_delicious,delicious,mazali,phrase
+U03,U03_L02,V_U03_L02_i_like_reading,I like reading,Men kitob o'qishni yaxshi ko'raman,phrase
+U03,U03_L02,V_U03_L02_playing,playing,o'ynashni,phrase
+U03,U03_L02,V_U03_L02_watching,watching,ko'rishni,phrase
+U03,U03_L02,V_U03_L02_swimming,swimming,suzishni,phrase
+U03,U03_L02,V_U03_L02_studying,studying,o'qishni (dars qilishni),phrase
+U03,U03_L02,V_U03_L02_cooking,cooking,ovqat pishirishni,phrase
+U03,U03_L03,V_U03_L03_do_you_like,Do you like,Sizga ... yoqadimi? (Siz yaxshi ko'rasizmi?),phrase
+U03,U03_L03,V_U03_L03_what_do_you_like,What do you like,Sizga nima yoqadi?,phrase
+U03,U03_L03,V_U03_L03_does_she_like,Does she like,Unga ... yoqadimi? (Qiz bolaga),phrase
+U03,U03_L03,V_U03_L03_what_does_he_like,What does he like,Unga nima yoqadi? (O'g'il bolaga),phrase
+U03,U03_L03,V_U03_L03_yes_i_do,"Yes, I do","Ha, menga yoqadi (Ha, men shunday qilaman)",phrase
+U03,U03_L03,V_U03_L03_no_i_don_t,"No, I don't","Yo'q, menga yoqmaydi",phrase
+U03,U03_L04,V_U03_L04_friendly_people,friendly people,do'stona odamlar,phrase
+U03,U03_L04,V_U03_L04_kind_teachers,kind teachers,mehribon o'qituvchilar,phrase
+U03,U03_L04,V_U03_L04_funny_movies,funny movies,kulgili filmlar,phrase
+U03,U03_L04,V_U03_L04_smart_students,smart students,aqlli talabalar,phrase
+U03,U03_L04,V_U03_L04_quiet_places,quiet places,tinch joylar,phrase
+U03,U03_L04,V_U03_L04_helpful_friends,helpful friends,yordam beradigan do'stlar,phrase
+U04,U04_L01,V_U04_L01_i_was_happy,I was happy,Men xursand edim,phrase
+U04,U04_L01,V_U04_L01_she_was_tired,She was tired,U charchagan edi,phrase
+U04,U04_L01,V_U04_L01_we_were_excited,We were excited,Biz hayajonlangan edik,phrase
+U04,U04_L01,V_U04_L01_he_wasn_t_nervous,He wasn't nervous,U asabiy emas edi,phrase
+U04,U04_L01,V_U04_L01_they_weren_t_sad,They weren't sad,Ular g'amgin emas edilar,phrase
+U04,U04_L01,V_U04_L01_yesterday,yesterday,kecha,phrase
+U04,U04_L02,V_U04_L02_i_was_at_the_museum,I was at the museum,Men muzeyda edim,phrase
+U04,U04_L02,V_U04_L02_she_was_at_the_party,She was at the party,U ziyofatda edi,phrase
+U04,U04_L02,V_U04_L02_we_were_at_the_beach,We were at the beach,Biz sohilda edik,phrase
+U04,U04_L02,V_U04_L02_they_were_at_the_park,They were at the park,Ular bog'da edilar,phrase
+U04,U04_L02,V_U04_L02_yesterday_evening,yesterday evening,kecha kechqurun,phrase
+U04,U04_L02,V_U04_L02_last_week,last week,o'tgan hafta,phrase
+U04,U04_L03,V_U04_L03_all_morning,all morning,butun ertalab,phrase
+U04,U04_L03,V_U04_L03_all_day,all day,butun kun,phrase
+U04,U04_L03,V_U04_L03_all_evening,all evening,butun oqshom,phrase
+U04,U04_L03,V_U04_L03_last_night,last night,kecha tunda,phrase
+U04,U04_L03,V_U04_L03_last_week,last week,o'tgan hafta,phrase
+U04,U04_L03,V_U04_L03_yesterday_afternoon,yesterday afternoon,kecha tushdan keyin,phrase
+U04,U04_L04,V_U04_L04_wasn_t,wasn't,emas edi,phrase
+U04,U04_L04,V_U04_L04_weren_t,weren't,emas edilar,phrase
+U04,U04_L04,V_U04_L04_was_he,Was he,U ... edimi?,phrase
+U04,U04_L04,V_U04_L04_were_you,Were you,Siz ... edingizmi?,phrase
+U04,U04_L04,V_U04_L04_yes_i_was,"Yes, I was","Ha, men edim",phrase
+U04,U04_L04,V_U04_L04_no_i_wasn_t,"No, I wasn't","Yo'q, men emas edim",phrase
+U04,U04_L05,V_U04_L05_i_was_angry,I was angry,Men g'azablangan edim,phrase
+U04,U04_L05,V_U04_L05_i_was_upset,I was upset,Men xafa edim,phrase
+U04,U04_L05,V_U04_L05_i_was_worried,I was worried,Men xavotirda edim,phrase
+U04,U04_L05,V_U04_L05_i_was_surprised,I was surprised,Men hayron edim,phrase
+U04,U04_L05,V_U04_L05_because,because,chunki,phrase
+U04,U04_L05,V_U04_L05_and,and,va,phrase
+U05,U05_L01,V_U05_L01_i_played_football,I played football,Men futbol o'ynadim,phrase
+U05,U05_L01,V_U05_L01_i_watched_tv,I watched TV,Men televizor ko'rdim,phrase
+U05,U05_L01,V_U05_L01_i_visited_the_museum,I visited the museum,Men muzeyga tashrif buyurdim,phrase
+U05,U05_L01,V_U05_L01_i_walked_home,I walked home,Men uyga yurdim,phrase
+U05,U05_L01,V_U05_L01_i_talked_to_my_friends,I talked to my friends,Men do'stlarim bilan gaplashdim,phrase
+U05,U05_L01,V_U05_L01_i_cleaned_my_room,I cleaned my room,Men xonamni tozaladim,phrase
+U05,U05_L02,V_U05_L02_i_didn_t_play,I didn't play,Men o'ynamadim,phrase
+U05,U05_L02,V_U05_L02_she_didn_t_visit,She didn't visit,U tashrif buyurmadi,phrase
+U05,U05_L02,V_U05_L02_did_you_work,Did you work,Siz ishladingizmi?,phrase
+U05,U05_L02,V_U05_L02_did_they_watch,Did they watch,Ular ko'rdilarmi?,phrase
+U05,U05_L02,V_U05_L02_yes_i_did,"Yes, I did","Ha, men qildim",phrase
+U05,U05_L02,V_U05_L02_no_i_didn_t,"No, I didn't","Yo'q, men qilmadim",phrase
+U06,U06_L01,V_U06_L01_i_went,I went,Men bordim,phrase
+U06,U06_L01,V_U06_L01_i_ate,I ate,Men yedim,phrase
+U06,U06_L01,V_U06_L01_i_saw,I saw,Men ko'rdim,phrase
+U06,U06_L01,V_U06_L01_i_bought,I bought,Men sotib oldim,phrase
+U06,U06_L01,V_U06_L01_i_made,I made,Men tayyorladim,phrase
+U06,U06_L01,V_U06_L01_because,because,chunki,phrase
+U06,U06_L02,V_U06_L02_i_didn_t_go,I didn't go,Men bormadim,phrase
+U06,U06_L02,V_U06_L02_she_didn_t_eat,She didn't eat,U yemadi,phrase
+U06,U06_L02,V_U06_L02_did_you_see,Did you see,Siz ko'rdingizmi?,phrase
+U06,U06_L02,V_U06_L02_did_they_buy,Did they buy,Ular sotib oldilarmi?,phrase
+U06,U06_L02,V_U06_L02_what_did_you_make,What did you make,Siz nima tayyorladingiz?,phrase
+U06,U06_L02,V_U06_L02_where_did_he_go,Where did he go,U qayerga bordi?,phrase
+U07,U07_L01,V_U07_L01_i_went_to_the_beach,I went to the beach,Men sohilga bordim,phrase
+U07,U07_L01,V_U07_L01_i_took_photos,I took photos,Men fotosuratlar oldim,phrase
+U07,U07_L01,V_U07_L01_i_bought_presents,I bought presents,Men sovg'alar sotib oldim,phrase
+U07,U07_L01,V_U07_L01_we_did_water_sports,We did water sports,Biz suv sportini qildik,phrase
+U07,U07_L01,V_U07_L01_we_rode_a_bike,We rode a bike,Biz velosiped haydadik,phrase
+U07,U07_L01,V_U07_L01_we_stayed_at_a_hotel,We stayed at a hotel,Biz mehmonxonada qoldik,phrase
+U07,U07_L02,V_U07_L02_two_days_ago,two days ago,ikki kun oldin,phrase
+U07,U07_L02,V_U07_L02_a_week_ago,a week ago,bir hafta oldin,phrase
+U07,U07_L02,V_U07_L02_last_summer,last summer,o'tgan yozda,phrase
+U07,U07_L02,V_U07_L02_i_came,I came,Men keldim,phrase
+U07,U07_L02,V_U07_L02_i_lay,I lay,Men yotdim,phrase
+U07,U07_L02,V_U07_L02_i_saw,I saw,Men ko'rdim,phrase
+U08,U08_L01,V_U08_L01_there_is_a_bed,There is a bed,Karavot bor,phrase
+U08,U08_L01,V_U08_L01_there_are_chairs,There are chairs,Stullar bor,phrase
+U08,U08_L01,V_U08_L01_a_desk,a desk,yozuv stoli,phrase
+U08,U08_L01,V_U08_L01_a_wardrobe,a wardrobe,shkaf,phrase
+U08,U08_L01,V_U08_L01_a_mirror,a mirror,ko'zgu,phrase
+U08,U08_L01,V_U08_L01_my_bedroom,my bedroom,mening yotoqxonam,phrase
+U08,U08_L02,V_U08_L02_like_to_draw_pictures,like to draw pictures,rasmlar chizishni yaxshi ko'raman,phrase
+U08,U08_L02,V_U08_L02_listen_to_music,listen to music,musiqa tinglash,phrase
+U08,U08_L02,V_U08_L02_play_computer_games,play computer games,kompyuter o'yinlarini o'ynash,phrase
+U08,U08_L02,V_U08_L02_play_the_guitar,play the guitar,gitara chalish,phrase
+U08,U08_L02,V_U08_L02_write_a_diary,write a diary,kundalik yozish,phrase
+U08,U08_L02,V_U08_L02_read_a_blog,read a blog,blog o'qish,phrase
+U08,U08_L03,V_U08_L03_everyone_is_here,Everyone is here,Hamma shu yerda,phrase
+U08,U08_L03,V_U08_L03_everything_is_tidy,Everything is tidy,Hamma narsa joyida,phrase
+U08,U08_L03,V_U08_L03_someone_is_at_the_door,Someone is at the door,Eshik oldida kimdir bor,phrase
+U08,U08_L03,V_U08_L03_there_is_nothing_to_do,There is nothing to do,Qiladigan ish yo'q,phrase
+U08,U08_L03,V_U08_L03_there_isn_t_anyone_here,There isn't anyone here,Bu yerda hech kim yo'q,phrase
+U08,U08_L03,V_U08_L03_i_don_t_have_anything,I don't have anything,Menda hech narsa yo'q,phrase
+U09,U09_L01,V_U09_L01_this_is_my_shirt,This is my shirt,Bu mening ko'ylagim,phrase
+U09,U09_L01,V_U09_L01_these_are_his_shoes,These are his shoes,Bular uning poyabzallari,phrase
+U09,U09_L01,V_U09_L01_your_jacket,your jacket,sizning kurtkangiz,phrase
+U09,U09_L01,V_U09_L01_her_scarf,her scarf,uning sharfi,phrase
+U09,U09_L01,V_U09_L01_our_socks,our socks,bizning paypoqlarimiz,phrase
+U09,U09_L01,V_U09_L01_their_pants,their pants,ularning shimlari,phrase
+U09,U09_L02,V_U09_L02_the_boots_are_leather,The boots are leather,Etiklar charmdan,phrase
+U09,U09_L02,V_U09_L02_my_shirt_is_cotton,My shirt is cotton,Mening ko'ylagim paxtadan,phrase
+U09,U09_L02,V_U09_L02_the_jumper_is_wool,The jumper is wool,Jemper jundan,phrase
+U09,U09_L02,V_U09_L02_this_is_mine,This is mine,Bu meniki,phrase
+U09,U09_L02,V_U09_L02_these_are_yours,These are yours,Bular sizniki,phrase
+U09,U09_L02,V_U09_L02_that_is_hers,That is hers,Anavi uniki,phrase
+U09,U09_L03,V_U09_L03_whose_scarf_is_this,Whose scarf is this?,Bu kimning sharfi?,phrase
+U09,U09_L03,V_U09_L03_it_is_mine,It is mine,U meniki,phrase
+U09,U09_L03,V_U09_L03_is_this_yours,Is this yours?,Bu siznikimi?,phrase
+U09,U09_L03,V_U09_L03_it_is_hers,It is hers,U uniki (qiz bola),phrase
+U09,U09_L03,V_U09_L03_these_are_ours,These are ours,Bular bizniki,phrase
+U09,U09_L03,V_U09_L03_those_are_theirs,Those are theirs,Anavilar ularniki,phrase
+U10,U10_L01,V_U10_L01_bought_for_the_party,bought for the party,bazm uchun sotib olingan,phrase
+U10,U10_L01,V_U10_L01_biscuits_for_breakfast,biscuits for breakfast,nonushta uchun pechenyelar,phrase
+U10,U10_L01,V_U10_L01_earrings_for_my_mother,earrings for my mother,onam uchun sirg'alar,phrase
+U10,U10_L01,V_U10_L01_to_wear_at_the_party,to wear at the party,bazmda kiyish uchun,phrase
+U10,U10_L01,V_U10_L01_to_buy_some_cheese,to buy some cheese,biroz pishloq sotib olish uchun,phrase
+U10,U10_L01,V_U10_L01_because_of_the_sale,because of the sale,chegirma tufayli,phrase
+U10,U10_L02,V_U10_L02_a_few_coins,a few coins,bir nechta tangalar,phrase
+U10,U10_L02,V_U10_L02_a_few_biscuits,a few biscuits,bir nechta pechenyelar,phrase
+U10,U10_L02,V_U10_L02_a_bit_of_money,a bit of money,bir oz pul,phrase
+U10,U10_L02,V_U10_L02_a_bit_of_cheese,a bit of cheese,bir oz pishloq,phrase
+U10,U10_L02,V_U10_L02_a_lot_of_jewellery,a lot of jewellery,ko'p taqinchoqlar,phrase
+U10,U10_L02,V_U10_L02_some_make_up,some make-up,bir oz pardoz vositalari,phrase
+U10,U10_L03,V_U10_L03_sold_for,sold for,...ga sotildi,phrase
+U10,U10_L03,V_U10_L03_finished_for_monday,finished for Monday,dushanba kuniga yakunlanishi kerak,phrase
+U10,U10_L03,V_U10_L03_famous_for_food,famous for food,ovqati bilan mashhur,phrase
+U10,U10_L03,V_U10_L03_word_for,word for,...uchun so'z,phrase
+U10,U10_L03,V_U10_L03_how_much_is_this,How much is this?,Bu qancha?,phrase
+U10,U10_L03,V_U10_L03_can_i_have_the_bill,Can I have the bill?,Hisobni olsam bo'ladimi?,phrase
+U11,U11_L01,V_U11_L01_i_have_visited,I have visited,Men tashrif buyurganman,phrase
+U11,U11_L01,V_U11_L01_she_has_eaten,She has eaten,U yegan (tatib ko'rgan),phrase
+U11,U11_L01,V_U11_L01_we_have_seen,We have seen,Biz ko'rganmiz,phrase
+U11,U11_L01,V_U11_L01_never,never,hech qachon,phrase
+U11,U11_L01,V_U11_L01_before,before,oldin,phrase
+U11,U11_L01,V_U11_L01_many_times,many times,ko'p marta,phrase
+U12,U12_L01,V_U12_L01_i_m_going_to_study,I'm going to study,Men dars qilmoqchiman (dars qilaman),phrase
+U12,U12_L01,V_U12_L01_she_s_going_to_travel,She's going to travel,U sayohat qilmoqchi,phrase
+U12,U12_L01,V_U12_L01_we_re_going_to_eat,We're going to eat,Biz ovqatlanmoqchimiz,phrase
+U12,U12_L01,V_U12_L01_he_is_going_to_work,He is going to work,U ishlamoqchi,phrase
+U12,U12_L01,V_U12_L01_tomorrow,tomorrow,ertaga,phrase
+U12,U12_L01,V_U12_L01_next_week,next week,o'tgan hafta,phrase

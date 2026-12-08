@@ -1,0 +1,115 @@
+{
+  "TIME": {
+    "id": "TIME",
+    "label": "Time Expressions",
+    "description": "Any expression answering \"when?\"",
+    "categories": [
+      "TIME_CLOCK",
+      "TIME_DAY_PART",
+      "TIME_FREQUENCY_PHRASE",
+      "TIME_SEQUENCE",
+      "TIME_ADVERB"
+    ],
+    "position": "end",
+    "swapRules": {
+      "TIME_CLOCK": [
+        "TIME_DAY_PART",
+        "TIME_FREQUENCY_PHRASE"
+      ],
+      "TIME_DAY_PART": [
+        "TIME_CLOCK",
+        "TIME_FREQUENCY_PHRASE",
+        "TIME_SEQUENCE",
+        "TIME_ADVERB"
+      ],
+      "TIME_FREQUENCY_PHRASE": [
+        "TIME_CLOCK",
+        "TIME_DAY_PART",
+        "TIME_SEQUENCE"
+      ],
+      "TIME_SEQUENCE": [
+        "TIME_FREQUENCY_PHRASE",
+        "TIME_DAY_PART"
+      ],
+      "TIME_ADVERB": [
+        "TIME_DAY_PART"
+      ]
+    },
+    "excludeFromSwap": [
+      "TIME_NOW",
+      "TIME_PAST"
+    ]
+  },
+  "PLACE": {
+    "id": "PLACE",
+    "label": "Place Expressions",
+    "description": "Any expression answering \"where?\"",
+    "categories": [
+      "PLACE_BUILDING",
+      "PLACE_ROOM",
+      "PLACE_DIRECTION"
+    ],
+    "position": "end",
+    "swapRules": {
+      "PLACE_BUILDING": [
+        "PLACE_ROOM"
+      ],
+      "PLACE_ROOM": [
+        "PLACE_BUILDING"
+      ],
+      "PLACE_DIRECTION": []
+    }
+  },
+  "FREQUENCY": {
+    "id": "FREQUENCY",
+    "label": "Frequency Expressions",
+    "description": "Adverbs of frequency (before main verb)",
+    "categories": [
+      "FREQUENCY_ADVERB"
+    ],
+    "position": "before_main_verb",
+    "swapRules": {
+      "FREQUENCY_ADVERB": [
+        "FREQUENCY_ADVERB"
+      ]
+    },
+    "internalSwapOnly": true
+  },
+  "MANNER": {
+    "id": "MANNER",
+    "label": "Manner Expressions",
+    "description": "Adverbs of manner (how something is done)",
+    "categories": [
+      "MANNER_SPEED",
+      "MANNER_QUALITY"
+    ],
+    "position": "end",
+    "swapRules": {
+      "MANNER_SPEED": [
+        "MANNER_QUALITY"
+      ],
+      "MANNER_QUALITY": [
+        "MANNER_SPEED"
+      ]
+    }
+  },
+  "SUBJECT": {
+    "id": "SUBJECT",
+    "label": "Subject Expressions",
+    "description": "Who performs the action",
+    "categories": [
+      "SUBJECT_PRONOUN",
+      "SUBJECT_FAMILY"
+    ],
+    "position": "start",
+    "swapRules": {
+      "SUBJECT_PRONOUN": [
+        "SUBJECT_FAMILY"
+      ],
+      "SUBJECT_FAMILY": [
+        "SUBJECT_PRONOUN"
+      ]
+    },
+    "grammarImpact": "third_person_s"
+  }
+}

@@ -1,0 +1,479 @@
+/* ═══════════════════════════════════════════════════════════════════════════════
+   DASHBOARD CSS — Mobile-First Learning Pathway
+   The Academy Design System — indigo/violet anti-gravity layering
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+
+
+/* ═══════ WELCOME BANNER ═══════ */
+.dash-welcome {
+    padding: 24px 0 16px;
+}
+
+.dash-welcome-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--on-surface);
+    margin: 0 0 4px;
+    line-height: 1.2;
+}
+
+.dash-welcome-sub {
+    font-size: 0.9rem;
+    color: var(--on-surface-variant);
+    margin: 0;
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+    line-height: 1.5;
+}
+
+/* ═══════ METRIC CARDS ═══════ */
+.dash-metrics {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 8px 0 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.dash-metrics::-webkit-scrollbar {
+    display: none;
+}
+
+.metric-card {
+    flex: 0 0 auto;
+    min-width: 140px;
+    background: var(--surface);
+    border-radius: 16px;
+    padding: 20px 16px;
+    box-shadow: var(--shadow-subtle);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-ring-wrap {
+    position: relative;
+    width: 72px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.metric-ring {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.metric-ring-value {
+    font-size: 1.15rem;
+    font-weight: 800;
+    position: relative;
+    z-index: 1;
+}
+
+.metric-amber {
+    color: #FFB300;
+}
+
+.metric-green {
+    color: var(--primary);
+}
+
+.metric-violet {
+    color: #7E57C2;
+}
+
+.metric-label {
+    text-align: center;
+}
+
+.metric-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--on-surface-variant);
+    margin: 0;
+}
+
+.metric-sub {
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin: 2px 0 0;
+}
+
+/* ═══════ UNIT HEADER CARD ═══════ */
+.dash-unit-header {
+    background: var(--gradient-brand); color: var(--on-primary);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 8px 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+.dash-unit-info {
+    flex: 1;
+    max-width: 65%;
+    position: relative;
+    z-index: 1;
+}
+
+.dash-unit-tag {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: rgba(255,255,255,0.8);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin: 0 0 6px;
+}
+
+.dash-unit-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--on-primary);
+    margin: 0 0 6px;
+    line-height: 1.3;
+}
+
+.dash-unit-desc {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.75);
+    margin: 0;
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+    line-height: 1.5;
+}
+
+.dash-unit-mascot {
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 0;
+}
+
+.dash-unit-mascot img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.3);
+    mix-blend-mode: multiply;
+}
+
+/* ═══════ LEARNING PATHWAY ═══════ */
+.dash-pathway {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 0 40px;
+}
+
+/* Vertical connecting line */
+.pathway-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 6px;
+    background: var(--surface-container-high);
+    border-radius: 3px;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+/* Node container */
+.pathway-node {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 16px;
+}
+
+/* Alternating layout */
+.pathway-node--left {
+    flex-direction: row;
+}
+
+.pathway-node--right {
+    flex-direction: row-reverse;
+}
+
+.pathway-node--left .pathway-node-label {
+    text-align: left;
+    padding-left: 8px;
+}
+
+.pathway-node--right .pathway-node-label {
+    text-align: right;
+    padding-right: 8px;
+}
+
+.pathway-node-content {
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* Circle nodes */
+.pathway-node-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+    position: relative;
+    z-index: 2;
+}
+
+.pathway-node-circle .material-symbols-outlined {
+    font-size: 28px;
+}
+
+/* --- Completed node --- */
+.pathway-node-circle.pathway-node--completed {
+    background: var(--primary);
+    color: #fff;
+    border: 4px solid var(--primary-fixed);
+    box-shadow: var(--shadow-float);
+}
+
+.pathway-node-circle.pathway-node--completed:hover {
+    transform: scale(1.08);
+}
+
+/* --- Active node --- */
+.pathway-node-circle.pathway-node--active {
+    width: 80px;
+    height: 80px;
+    background: var(--primary);
+    color: #fff;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 16px rgba(74, 64, 224, 0.4);
+}
+
+.pathway-node-circle.pathway-node--active .material-symbols-outlined {
+    font-size: 36px;
+}
+
+.pathway-node-circle.pathway-node--active:hover {
+    transform: scale(1.08);
+}
+
+/* Pulse ring */
+.pathway-pulse {
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    background: rgba(74, 64, 224, 0.15);
+    animation: pathwayPulse 2s ease-in-out infinite;
+    z-index: 0;
+}
+
+@keyframes pathwayPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: scale(1.15);
+        opacity: 0;
+    }
+}
+
+/* --- Locked node --- */
+.pathway-node-circle.pathway-node--locked {
+    width: 52px;
+    height: 52px;
+    background: var(--surface-container-high);
+    color: var(--on-surface-variant);
+    border: none;
+    box-shadow: var(--shadow-subtle);
+    cursor: not-allowed;
+}
+
+.pathway-node-circle.pathway-node--locked .material-symbols-outlined {
+    font-size: 20px;
+}
+
+/* Star decoration */
+.pathway-star {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    z-index: 3;
+}
+
+/* Node label */
+.pathway-node-label {
+    flex: 1;
+}
+
+.pathway-lesson-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--on-surface);
+    margin: 0;
+}
+
+.pathway-node--locked .pathway-lesson-title {
+    color: var(--on-surface-variant);
+}
+
+.pathway-lesson-sub {
+    font-size: 0.8rem;
+    color: var(--on-surface-variant);
+    margin: 2px 0 0;
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+}
+
+.pathway-node--locked .pathway-lesson-sub {
+    color: var(--surface-container-high);
+}
+
+.pathway-resume-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 16px;
+    background: rgba(74, 64, 224, 0.08);
+    color: var(--primary);
+    border: none;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.pathway-resume-btn:hover {
+    background: rgba(74, 64, 224, 0.15);
+}
+
+/* Locked node overall fade */
+.pathway-node.pathway-node--locked .pathway-node-content {
+    opacity: 0.5;
+}
+
+/* Unit Chest */
+.pathway-chest {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-bottom: 0 !important;
+}
+
+.pathway-chest-box {
+    width: 64px;
+    height: 52px;
+    background: var(--surface-container-high);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: not-allowed;
+}
+
+.pathway-chest-box .material-symbols-outlined {
+    font-size: 28px;
+    color: var(--on-surface-variant);
+}
+
+.pathway-chest-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--on-surface-variant);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.pathway-empty {
+    color: var(--on-surface-variant);
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* ═══════ MOBILE RESPONSIVE ═══════ */
+@media (max-width: 480px) {
+    .dash-welcome-title {
+        font-size: 1.35rem;
+    }
+
+    .dash-metrics {
+        /* Bleed horizontal scrolling to screen edges */
+        margin: 0 -16px;
+        padding-left: 16px;
+        padding-right: 16px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .dash-metrics::after {
+        /* Invisible spacer so the last card has trailing padding when scrolled */
+        content: "";
+        flex: 0 0 1px;
+    }
+
+    .metric-card {
+        flex: 0 0 130px;
+        min-width: unset;
+        padding: 16px 12px;
+        scroll-snap-align: start;
+    }
+
+    .metric-ring-wrap {
+        width: 60px;
+        height: 60px;
+    }
+
+    .metric-ring-value {
+        font-size: 1rem;
+    }
+
+    .dash-unit-header {
+        padding: 20px;
+    }
+
+    .dash-unit-title {
+        font-size: 1.05rem;
+    }
+
+    .pathway-node {
+        margin-bottom: 32px;
+    }
+
+    /* Stack left-aligned on very small screens */
+    .pathway-node--right {
+        flex-direction: row;
+    }
+
+    .pathway-node--right .pathway-node-label {
+        text-align: left;
+        padding-right: 0;
+        padding-left: 8px;
+    }
+}

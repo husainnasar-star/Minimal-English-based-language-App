@@ -1,0 +1,1739 @@
+[
+  {
+    "id": "U00_L01",
+    "unitId": "U00",
+    "title": {
+      "en": "Greetings & Basics",
+      "uz": ""
+    },
+    "grammarTarget": "Greetings & Basics",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U00_L01_hello",
+      "V_U00_L01_good_morning",
+      "V_U00_L01_yes",
+      "V_U00_L01_no",
+      "V_U00_L01_goodbye",
+      "V_U00_L01_good_evening"
+    ],
+    "dialogueIds": [
+      "U00_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u00_4act.js"
+  },
+  {
+    "id": "U01_L01",
+    "unitId": "U01",
+    "title": {
+      "en": "Identity & Introductions",
+      "uz": ""
+    },
+    "grammarTarget": "Identity & Introductions",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U01_L01_my_name_is",
+      "V_U01_L01_i_am",
+      "V_U01_L01_a_student",
+      "V_U01_L01_i_am_a_student"
+    ],
+    "dialogueIds": [
+      "U01_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u01_4act.js"
+  },
+  {
+    "id": "U01_L02",
+    "unitId": "U01",
+    "title": {
+      "en": "Interaction & Roles",
+      "uz": ""
+    },
+    "grammarTarget": "Interaction & Roles",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U01_L02_nice_to_meet_you",
+      "V_U01_L02_you_are",
+      "V_U01_L02_a_teacher",
+      "V_U01_L02_he_is",
+      "V_U01_L02_she_is",
+      "V_U01_L02_your"
+    ],
+    "dialogueIds": [
+      "U01_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u01_4act.js"
+  },
+  {
+    "id": "U01_L03",
+    "unitId": "U01",
+    "title": {
+      "en": "Family & Plurals",
+      "uz": ""
+    },
+    "grammarTarget": "Family & Plurals",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U01_L03_we_are",
+      "V_U01_L03_they_are",
+      "V_U01_L03_his_father",
+      "V_U01_L03_her_mother",
+      "V_U01_L03_my_brother",
+      "V_U01_L03_my_sister"
+    ],
+    "dialogueIds": [
+      "U01_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u01_4act.js"
+  },
+  {
+    "id": "U01_PLUS_L01",
+    "unitId": "U01_PLUS",
+    "title": {
+      "en": "Possession with HAVE/HAS",
+      "uz": ""
+    },
+    "grammarTarget": "Possession with HAVE/HAS",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U01_PLUS_L01_i_have",
+      "V_U01_PLUS_L01_he_has",
+      "V_U01_PLUS_L01_a_book",
+      "V_U01_PLUS_L01_a_bag",
+      "V_U01_PLUS_L01_a_car",
+      "V_U01_PLUS_L01_a_house"
+    ],
+    "dialogueIds": [
+      "U01_PLUS_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u01_plus_4act.js"
+  },
+  {
+    "id": "U01_PLUS_L02",
+    "unitId": "U01_PLUS",
+    "title": {
+      "en": "Negative Possession",
+      "uz": ""
+    },
+    "grammarTarget": "Negative Possession",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U01_PLUS_L02_i_don_t_have",
+      "V_U01_PLUS_L02_he_doesn_t_have",
+      "V_U01_PLUS_L02_a_pen",
+      "V_U01_PLUS_L02_a_phone",
+      "V_U01_PLUS_L02_a_computer",
+      "V_U01_PLUS_L02_a_dog"
+    ],
+    "dialogueIds": [
+      "U01_PLUS_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u01_plus_4act.js"
+  },
+  {
+    "id": "U01_PLUS_L03",
+    "unitId": "U01_PLUS",
+    "title": {
+      "en": "Questions with HAVE",
+      "uz": ""
+    },
+    "grammarTarget": "Questions with HAVE",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U01_PLUS_L03_do_you_have",
+      "V_U01_PLUS_L03_does_she_have",
+      "V_U01_PLUS_L03_yes_i_do",
+      "V_U01_PLUS_L03_no_i_don_t",
+      "V_U01_PLUS_L03_a_cat",
+      "V_U01_PLUS_L03_a_pet"
+    ],
+    "dialogueIds": [
+      "U01_PLUS_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u01_plus_4act.js"
+  },
+  {
+    "id": "U02_L01",
+    "unitId": "U02",
+    "title": {
+      "en": "Morning Routine",
+      "uz": ""
+    },
+    "grammarTarget": "Morning Routine",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U02_L01_i_wake_up",
+      "V_U02_L01_i_get_dressed",
+      "V_U02_L01_i_have_breakfast",
+      "V_U02_L01_i_leave_the_house",
+      "V_U02_L01_in_the_morning",
+      "V_U02_L01_at_seven"
+    ],
+    "dialogueIds": [
+      "U02_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U02_L02",
+    "unitId": "U02",
+    "title": {
+      "en": "Actions Happening Now",
+      "uz": ""
+    },
+    "grammarTarget": "Actions Happening Now",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U02_L02_i_am_working",
+      "V_U02_L02_i_am_studying",
+      "V_U02_L02_i_am_watching_tv",
+      "V_U02_L02_i_am_reading",
+      "V_U02_L02_now",
+      "V_U02_L02_at_school"
+    ],
+    "dialogueIds": [
+      "U02_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U02_L03",
+    "unitId": "U02",
+    "title": {
+      "en": "Habits & Frequency",
+      "uz": ""
+    },
+    "grammarTarget": "Habits & Frequency",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U02_L03_always",
+      "V_U02_L03_usually",
+      "V_U02_L03_sometimes",
+      "V_U02_L03_never",
+      "V_U02_L03_play_sports",
+      "V_U02_L03_every_day"
+    ],
+    "dialogueIds": [
+      "U02_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U02_L04",
+    "unitId": "U02",
+    "title": {
+      "en": "Questions & Negatives",
+      "uz": ""
+    },
+    "grammarTarget": "Questions & Negatives",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U02_L04_i_don_t",
+      "V_U02_L04_he_doesn_t",
+      "V_U02_L04_do_you",
+      "V_U02_L04_does_she",
+      "V_U02_L04_go_to_sleep",
+      "V_U02_L04_early"
+    ],
+    "dialogueIds": [
+      "U02_L04_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u02_4act.js"
+  },
+  {
+    "id": "U03_L01",
+    "unitId": "U03",
+    "title": {
+      "en": "Preferences for Things",
+      "uz": ""
+    },
+    "grammarTarget": "Preferences for Things",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U03_L01_i_like_pizza",
+      "V_U03_L01_i_love_chocolate",
+      "V_U03_L01_i_hate",
+      "V_U03_L01_pizza",
+      "V_U03_L01_chocolate",
+      "V_U03_L01_delicious"
+    ],
+    "dialogueIds": [
+      "U03_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U03_L02",
+    "unitId": "U03",
+    "title": {
+      "en": "Preferences for Activities",
+      "uz": ""
+    },
+    "grammarTarget": "Preferences for Activities",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U03_L02_i_like_reading",
+      "V_U03_L02_playing",
+      "V_U03_L02_watching",
+      "V_U03_L02_swimming",
+      "V_U03_L02_studying",
+      "V_U03_L02_cooking"
+    ],
+    "dialogueIds": [
+      "U03_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U03_L03",
+    "unitId": "U03",
+    "title": {
+      "en": "Preferences with WH-Questions",
+      "uz": ""
+    },
+    "grammarTarget": "Preferences with WH-Questions",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U03_L03_do_you_like",
+      "V_U03_L03_what_do_you_like",
+      "V_U03_L03_does_she_like",
+      "V_U03_L03_what_does_he_like",
+      "V_U03_L03_yes_i_do",
+      "V_U03_L03_no_i_don_t"
+    ],
+    "dialogueIds": [
+      "U03_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U03_L04",
+    "unitId": "U03",
+    "title": {
+      "en": "Personality Preferences",
+      "uz": ""
+    },
+    "grammarTarget": "Personality Preferences",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U03_L04_friendly_people",
+      "V_U03_L04_kind_teachers",
+      "V_U03_L04_funny_movies",
+      "V_U03_L04_smart_students",
+      "V_U03_L04_quiet_places",
+      "V_U03_L04_helpful_friends"
+    ],
+    "dialogueIds": [
+      "U03_L04_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u03_4act.js"
+  },
+  {
+    "id": "U04_L01",
+    "unitId": "U04",
+    "title": {
+      "en": "Basic Past States",
+      "uz": ""
+    },
+    "grammarTarget": "Basic Past States",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U04_L01_i_was_happy",
+      "V_U04_L01_she_was_tired",
+      "V_U04_L01_we_were_excited",
+      "V_U04_L01_he_wasn_t_nervous",
+      "V_U04_L01_they_weren_t_sad",
+      "V_U04_L01_yesterday"
+    ],
+    "dialogueIds": [
+      "U04_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L02",
+    "unitId": "U04",
+    "title": {
+      "en": "Past Locations",
+      "uz": ""
+    },
+    "grammarTarget": "Past Locations",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U04_L02_i_was_at_the_museum",
+      "V_U04_L02_she_was_at_the_party",
+      "V_U04_L02_we_were_at_the_beach",
+      "V_U04_L02_they_were_at_the_park",
+      "V_U04_L02_yesterday_evening",
+      "V_U04_L02_last_week"
+    ],
+    "dialogueIds": [
+      "U04_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L03",
+    "unitId": "U04",
+    "title": {
+      "en": "Past Time Expressions & Durations",
+      "uz": ""
+    },
+    "grammarTarget": "Past Time Expressions & Durations",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U04_L03_all_morning",
+      "V_U04_L03_all_day",
+      "V_U04_L03_all_evening",
+      "V_U04_L03_last_night",
+      "V_U04_L03_last_week",
+      "V_U04_L03_yesterday_afternoon"
+    ],
+    "dialogueIds": [
+      "U04_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L04",
+    "unitId": "U04",
+    "title": {
+      "en": "Past State Questions & Negation",
+      "uz": ""
+    },
+    "grammarTarget": "Past State Questions & Negation",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U04_L04_wasn_t",
+      "V_U04_L04_weren_t",
+      "V_U04_L04_was_he",
+      "V_U04_L04_were_you",
+      "V_U04_L04_yes_i_was",
+      "V_U04_L04_no_i_wasn_t"
+    ],
+    "dialogueIds": [
+      "U04_L04_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U04_L05",
+    "unitId": "U04",
+    "title": {
+      "en": "Complex Past Narratives",
+      "uz": ""
+    },
+    "grammarTarget": "Complex Past Narratives",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U04_L05_i_was_angry",
+      "V_U04_L05_i_was_upset",
+      "V_U04_L05_i_was_worried",
+      "V_U04_L05_i_was_surprised",
+      "V_U04_L05_because",
+      "V_U04_L05_and"
+    ],
+    "dialogueIds": [
+      "U04_L05_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u04_4act.js"
+  },
+  {
+    "id": "U05_L01",
+    "unitId": "U05",
+    "title": {
+      "en": "Regular Past Actions",
+      "uz": ""
+    },
+    "grammarTarget": "Regular Past Actions",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U05_L01_i_played_football",
+      "V_U05_L01_i_watched_tv",
+      "V_U05_L01_i_visited_the_museum",
+      "V_U05_L01_i_walked_home",
+      "V_U05_L01_i_talked_to_my_friends",
+      "V_U05_L01_i_cleaned_my_room"
+    ],
+    "dialogueIds": [
+      "U05_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u05_4act.js"
+  },
+  {
+    "id": "U05_L02",
+    "unitId": "U05",
+    "title": {
+      "en": "Past Questions & Negatives",
+      "uz": ""
+    },
+    "grammarTarget": "Past Questions & Negatives",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U05_L02_i_didn_t_play",
+      "V_U05_L02_she_didn_t_visit",
+      "V_U05_L02_did_you_work",
+      "V_U05_L02_did_they_watch",
+      "V_U05_L02_yes_i_did",
+      "V_U05_L02_no_i_didn_t"
+    ],
+    "dialogueIds": [
+      "U05_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u05_4act.js"
+  },
+  {
+    "id": "U06_L01",
+    "unitId": "U06",
+    "title": {
+      "en": "Irregular Past Forms - Affirmative",
+      "uz": ""
+    },
+    "grammarTarget": "Irregular Past Forms - Affirmative",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U06_L01_i_went",
+      "V_U06_L01_i_ate",
+      "V_U06_L01_i_saw",
+      "V_U06_L01_i_bought",
+      "V_U06_L01_i_made",
+      "V_U06_L01_because"
+    ],
+    "dialogueIds": [
+      "U06_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u06_4act.js"
+  },
+  {
+    "id": "U06_L02",
+    "unitId": "U06",
+    "title": {
+      "en": "Irregular Past Negatives & Questions",
+      "uz": ""
+    },
+    "grammarTarget": "Irregular Past Negatives & Questions",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U06_L02_i_didn_t_go",
+      "V_U06_L02_she_didn_t_eat",
+      "V_U06_L02_did_you_see",
+      "V_U06_L02_did_they_buy",
+      "V_U06_L02_what_did_you_make",
+      "V_U06_L02_where_did_he_go"
+    ],
+    "dialogueIds": [
+      "U06_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u06_4act.js"
+  },
+  {
+    "id": "U07_L01",
+    "unitId": "U07",
+    "title": {
+      "en": "Irregular Past Forms - Common Verbs",
+      "uz": ""
+    },
+    "grammarTarget": "Irregular Past Forms - Common Verbs",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U07_L01_i_went_to_the_beach",
+      "V_U07_L01_i_took_photos",
+      "V_U07_L01_i_bought_presents",
+      "V_U07_L01_we_did_water_sports",
+      "V_U07_L01_we_rode_a_bike",
+      "V_U07_L01_we_stayed_at_a_hotel"
+    ],
+    "dialogueIds": [
+      "U07_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u07_4act.js"
+  },
+  {
+    "id": "U07_L02",
+    "unitId": "U07",
+    "title": {
+      "en": "Complex Past Narratives",
+      "uz": ""
+    },
+    "grammarTarget": "Complex Past Narratives",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U07_L02_two_days_ago",
+      "V_U07_L02_a_week_ago",
+      "V_U07_L02_last_summer",
+      "V_U07_L02_i_came",
+      "V_U07_L02_i_lay",
+      "V_U07_L02_i_saw"
+    ],
+    "dialogueIds": [
+      "U07_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u07_4act.js"
+  },
+  {
+    "id": "U08_L01",
+    "unitId": "U08",
+    "title": {
+      "en": "Bedroom Furniture & Existence",
+      "uz": ""
+    },
+    "grammarTarget": "Bedroom Furniture & Existence",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U08_L01_there_is_a_bed",
+      "V_U08_L01_there_are_chairs",
+      "V_U08_L01_a_desk",
+      "V_U08_L01_a_wardrobe",
+      "V_U08_L01_a_mirror",
+      "V_U08_L01_my_bedroom"
+    ],
+    "dialogueIds": [
+      "U08_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u08_4act.js"
+  },
+  {
+    "id": "U08_L02",
+    "unitId": "U08",
+    "title": {
+      "en": "Activities in Rooms",
+      "uz": ""
+    },
+    "grammarTarget": "Activities in Rooms",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U08_L02_like_to_draw_pictures",
+      "V_U08_L02_listen_to_music",
+      "V_U08_L02_play_computer_games",
+      "V_U08_L02_play_the_guitar",
+      "V_U08_L02_write_a_diary",
+      "V_U08_L02_read_a_blog"
+    ],
+    "dialogueIds": [
+      "U08_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u08_4act.js"
+  },
+  {
+    "id": "U08_L03",
+    "unitId": "U08",
+    "title": {
+      "en": "Indefinite Pronouns",
+      "uz": ""
+    },
+    "grammarTarget": "Indefinite Pronouns",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U08_L03_everyone_is_here",
+      "V_U08_L03_everything_is_tidy",
+      "V_U08_L03_someone_is_at_the_door",
+      "V_U08_L03_there_is_nothing_to_do",
+      "V_U08_L03_there_isn_t_anyone_here",
+      "V_U08_L03_i_don_t_have_anything"
+    ],
+    "dialogueIds": [
+      "U08_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u08_4act.js"
+  },
+  {
+    "id": "U09_L01",
+    "unitId": "U09",
+    "title": {
+      "en": "Basic Clothing & Possessive Determiners",
+      "uz": ""
+    },
+    "grammarTarget": "Basic Clothing & Possessive Determiners",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U09_L01_this_is_my_shirt",
+      "V_U09_L01_these_are_his_shoes",
+      "V_U09_L01_your_jacket",
+      "V_U09_L01_her_scarf",
+      "V_U09_L01_our_socks",
+      "V_U09_L01_their_pants"
+    ],
+    "dialogueIds": [
+      "U09_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u09_4act.js"
+  },
+  {
+    "id": "U09_L02",
+    "unitId": "U09",
+    "title": {
+      "en": "Materials & Possessive Pronouns",
+      "uz": ""
+    },
+    "grammarTarget": "Materials & Possessive Pronouns",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U09_L02_the_boots_are_leather",
+      "V_U09_L02_my_shirt_is_cotton",
+      "V_U09_L02_the_jumper_is_wool",
+      "V_U09_L02_this_is_mine",
+      "V_U09_L02_these_are_yours",
+      "V_U09_L02_that_is_hers"
+    ],
+    "dialogueIds": [
+      "U09_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u09_4act.js"
+  },
+  {
+    "id": "U09_L03",
+    "unitId": "U09",
+    "title": {
+      "en": "Ownership Questions & Standalone Possession",
+      "uz": ""
+    },
+    "grammarTarget": "Ownership Questions & Standalone Possession",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U09_L03_whose_scarf_is_this",
+      "V_U09_L03_it_is_mine",
+      "V_U09_L03_is_this_yours",
+      "V_U09_L03_it_is_hers",
+      "V_U09_L03_these_are_ours",
+      "V_U09_L03_those_are_theirs"
+    ],
+    "dialogueIds": [
+      "U09_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u09_4act.js"
+  },
+  {
+    "id": "U10_L01",
+    "unitId": "U10",
+    "title": {
+      "en": "Shopping Preferences & Purpose",
+      "uz": ""
+    },
+    "grammarTarget": "Shopping Preferences & Purpose",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U10_L01_bought_for_the_party",
+      "V_U10_L01_biscuits_for_breakfast",
+      "V_U10_L01_earrings_for_my_mother",
+      "V_U10_L01_to_wear_at_the_party",
+      "V_U10_L01_to_buy_some_cheese",
+      "V_U10_L01_because_of_the_sale"
+    ],
+    "dialogueIds": [
+      "U10_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u10_4act.js"
+  },
+  {
+    "id": "U10_L02",
+    "unitId": "U10",
+    "title": {
+      "en": "Past Transactions & Quantifiers",
+      "uz": ""
+    },
+    "grammarTarget": "Past Transactions & Quantifiers",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U10_L02_a_few_coins",
+      "V_U10_L02_a_few_biscuits",
+      "V_U10_L02_a_bit_of_money",
+      "V_U10_L02_a_bit_of_cheese",
+      "V_U10_L02_a_lot_of_jewellery",
+      "V_U10_L02_some_make_up"
+    ],
+    "dialogueIds": [
+      "U10_L02_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u10_4act.js"
+  },
+  {
+    "id": "U10_L03",
+    "unitId": "U10",
+    "title": {
+      "en": "Prices & FOR Phrases",
+      "uz": ""
+    },
+    "grammarTarget": "Prices & FOR Phrases",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U10_L03_sold_for",
+      "V_U10_L03_finished_for_monday",
+      "V_U10_L03_famous_for_food",
+      "V_U10_L03_word_for",
+      "V_U10_L03_how_much_is_this",
+      "V_U10_L03_can_i_have_the_bill"
+    ],
+    "dialogueIds": [
+      "U10_L03_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u10_4act.js"
+  },
+  {
+    "id": "U11_L01",
+    "unitId": "U11",
+    "title": {
+      "en": "Life Experiences",
+      "uz": ""
+    },
+    "grammarTarget": "Life Experiences",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U11_L01_i_have_visited",
+      "V_U11_L01_she_has_eaten",
+      "V_U11_L01_we_have_seen",
+      "V_U11_L01_never",
+      "V_U11_L01_before",
+      "V_U11_L01_many_times"
+    ],
+    "dialogueIds": [
+      "U11_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u11_4act.js"
+  },
+  {
+    "id": "U12_L01",
+    "unitId": "U12",
+    "title": {
+      "en": "Affirmative Plans",
+      "uz": ""
+    },
+    "grammarTarget": "Affirmative Plans",
+    "function": {
+      "en": "",
+      "uz": ""
+    },
+    "cardIds": [
+      "V_U12_L01_i_m_going_to_study",
+      "V_U12_L01_she_s_going_to_travel",
+      "V_U12_L01_we_re_going_to_eat",
+      "V_U12_L01_he_is_going_to_work",
+      "V_U12_L01_tomorrow",
+      "V_U12_L01_next_week"
+    ],
+    "dialogueIds": [
+      "U12_L01_D01"
+    ],
+    "flowModel": "sandwich",
+    "grammarCoverage": {
+      "affirmative": {
+        "required": 0,
+        "examples": []
+      },
+      "negative": {
+        "required": 0,
+        "examples": []
+      },
+      "question": {
+        "required": 0,
+        "examples": []
+      }
+    },
+    "recyclingStats": {
+      "total_content_words": 0,
+      "recycled_words": 0,
+      "new_words": 0,
+      "ratio": 0,
+      "status": "N/A"
+    },
+    "source": "src/data/vocab_cards_u12_4act.js"
+  }
+]

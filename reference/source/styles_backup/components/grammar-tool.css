@@ -1,0 +1,855 @@
+/**
+ * Grammar Tool Card — Component Styles
+ * ======================================
+ * Design system: "The Academy" — all values via tokens.css custom properties.
+ * Ref: Master_Document.md L1897 — GRAMMAR TOOL CARDS
+ *
+ * D5:  Canonical keyframe definitions (no inline <style> in JS)
+ * D11: Zero hardcoded hex / rgba values — everything via semantic tokens
+ *      or component-scoped aliases defined in the .grammar-tool-modal block below.
+ *
+ * TIER 1 TOKEN MAP
+ * ──────────────────────────────────────────────────────────────
+ * Component-scoped aliases are defined on .grammar-tool-modal so they:
+ *   a) Document their semantic intent in one place.
+ *   b) Override-able per theme without touching individual rules.
+ *   c) Derive from global tokens, never from raw hex/rgba literals.
+ * ──────────────────────────────────────────────────────────────
+ */
+
+/* ══════════════════════════════════════════════════
+   COMPONENT-SCOPED SEMANTIC ALIAS LAYER
+   All raw color math lives here and nowhere else.
+   ══════════════════════════════════════════════════ */
+.grammar-tool-modal {
+  /* Overlay / scrim */
+  --gt-scrim:              color-mix(in srgb, var(--on-surface) 60%, transparent);
+  --gt-scrim-light:        color-mix(in srgb, var(--on-surface) 40%, transparent);
+
+  /* Subtle hover / press states */
+  --gt-hover-muted:        color-mix(in srgb, var(--on-surface)  4%, transparent);
+  --gt-primary-tint:       var(--sidebar-active-bg);   /* rgba(primary, 0.08) */
+  --gt-error-tint:         color-mix(in srgb, var(--error)   8%, transparent);
+
+  /* Badge background (light lavender — primary-fixed is the correct semantic role) */
+  --gt-badge-bg:           var(--primary-fixed);
+
+  /* Inline underline / emphasis rules */
+  --gt-highlight-rule:     color-mix(in srgb, var(--primary) 40%, transparent);
+  --gt-arrow-fill:         color-mix(in srgb, var(--primary) 60%, transparent);
+
+  /* Tertiary dot glow (no global glow-tertiary token yet) */
+  --gt-dot-glow-tertiary:  0 4px 10px color-mix(in srgb, var(--tertiary-container) 40%, transparent);
+
+  /* Button elevation shadows — semantic aliases of global shadow stack */
+  --gt-btn-shadow:         var(--shadow-float);
+  --gt-btn-shadow-hover:   var(--shadow-card);
+  --gt-btn-shadow-active:  var(--shadow-subtle);
+
+  /* Slot / dashed boundary */
+  --gt-slot-border:        var(--outline-variant);   /* rgba(outline, 0.15) */
+
+  /* Backdrop blurs — light variant (full glass-blur is 16px, overlay uses 4px) */
+  --gt-backdrop-light:     blur(4px);
+
+  /* Success gradient deep stop (no global success-dark token) */
+  --gt-success-deep:       color-mix(in srgb, var(--success) 75%, black);
+}
+
+/* ══════════════════════════════════════════════════
+   MODAL OVERLAY
+   ══════════════════════════════════════════════════ */
+.grammar-tool-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md);
+  background: var(--gt-scrim);
+  backdrop-filter: var(--gt-backdrop-light);
+  -webkit-backdrop-filter: var(--gt-backdrop-light);
+  animation: gt-fade-in var(--transition-normal);
+}
+
+/* ── CSS Isolation: reset global button styles inside Grammar Tool ── */
+.grammar-tool-modal button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ══════════════════════════════════════════════════
+   CARD CONTAINER
+   ══════════════════════════════════════════════════ */
+.gt-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--shadow-card);
+  width: 100%;
+  max-width: 672px;
+  max-height: 90vh;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  overflow-y: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  animation: gt-scale-in var(--transition-slow) var(--ease-spring);
+}
+
+/* ══════════════════════════════════════════════════
+   CLOSE BUTTON
+   ══════════════════════════════════════════════════ */
+.gt-close-btn {
+  position: absolute;
+  top: var(--spacing-md);
+  right: var(--spacing-md);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-full);
+  z-index: 10;
+  color: var(--on-surface-variant);
+  transition: background var(--transition-fast);
+}
+.gt-close-btn:hover {
+  background: var(--gt-hover-muted);
+}
+
+/* ══════════════════════════════════════════════════
+   STEP INDICATOR (DOT TRACKER — E3)
+   ══════════════════════════════════════════════════ */
+.gt-step-indicator {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg) var(--spacing-xs);
+}
+
+.gt-step-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-normal) var(--ease-smooth);
+}
+
+.gt-step-dot--done     { background: var(--success); }
+.gt-step-dot--active   { background: var(--primary); transform: scale(1.25); }
+.gt-step-dot--upcoming { background: var(--surface-container-highest); }
+
+/* ══════════════════════════════════════════════════
+   CONTENT AREA — PHASE FADE TRANSITION (U7)
+   Class-toggled in JS via rAF — no .style mutations.
+   ══════════════════════════════════════════════════ */
+.gt-content {
+  padding: var(--spacing-lg);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .gt-content {
+    padding: var(--spacing-xl) var(--spacing-2xl);
+  }
+}
+
+.gt-fade-enter         { opacity: 0; }
+.gt-fade-enter-active  { opacity: 1; transition: opacity var(--transition-fast); }
+
+/* ══════════════════════════════════════════════════
+   PHASE LAYOUT HELPERS
+   ══════════════════════════════════════════════════ */
+.gt-phase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  flex: 1;
+}
+
+.gt-phase-centered {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--spacing-lg);
+  flex: 1;
+  justify-content: center;
+}
+
+/* Done-screen primary button spacing — replaces style="margin-top:24px" */
+.gt-phase-centered .gt-btn-primary {
+  margin-top: var(--spacing-lg);
+}
+
+.gt-phase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--outline);
+  font-size: var(--text-meta);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+/* Bubble arrange inner layout — replaces style="justify-content:center;gap:40px" */
+.gt-bubble-layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--spacing-xl);
+}
+
+/* ══════════════════════════════════════════════════
+   TYPOGRAPHY
+   ══════════════════════════════════════════════════ */
+.gt-badge {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-md);
+  background: var(--gt-badge-bg);
+  border-radius: var(--radius-full);
+  color: var(--on-primary-container);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: var(--text-meta);
+}
+
+.gt-title {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  color: var(--on-surface);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .gt-title { font-size: var(--text-hero-large); }
+}
+
+.gt-subtitle {
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  color: var(--primary);
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  .gt-subtitle { font-size: var(--text-hero); }
+}
+
+.gt-text-muted { color: var(--on-surface-variant); font-size: var(--text-body); }
+.gt-text-lg    { font-size: var(--text-title); color: var(--on-surface); }
+
+/* ══════════════════════════════════════════════════
+   TIMELINE VISUAL CONTAINER
+   ══════════════════════════════════════════════════ */
+.gt-timeline-container {
+  width: 100%;
+  max-height: 120px;
+  background: var(--surface-container-high);
+  border-radius: var(--radius-xl);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md);
+}
+
+.timeline-track {
+  width: 100%;
+  max-width: 384px;
+  height: 8px;
+  background: var(--surface);
+  border-radius: var(--radius-full);
+  position: relative;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── Timeline dot base ── */
+.gt-timeline-dot {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gt-timeline-label {
+  position: absolute;
+  top: var(--spacing-xl);
+  font-size: var(--text-meta);
+  color: var(--outline);
+  white-space: nowrap;
+}
+
+.gt-timeline-label--bold    { font-weight: 700; }
+.gt-timeline-label-primary  { color: var(--primary); font-weight: 700; }
+
+/* ── Hardcoded position classes (replaces left:X% inline styles) ── */
+.gt-tl-pos-past       { left: 25%; }
+.gt-tl-pos-now-faded  { left: 75%; opacity: 0.5; }
+.gt-tl-pos-now        { left: 66%; }
+.gt-tl-pos-now-third  { left: 33%; }
+.gt-tl-pos-past-faded { left: 25%; opacity: 0.4; }
+
+/* ── Dot visual variants ── */
+.gt-tl-dot-primary {
+  width: var(--spacing-xl);          /* 32px */
+  height: var(--spacing-xl);
+  border-radius: var(--radius-full);
+  background: var(--tertiary-container);
+  box-shadow: var(--gt-dot-glow-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gt-tl-check-icon {
+  color: var(--on-tertiary-container);
+  font-size: var(--text-meta);
+  font-weight: 700;
+}
+
+.gt-tl-dot-active {
+  width: var(--spacing-md);          /* 16px */
+  height: var(--spacing-md);
+  border-radius: var(--radius-full);
+  background: var(--primary);
+}
+
+.gt-tl-dot-inactive {
+  width: var(--spacing-md);
+  height: var(--spacing-md);
+  border-radius: var(--radius-full);
+  background: var(--outline);
+}
+
+.gt-tl-wave-container {
+  width: var(--spacing-2xl);         /* 48px; was 40px — nearest token */
+  height: var(--spacing-lg);         /* 24px */
+  border-radius: var(--radius-full);
+  background: var(--primary-fixed);  /* light lavender — was rgba(primary,0.2) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gt-tl-wave-inner {
+  width: var(--spacing-md);          /* 20px is between md(16) and lg(24); use md */
+  height: var(--spacing-md);
+  border-radius: var(--radius-full);
+  background: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.gt-tl-caption {
+  position: absolute;
+  bottom: calc(-1 * var(--spacing-lg));
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: var(--text-meta);
+  color: var(--outline);
+  white-space: nowrap;
+}
+
+.gt-tl-arrow-line {
+  position: absolute;
+  left: 33%;
+  top: 50%;
+  transform: translateY(-50%);
+  height: var(--spacing-xs);          /* 4px */
+  background: var(--gt-arrow-fill);
+  border-radius: 0 var(--radius-full) var(--radius-full) 0;
+  transform-origin: left;
+}
+
+.gt-tl-arrow-head {
+  position: absolute;
+  right: 15%;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  animation-delay: 0.5s;
+}
+
+.gt-tl-arrow-icon {
+  color: var(--primary);
+  font-size: 18px;                    /* material icon size — no spatial token */
+}
+
+.gt-tl-fallback {
+  color: var(--outline);
+  font-size: var(--text-support);
+}
+
+/* ══════════════════════════════════════════════════
+   CONNECTION BANNER
+   ══════════════════════════════════════════════════ */
+.gt-connection-banner {
+  width: 100%;
+  background: var(--surface-container-low);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  font-size: var(--text-support);
+  color: var(--on-surface-variant);
+  text-align: left;
+}
+
+/* Replaces style="color:var(--primary);font-size:16px;vertical-align:middle;margin-right:4px" */
+.gt-connection-icon {
+  color: var(--primary);
+  font-size: var(--text-support);
+  vertical-align: middle;
+  margin-right: var(--spacing-xs);
+}
+
+/* ══════════════════════════════════════════════════
+   BUTTONS
+   ══════════════════════════════════════════════════ */
+.gt-btn-primary {
+  background: var(--gradient-brand);
+  color: var(--on-primary);
+  padding: 14px var(--spacing-xl);
+  border-radius: var(--radius-xl);
+  font-weight: 700;
+  font-size: var(--text-title);
+  box-shadow: var(--gt-btn-shadow);
+  transition: all var(--transition-normal) var(--ease-smooth);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+.gt-btn-primary:hover  { box-shadow: var(--gt-btn-shadow-hover); }
+.gt-btn-primary:active { transform: scale(0.95); box-shadow: var(--gt-btn-shadow-active); }
+
+.gt-btn-success {
+  background: linear-gradient(135deg, var(--success), var(--gt-success-deep));
+  color: var(--on-primary);
+  padding: 14px var(--spacing-xl);
+  border-radius: var(--radius-xl);
+  font-weight: 700;
+  font-size: var(--text-title);
+  box-shadow: var(--gt-btn-shadow);
+  transition: all var(--transition-normal) var(--ease-smooth);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+.gt-btn-success:hover { box-shadow: var(--gt-btn-shadow-hover); }
+
+.gt-btn-check {
+  background: var(--primary);
+  color: var(--on-primary);
+  padding: 14px var(--spacing-xl);
+  border-radius: var(--radius-xl);
+  font-weight: 700;
+  font-size: var(--text-title);
+  box-shadow: var(--gt-btn-shadow);
+  transition: all var(--transition-normal) var(--ease-smooth);
+}
+
+.gt-btn-disabled { opacity: 0.5; pointer-events: none; }
+
+/* ══════════════════════════════════════════════════
+   ACTION FOOTER
+   ══════════════════════════════════════════════════ */
+.gt-action-footer {
+  margin-top: auto;
+  padding-top: var(--spacing-lg);
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+}
+
+/* ══════════════════════════════════════════════════
+   MCQ OPTIONS
+   ══════════════════════════════════════════════════ */
+.gt-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.gt-option-btn {
+  width: 100%;
+  text-align: left;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-subtle);
+  transition: all var(--transition-fast) var(--ease-smooth);
+  font-size: var(--text-title);
+  color: var(--on-surface);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+.gt-option-btn:hover         { box-shadow: var(--shadow-float);   background: var(--gt-primary-tint); }
+.gt-option-btn.gt-correct    { box-shadow: var(--glow-success);   background: var(--success-container); color: var(--success); }
+.gt-option-btn.gt-wrong      { box-shadow: var(--glow-error);     background: var(--gt-error-tint);     color: var(--error); }
+
+/* Icon cell — replaces style="width:24px;text-align:center" */
+.gt-mcq-icon { width: var(--spacing-lg); text-align: center; flex-shrink: 0; }
+
+/* ══════════════════════════════════════════════════
+   FEEDBACK AREAS
+   ══════════════════════════════════════════════════ */
+.gt-feedback {
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  background: var(--surface-container-low);
+  color: var(--on-surface-variant);
+  font-size: var(--text-title);
+  text-align: center;
+}
+
+.gt-feedback-correct { color: var(--success); font-weight: 700; }
+.gt-feedback-wrong   { color: var(--error);   font-weight: 700; }
+
+/* Bubble hint word — replaces style="color:var(--primary);font-weight:700" */
+.gt-hint-word { color: var(--primary); font-weight: 700; }
+
+/* Tap-to-retry — replaces long inline style string */
+.gt-retry-link {
+  font-size: var(--text-support);
+  margin-top: var(--spacing-sm);
+  color: var(--on-surface-variant);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Model-answer reveal — replaces inline styles inside feedback HTML */
+.gt-model-answer-label { color: var(--on-surface-variant); font-size: var(--text-body); }
+.gt-model-answer-value { color: var(--primary); }
+
+/* ══════════════════════════════════════════════════
+   EXAMPLE CARDS
+   ══════════════════════════════════════════════════ */
+.gt-examples-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.gt-example-card {
+  padding: var(--spacing-lg);
+  background: var(--surface-container-low);
+  border-radius: var(--radius-xl);
+  font-size: var(--text-title);
+  color: var(--on-surface);
+}
+
+.gt-example-note {
+  font-size: var(--text-support);
+  color: var(--on-surface-variant);
+  margin-top: var(--spacing-sm);
+}
+
+.gt-highlight {
+  color: var(--primary);
+  font-weight: 700;
+  border-bottom: 2px solid var(--gt-highlight-rule);
+}
+
+/* ══════════════════════════════════════════════════
+   BUBBLE ARRANGE
+   ══════════════════════════════════════════════════ */
+.gt-slot-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg);
+  min-height: 80px;
+  background: var(--surface-container-low);
+  border-radius: var(--radius-xl);
+  align-items: center;
+}
+
+.gt-empty-slot {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-xl);
+  border: 2px dashed var(--gt-slot-border);
+  min-width: 60px;
+  height: var(--spacing-3xl);        /* 48px ≈ spacing-3xl=64; use min-height semantically */
+  min-height: 44px;                  /* touch-target floor */
+}
+
+.gt-filled-slot {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-xl);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: var(--text-title);
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  user-select: none;
+}
+
+.gt-word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  justify-content: center;
+}
+
+.word-bubble {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-xl);
+  font-size: var(--text-title);
+  box-shadow: var(--shadow-subtle);
+  transition: all var(--transition-fast) var(--ease-smooth);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  cursor: pointer;
+  background: var(--surface);
+  color: var(--on-surface);
+}
+.word-bubble:hover:not([disabled])  { box-shadow: var(--shadow-float); }
+.word-bubble:active:not([disabled]) { transform: scale(0.95); }
+.word-bubble[disabled] {
+  background: var(--surface-container-lowest);
+  color: var(--surface-container-highest);
+  box-shadow: none;
+  opacity: 0.4;
+  cursor: default;
+}
+
+.gt-bubble-feedback {
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+}
+.gt-bubble-feedback-correct { background: var(--success-container); color: var(--success); }
+.gt-bubble-feedback-wrong   { background: var(--gt-error-tint);     color: var(--error); }
+
+/* ══════════════════════════════════════════════════
+   FREE TYPE INPUT
+   ══════════════════════════════════════════════════ */
+.gt-prompt-box {
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  color: var(--on-surface);
+  background: var(--surface-container-low);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-xl);
+}
+@media (min-width: 768px) { .gt-prompt-box { font-size: var(--text-hero); } }
+
+/* Input wrapper — replaces style="margin-top:24px;position:relative" */
+.gt-input-wrapper { margin-top: var(--spacing-lg); position: relative; }
+
+.gt-text-input {
+  width: 100%;
+  font-size: var(--text-title);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  color: var(--on-surface);
+  outline: none;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast) var(--ease-smooth);
+  border: 2px solid var(--surface-container-high);
+}
+.gt-text-input::placeholder    { color: var(--text-light); }
+.gt-text-input:focus           { border-color: var(--primary); box-shadow: var(--shadow-focus); }
+.gt-text-input.gt-input-correct { border-color: var(--success); background: var(--success-container); }
+.gt-text-input.gt-input-error   { border-color: var(--error); }
+
+.gt-input-feedback {
+  margin-top: var(--spacing-sm);
+  text-align: center;
+  font-weight: 700;
+  font-size: var(--text-title);
+}
+
+/* ══════════════════════════════════════════════════
+   DONE SCREEN
+   ══════════════════════════════════════════════════ */
+.gt-done-icon {
+  width: var(--spacing-3xl);
+  height: var(--spacing-3xl);
+  background: var(--success-container);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-sm);
+}
+.gt-done-icon .material-symbols-outlined { font-size: 48px; color: var(--success); }
+
+/* Summary box — margin-top now in CSS, not inline style */
+.gt-summary-box {
+  width: 100%;
+  background: var(--surface-container-low);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-lg);
+  text-align: left;
+  margin-top: var(--spacing-md);
+}
+.gt-summary-label {
+  font-size: var(--text-support);
+  color: var(--on-surface-variant);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.gt-summary-item { font-size: var(--text-title); color: var(--on-surface); margin-top: var(--spacing-xs); }
+
+/* ══════════════════════════════════════════════════
+   EXIT CONFIRMATION OVERLAY
+   ══════════════════════════════════════════════════ */
+.gt-exit-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gt-scrim-light);
+  backdrop-filter: var(--gt-backdrop-light);
+  border-radius: var(--radius-xl);
+}
+
+.gt-exit-dialog {
+  background: var(--surface);
+  border-radius: var(--radius-2xl);
+  padding: var(--spacing-xl);
+  max-width: 360px;
+  margin: 0 var(--spacing-md);
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+.gt-exit-dialog h3 { font-family: var(--font-display); font-size: var(--text-heading); color: var(--on-surface); }
+.gt-exit-dialog p  { color: var(--on-surface-variant); margin-top: var(--spacing-sm); }
+
+.gt-exit-actions { display: flex; gap: var(--spacing-sm); justify-content: center; padding-top: var(--spacing-md); }
+
+.gt-exit-cancel {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  font-weight: 700;
+  transition: background var(--transition-fast);
+}
+.gt-exit-cancel:hover { background: var(--surface-container-high); }
+
+.gt-exit-leave {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  background: var(--error);
+  color: var(--on-primary);
+  font-weight: 700;
+  transition: background var(--transition-fast);
+}
+.gt-exit-leave:hover { background: var(--error-container); }
+
+/* ══════════════════════════════════════════════════
+   UTILITY: HIDDEN
+   ══════════════════════════════════════════════════ */
+.gt-hidden { display: none !important; }
+
+/* ══════════════════════════════════════════════════
+   ANIMATIONS — D5 canonical keyframe definitions
+   Naming: gt-anim-* (L2 Tailwind-hint names retired)
+   Easing: var(--ease-*) tokens exclusively
+   ══════════════════════════════════════════════════ */
+
+/* Done-screen pulse (was: pulse-indicator) */
+.gt-anim-pulse {
+  animation: gt-keyframe-pulse 2s var(--ease-smooth) infinite;
+}
+@keyframes gt-keyframe-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(1.2); }
+}
+
+/* Past Simple: stamp bounce (was: animate-bounce-short) */
+.gt-anim-bounce {
+  animation: gt-keyframe-bounce var(--transition-slow) var(--ease-spring) forwards;
+}
+@keyframes gt-keyframe-bounce {
+  0%   { transform: scale(0); opacity: 0; }
+  60%  { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+/* Present Simple: repeating dot pulse (was: animate-dot-pulse) */
+.gt-anim-dot-pulse {
+  animation: gt-keyframe-dot-pulse 1.5s var(--ease-smooth) infinite;
+}
+@keyframes gt-keyframe-dot-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50%       { opacity: 1;   transform: scale(1); }
+}
+
+/* Present Continuous: wave (was: animate-wave) */
+.gt-anim-wave {
+  animation: gt-keyframe-wave 2s var(--ease-smooth) infinite;
+}
+@keyframes gt-keyframe-wave {
+  0%   { transform: translateX(calc(-1 * var(--spacing-xs))); }
+  50%  { transform: translateX(var(--spacing-xs)); }
+  100% { transform: translateX(calc(-1 * var(--spacing-xs))); }
+}
+
+/* Going-to Future: arrow extends (was: animate-arrow-extend) */
+.gt-anim-arrow-extend {
+  animation: gt-keyframe-arrow-extend var(--transition-slow) var(--ease-smooth) forwards;
+}
+@keyframes gt-keyframe-arrow-extend {
+  0%   { width: 0; opacity: 0; }
+  100% { width: 100%; opacity: 1; }
+}
+
+/* ── Modal entrance animations ── */
+@keyframes gt-fade-in  { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes gt-scale-in { 0% { transform: scale(0.9); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+
+/* ── Bubble interaction micro-state ── */
+.select-bubble {
+  user-select: none;
+  cursor: pointer;
+  transition: all var(--transition-fast) var(--ease-smooth);
+}
+.select-bubble:hover { opacity: 0.8; transform: scale(0.97); }
+
+/* ── Syntax Colour Coding (Fitzgerald Key) ── */
+.syntax-subject { color: var(--primary-dim);  border-bottom: 3px solid var(--primary-fixed); }
+.syntax-verb    { color: var(--success);       border-bottom: 3px solid var(--success-container); }
+.syntax-adj     { color: var(--tertiary);      border-bottom: 3px solid var(--tertiary-container); }
+
+/* ══════════════════════════════════════════════════
+   REDUCED MOTION
+   ══════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  .gt-anim-pulse,
+  .gt-anim-bounce,
+  .gt-anim-dot-pulse,
+  .gt-anim-wave,
+  .gt-anim-arrow-extend,
+  .gt-fade-enter-active,
+  .grammar-tool-modal,
+  .gt-card {
+    animation: none !important;
+    transition: none !important;
+  }
+  .word-bubble:active:not([disabled]),
+  .select-bubble:hover {
+    transform: none !important;
+  }
+}
